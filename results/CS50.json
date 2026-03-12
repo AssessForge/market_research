@@ -1,0 +1,84 @@
+{
+  "basic_info": {
+    "platform_name": "CS50",
+    "url": "https://cs50.harvard.edu",
+    "founding_year": "[uncertain]",
+    "business_model": "Free (OpenCourseWare, no credential required); Freemium — free audit with optional paid verified certificate from edX; professional certificates available at additional cost via edX",
+    "primary_languages": [
+      "C",
+      "Python",
+      "JavaScript",
+      "SQL",
+      "HTML",
+      "CSS",
+      "Scratch"
+    ],
+    "target_audience": "Absolute beginners with no prior programming experience; students seeking a rigorous academic-style computer science foundation; also accessible to those with some experience looking to deepen CS fundamentals"
+  },
+  "trail_structure": {
+    "difficulty_levels": "No named difficulty tiers in the traditional sense. Within some problem sets, exercises are labeled 'less comfortable' and 'more comfortable' to indicate relative difficulty. Problem sets themselves progress from easier (Week 0 Scratch, Week 1 C basics) to harder (Week 9 Flask web app). CS50P (Python course) uses a single implicit progression across 9 problem sets ordered by topic complexity.",
+    "exercises_per_difficulty": "CS50x: Each week's problem set typically contains 2–5 problems, with 'less comfortable' and 'more comfortable' variants for several problems (e.g., Week 1 has Mario-less, Mario-more, Cash, Credit; Week 6 Python has the same set reimplemented in Python). CS50P: Each of its 9 problem sets contains approximately 3–5 individual exercises. No platform-wide breakdown by difficulty tier is published.",
+    "total_exercises_per_language": "C track (CS50x Weeks 1–5): approximately 15–20 individual problems across 5 problem sets. Python track (CS50x Week 6 + CS50P): CS50x Week 6 has ~5 Python problems; CS50P has 9 problem sets with ~3–5 problems each, totaling roughly 35–45 Python exercises. JavaScript/HTML/CSS (CS50x Weeks 8–9): approximately 5–8 problems. Final project is 1 open-ended capstone. Total CS50x exercises: approximately 40–50 across all languages plus 1 final project.",
+    "topic_ordering": "Strictly linear — students follow a fixed weekly sequence (Week 0 through Week 10) with no branching or user-chosen paths. Topics build explicitly on prior weeks: C fundamentals → arrays → algorithms → memory → data structures → Python → SQL → web. Within a problem set, problems are ordered from less to more challenging. CS50P similarly follows a fixed 9-week linear sequence.",
+    "prerequisite_enforcement": "Soft enforcement — the platform does not technically lock access to later problem sets before completing earlier ones. Students can submit any problem set at any time before the December 31 annual deadline. However, the content is designed so that later weeks assume mastery of earlier weeks, making enforcement implicit rather than hard-locked.",
+    "trail_completion_signal": "Free CS50 certificate issued by Harvard upon achieving at least 70% on all 10 problem sets and the final project, submitted before the December 31 deadline. Additionally, a paid verified certificate from edX is available. Professional certificates in web development, AI, and Python are also available via edX for those completing specialized CS50 tracks."
+  },
+  "exercise_design": {
+    "exercise_types": [
+      "Coding problem sets (implement a complete program or function meeting exact specification)",
+      "Less comfortable / more comfortable problem variants (same concept, two difficulty tiers to choose from)",
+      "Labs (shorter, more guided coding exercises introduced in some course years)",
+      "Final project (open-ended capstone in any language; submitted with video demo and README)",
+      "Scratch-based creative project (Week 0, block-based visual programming)"
+    ],
+    "exercise_grain_size": "Small to medium. Most problem set problems require implementing a complete working program (e.g., implement a Caesar cipher, a credit card validator, a spellchecker). These are small-to-medium scope: typically 20–100 lines of code, one primary concept per problem, single-file. The final project and the Finance web app (Problem Set 9) are large multi-file projects.",
+    "starter_code_pattern": "Mixed. Some problem sets provide scaffold code (e.g., partial C files, distribution code with helper functions), while others require starting from scratch with only a written specification. Later weeks (e.g., Problem Set 9 Flask) provide a distribution code package with a skeleton application structure. The pattern varies by week.",
+    "expected_output_format": "Exact stdout match evaluated by check50, an automated correctness checker. check50 runs predefined test cases against student submissions and checks for precise output (including correct spacing and line breaks). Code style is additionally evaluated by style50. Final scoring formula: (check50 score × 0.75) + (style50 score × 0.25). The final project is evaluated holistically by course staff rather than by automated checks.",
+    "error_feedback_granularity": "Moderate-to-good. check50 reports which specific test cases passed and which failed, identifying the exact input and expected vs. actual output. style50 highlights style issues inline. Feedback is more granular than generic pass/fail: students see per-test-case results. However, check50 does not provide line-level debugging hints or step-by-step explanations — it identifies what is wrong, not always why."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "No overarching story or RPG narrative. Problems use real-world or educational scenarios as context (e.g., Mario's half-pyramid pattern, credit card validation with Luhn's algorithm, a DNA sequence matching problem, a stock trading simulator called Finance). The context is practical and academic rather than narrative or gamified story-driven. Some problems have memorable real-world framings (e.g., 'Tideman' voting algorithm, 'Speller' spell-checker) that give them personality without constituting a story arc.",
+    "gamification_elements": "Minimal gamification. CS50 does not use XP, streaks, leaderboards, badges, or virtual currency. The primary motivational mechanics are: (1) the prestige of the Harvard brand and the free certificate as a completion reward; (2) the visible Gradebook showing submission status per problem set; (3) community recognition via Discord, Reddit, and Ed Discussion. The course relies heavily on intrinsic motivation and academic rigor rather than game mechanics.",
+    "social_coding_features": "Rich community support but no in-platform social coding features. Channels include: Discord server, Ed Discussion (official course forum), Reddit (/r/cs50), Facebook Group, Stack Exchange, Slack, Gitter, and Telegram. Students ask questions and share approaches via these channels. No built-in pair programming, mentoring matching, or in-platform solution sharing. The course does allow collaborative final projects (groups of up to 3).",
+    "community_solution_visibility": "Solutions are not shown on the platform. Viewing or sharing solutions before submission is explicitly prohibited by academic honesty policy. After course completion, students may discuss solutions publicly, and many post solutions on GitHub or forums. There is no official post-submission solution browser on the CS50 platform."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — CS50.dev provides a browser-based Visual Studio Code environment (GitHub Codespaces-backed) supporting C, Python, SQL, HTML, CSS, JavaScript, and Scratch (via scratch.mit.edu). Students can run, compile, and test code entirely in the browser without installing anything locally. check50 and submit50 are run directly within this browser IDE.",
+    "offline_or_local_execution": "Optional — students may use any local development environment they prefer instead of CS50.dev. The check50 and submit50 tools can be installed locally (via pip). Local execution is supported but not required; the browser-based CS50.dev Codespace is the default and recommended environment.",
+    "primary_device_target": "Primarily desktop. The VS Code-based CS50.dev environment requires a full browser and is not optimized for mobile. Lectures can be watched on any device, but coding exercises require desktop.",
+    "ai_assistance_integration": "CS50 introduced 'CS50 Duck', an AI-powered rubber duck debugger integrated into the CS50.dev environment and accessible via the course website. It is a custom AI assistant (based on GPT-4) that helps students debug code by asking Socratic questions rather than directly giving answers, in line with academic honesty policies. The duck does not write code for students but guides them through identifying errors. Available in CS50x and CS50P."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python": [
+        "Functions and variables (CS50P Week 0)",
+        "Conditionals (CS50P Week 1)",
+        "Loops (CS50P Week 2)",
+        "Exceptions (CS50P Week 3)",
+        "Libraries and APIs (CS50P Week 4)",
+        "Unit testing with pytest (CS50P Week 5)",
+        "File I/O (CS50P Week 6)",
+        "Regular expressions (CS50P Week 7)",
+        "Object-oriented programming (CS50P Week 8)",
+        "Transliteration of C algorithms to Python (CS50x Week 6: Mario, Cash, Credit, Readability, DNA)",
+        "SQL via Python (CS50x Week 7)",
+        "Flask web framework (CS50x Week 9)"
+      ],
+      "JavaScript": [
+        "DOM manipulation",
+        "Event listeners",
+        "Fetch API and AJAX",
+        "HTML/CSS integration",
+        "Front-end interactivity (CS50x Week 8)",
+        "JavaScript used in Flask-based web apps (CS50x Week 9)"
+      ]
+    },
+    "content_update_model": "Editorial team-driven. CS50 content is produced and updated annually by the Harvard CS50 staff under David J. Malan. Problem sets are revised each year (e.g., CS50x 2024 differs from 2023 in some problem sets). Content is not community-contributed in the open-source sense, though course materials (lecture notes, slides, source code) are published publicly on GitHub under a Creative Commons license.",
+    "content_volume_trajectory": "Stable with annual refinement. CS50x has maintained a roughly consistent 10-problem-set + final project structure for several years, with individual problem sets updated or replaced annually. New specialized spin-off courses (CS50P, CS50AI, CS50W, CS50G, CS50B) expand the overall CS50 ecosystem. The core CS50x course volume is stable rather than rapidly growing.",
+    "assessment_portability": "The free CS50 certificate is hosted on the learner's CS50 profile and is shareable via URL. The paid edX verified certificate can be added to LinkedIn directly. CS50 certificates are widely recognized informally as a signal of rigorous CS fundamentals — many employers and bootcamps recognize CS50x completion. No formal academic accreditation unless transfer credit is purchased via Harvard Extension School.",
+    "target_career_outcome": "Academic and foundational — CS50 positions itself as a rigorous introduction to computer science concepts and problem-solving, not primarily as a job placement program. It is widely used as a stepping stone before bootcamps, computer science degrees, or self-taught developer paths. CS50P positions itself for those wanting Python specifically for professional or academic use. The overall framing is 'think like a computer scientist' rather than 'get hired in 6 months'."
+  },
+  "uncertain": [
+    "founding_year"
+  ]
+}

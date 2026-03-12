@@ -1,0 +1,48 @@
+{
+  "basic_info": {
+    "platform_name": "Google Grasshopper",
+    "url": "https://grasshopper.app",
+    "founding_year": 2018,
+    "business_model": "Free (fully free, no paid tiers; shut down June 15, 2023)",
+    "primary_languages": ["JavaScript"],
+    "target_audience": "Absolute beginners, adults with no prior coding experience, underrepresented groups in tech, mobile-first learners"
+  },
+  "trail_structure": {
+    "difficulty_levels": "Linear progression across named courses: Fundamentals I → Fundamentals II → Array Methods → Animations I → Animations II → Intro to Webpages → Intro to Interviewing → Using a Code Editor. No explicit Beginner/Intermediate/Advanced tier labels; difficulty increases implicitly as courses advance.",
+    "exercises_per_difficulty": "Each course contained approximately 50 bite-sized lessons/exercises. Fundamentals I and II covered foundational concepts; later courses (Animations, Array Methods, Intro to Interviewing) were progressively more advanced. Exact per-course exercise counts were not publicly documented.",
+    "total_exercises_per_language": "[uncertain] Approximately 300–400 total exercises across all 8 courses for the single JavaScript track, based on ~50 lessons per course estimate.",
+    "topic_ordering": "Strictly linear. Users must complete each lesson in sequence before unlocking the next. Courses themselves are also gated — a later course cannot be started until the prior one is completed. No branching or user-chosen paths.",
+    "prerequisite_enforcement": "Yes — enforced. Each lesson and each course is locked until the previous one is completed. Progress is saved cross-device so learners can resume at their locked position.",
+    "trail_completion_signal": "Digital certificate of completion issued per course and at overall program completion. Certificates did not require passing formal assessments — completion of all exercises was sufficient."
+  },
+  "exercise_design": {
+    "exercise_types": "Primarily fill-in-the-blank / tap-to-insert code puzzles (tap code tokens from a tray to fill gaps in a code snippet), multiple-choice concept quizzes, and short interactive coding challenges. No open-ended free-form code entry in early courses; later courses (Using a Code Editor) introduced a real text editor environment.",
+    "exercise_grain_size": "Micro to small. Each exercise targets a single concept (e.g., one loop, one conditional, one array method) with fewer than 10 lines of code. Designed for quick mobile sessions of 5–10 minutes.",
+    "starter_code_pattern": "Always scaffold-provided. Exercises present partial code with specific blanks for the learner to fill in by selecting token tiles. Learners never start from a blank file in the core curriculum.",
+    "expected_output_format": "Visual/immediate execution feedback — code runs in-app and the result is shown visually (e.g., console output or animated canvas). Correct answers trigger a pass animation; incorrect attempts show an error and allow retry. No external unit tests.",
+    "error_feedback_granularity": "Step-by-step hints and a glossary are available on demand. The app highlights the error location and provides contextual guidance rather than generic pass/fail. Real-time feedback shows code execution results immediately after submission."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Minimal narrative framing. Exercises are presented as abstract coding puzzles without an overarching story or RPG theme. The progression metaphor is path-based (levels on a course map, visually similar to mobile puzzle games like Duolingo or Super Mario World level select), but there is no storyline or fictional context.",
+    "gamification_elements": "Points earned per exercise completion, badges/achievements for reaching milestones, coding streaks tracked and displayed, JavaScript 'keys' collected as a currency metaphor for concepts unlocked, a visual progress map showing course completion, and leaderboards (present in the app). Achievements section tracks streak count, keys used, and concepts unlocked. Gamification is prominent and central to the UX.",
+    "social_coding_features": "Minimal. No community forums, solution sharing, mentoring, or pair programming features were part of the platform. There was no public discussion board for exercises.",
+    "community_solution_visibility": "None. Solutions and other users' code were not visible. The platform was a fully self-contained solo learning experience with no peer comparison of code solutions."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — available on web (learn.grasshopper.app) and mobile apps (iOS and Android). Code execution runs entirely in-browser/in-app via a sandboxed JavaScript engine. All JavaScript exercises are executed within the platform. A later course ('Using a Code Editor') introduced a real code editor environment within the app.",
+    "offline_or_local_execution": "No offline mode. The platform required an active internet connection and could not be used locally or via CLI. Exercises were exclusively completed within the Grasshopper app or web interface.",
+    "primary_device_target": "Mobile-first (iOS and Android were the original 2018 launch targets). Desktop web support was added in 2019. The UX and exercise format (tap-to-insert tiles) was optimized for touchscreen mobile use.",
+    "ai_assistance_integration": "No AI assistant or AI code generation features. Hints were available on demand (static, pre-written hints). The platform used adaptive difficulty in the sense that exercise sequencing was fixed and linear, but there was no dynamic AI-driven personalization or tutoring."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "JavaScript only. Subtopics covered across all courses: variables, strings, for loops, arrays, conditionals, operators, objects, function declarations, function expressions, callback functions, recursion, variable scope, ternary operator, array methods (map/filter/reduce), string manipulation, D3.js for animations and drawing shapes, HTML and CSS basics (Intro to Webpages), debugging techniques, using a real code editor, interview problem decomposition and modeling.",
+    "content_update_model": "Editorial team (Google's Area 120 internal team). Content was curated and maintained entirely by Google staff. No community contributions. The library was largely static after the initial launch with incremental course additions through 2019–2021.",
+    "content_volume_trajectory": "Shrinking / discontinued. Google announced shutdown in March 2023 and the platform went offline June 15, 2023. No new content was added after ~2021. The platform is no longer accessible.",
+    "assessment_portability": "[uncertain] Certificates of completion were issued as digital documents (PDF or web page) but there is no confirmed evidence they were directly exportable to LinkedIn or formally recognized by employers. They were primarily for personal motivation.",
+    "target_career_outcome": "Hobby / foundational literacy. Grasshopper was explicitly positioned as an introduction to coding for absolute beginners, not as job-ready or interview-prep training. An 'Intro to Interviewing' course was added later as a supplementary module, but the platform's primary positioning was to demystify coding and build basic JavaScript literacy, part of Google's 'Grow with Google' digital skills initiative."
+  },
+  "uncertain": [
+    "total_exercises_per_language",
+    "assessment_portability"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "basic_info": {
+    "platform_name": "Codédex",
+    "url": "https://www.codedex.io",
+    "founding_year": 2022,
+    "business_model": "Freemium. Free tier includes core courses. Codédex Club (~$15.99/month or ~$99/year) unlocks all courses, bonus chapters, projects, and community features.",
+    "primary_languages": ["Python", "JavaScript", "HTML/CSS", "SQL", "React", "Git/GitHub", "C++", "Java", "TypeScript"],
+    "target_audience": "Absolute beginners and early learners, with a strong Gen Z identity and aesthetic. Designed to make coding feel like a game/hobby rather than a job skill. Ages 15–25 primary demographic."
+  },
+  "trail_structure": {
+    "difficulty_levels": ["Beginner (all core courses)", "Intermediate (bonus/advanced chapters in Club tier)"],
+    "exercises_per_difficulty": "[uncertain] — Python course: ~60–70 exercises across ~10 chapters. JavaScript: similar. Each chapter contains 5–8 exercises. Exact counts fluctuate as content is added.",
+    "total_exercises_per_language": "[uncertain] — Approximately 60–80 exercises per language core course. With bonus Club chapters: ~100+. Exact counts not publicly published.",
+    "topic_ordering": "Strictly linear within each course — chapters must be completed in order, exercises within chapters in order. No branching. Each language is a self-contained 'quest' from zero to a milestone project.",
+    "prerequisite_enforcement": "Soft enforcement within courses — chapters unlock progressively as prior chapters are completed. No cross-course prerequisites enforced.",
+    "trail_completion_signal": "XP milestone + chapter completion badges + a final project at end of each course. No formal employer-facing certificate. Course completion recorded on user profile."
+  },
+  "exercise_design": {
+    "exercise_types": ["Fill-in-the-blank code completion (primary)", "Short coding tasks with expected output (run in browser)", "Multiple-choice concept checks", "Mini-projects at chapter end", "Capstone projects at course end (Club)"],
+    "exercise_grain_size": "Micro to small — each exercise introduces or drills exactly one concept (e.g., 'write a for loop that prints 1–10'). Capstone projects at course end are medium scope.",
+    "starter_code_pattern": "Almost always provided — each exercise presents a code editor pre-filled with context, comments, and partial code. The learner fills in the missing part or extends the existing code.",
+    "expected_output_format": "Automated output check — learner runs code in the browser and the platform compares stdout against expected output. Pass/fail per exercise with expected vs. actual diff shown.",
+    "error_feedback_granularity": "Medium — shows expected vs. actual output on failure. Does not provide line-level debugging hints. An AI hint button (Club feature) provides a contextual nudge without giving the answer."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Strong RPG narrative — each course is framed as an adventure in a themed world. Python course is set in ancient China (The Legend of Python), JavaScript in a retro-futuristic universe, HTML in a web design kingdom, etc. Exercises are 'quests' and chapters are 'worlds.' Pixel art aesthetic throughout.",
+    "gamification_elements": "XP points per exercise completion; Gold (in-platform currency) earned for completions; streak tracking (daily coding streak); unlockable avatar cosmetics; chapter completion badges; leaderboards in Discord community. XP and Gold are prominently displayed on every page.",
+    "social_coding_features": "Discord server (active, 50,000+ members); project showcase channel; monthly community coding challenges; study groups; @codedex social media with user spotlights. No built-in in-platform social feed; community lives primarily in Discord.",
+    "community_solution_visibility": "Not available — no community solution browser. After completing an exercise, there is no 'view others' solutions' feature. Community discussion happens in Discord, not inline."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — all exercises use an in-browser code editor (custom, not VS Code-based). Python is executed via Pyodide (browser-based Python runtime). JavaScript runs natively in browser. No local setup required for any course.",
+    "offline_or_local_execution": "Not supported — all exercises require platform access and run in-browser. No downloadable exercise files or CLI mode.",
+    "primary_device_target": "Desktop and tablet primary — in-browser editor is functional on desktop/tablet. Mobile is secondary; the pixel-art aesthetic scales to mobile but code editing on small screens is limited.",
+    "ai_assistance_integration": "AI hint button on each exercise (Club feature) — provides a contextual nudge toward the solution without revealing the answer. Not a full AI tutor. No code completion or inline suggestions."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python": ["Print and comments", "Variables and data types", "Operators", "Control flow (if/elif/else)", "Loops (for, while)", "Lists", "Tuples", "Dictionaries", "Functions", "Scope", "Modules and packages", "File I/O", "Classes and OOP basics", "Error handling", "Mini-projects (Zodiac, Magic 8-Ball, etc.)"],
+      "JavaScript": ["Variables (let/const)", "Data types and operators", "Conditional statements", "Loops", "Functions", "Arrays", "Objects", "DOM basics", "Events", "Fetch API basics", "Mini-projects"]
+    },
+    "content_update_model": "Editorial team — small in-house team adds new courses and bonus chapters. Community feedback influences priorities but curriculum is not open-source. New courses added quarterly (e.g., C++, Java, TypeScript added in 2023–2024).",
+    "content_volume_trajectory": "Growing — launched with Python/HTML/CSS in 2022, rapidly expanded to 9+ languages/frameworks by 2024. Club tier content expanding. Active growth trajectory aligned with Gen Z coding education market.",
+    "assessment_portability": "No formal exportable certificate. User profile shows courses completed and XP total. No LinkedIn certificate integration. No employer-facing credential. Portfolio value is the final projects, not a credential.",
+    "target_career_outcome": "Hobby-to-beginner career entry — positioned as a fun first step into coding, not explicitly as a job-prep platform. Some learners use it as an on-ramp before transitioning to more career-focused platforms (freeCodeCamp, Codecademy Pro, etc.)."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language"
+  ]
+}

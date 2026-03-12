@@ -1,0 +1,50 @@
+{
+  "basic_info": {
+    "platform_name": "LeetCode",
+    "url": "https://leetcode.com",
+    "founding_year": 2015,
+    "business_model": "Freemium. Core problem set (~3,000+ problems) partially free; ~30-40% require LeetCode Premium (~$35/month or ~$159/year). Premium adds company-specific lists, frequency data, editorial solutions, and mock interviews.",
+    "primary_languages": ["Python (Python3)", "Java", "C++", "C", "JavaScript", "TypeScript", "C#", "Go", "Rust", "Swift", "Kotlin", "Ruby", "Scala", "PHP", "Dart", "MySQL", "MS SQL Server", "Oracle SQL", "Pandas", "Bash"],
+    "target_audience": "Intermediate to advanced software developers preparing for technical coding interviews at top-tier technology companies (FAANG/MANGA and similar). Also used by competitive programmers and CS students."
+  },
+  "trail_structure": {
+    "difficulty_levels": ["Easy", "Medium", "Hard"],
+    "exercises_per_difficulty": "[uncertain] — Approximate breakdown as of 2025: Easy ~800, Medium ~1,600, Hard ~600 out of 3,000+ total. Exact counts change as new problems are added weekly.",
+    "total_exercises_per_language": "3,000+ problems in total; most are language-agnostic (same problem solvable in 20+ languages). Topic-specific counts: Algorithms ~2,000+, SQL ~200+, Shell ~10+, Concurrency ~15+.",
+    "topic_ordering": "User-chosen by default. Problems are filterable by topic tag (Arrays, Strings, Trees, DP, etc.), difficulty, and company. LeetCode Study Plans and Explore Cards provide curated linear sequences for specific topics (e.g., 'Top Interview 150', 'LeetCode 75', 'SQL 50'). No mandatory ordering.",
+    "prerequisite_enforcement": "None. All problems are freely accessible regardless of completion history. Study plans track progress but do not lock content.",
+    "trail_completion_signal": "Badges and problem-count milestones (e.g., '100 Days Badge', 'Year in Review'). No formal certificate. LeetCode Premium unlocks a 'LeetCode Verified' assessment separate from the main problem set."
+  },
+  "exercise_design": {
+    "exercise_types": ["Algorithmic coding challenges (primary — stdin/function implementation)", "SQL query problems", "Shell scripting problems", "Concurrency problems (thread-safe implementations)", "System design questions (Premium, text-based)", "Mock interviews (Premium, timed)"],
+    "exercise_grain_size": "Small to medium — each problem isolates one algorithmic concept (e.g., implement a specific function, solve a graph traversal). No multi-file projects. Typical solution is 5–50 lines.",
+    "starter_code_pattern": "Function stub always provided — the problem gives a class or function signature and the learner fills in the body. Input parsing and output printing are abstracted away. Language-specific stubs auto-generated.",
+    "expected_output_format": "Automated unit tests — hidden test cases compare function return values. Submission shows pass/fail per test case, execution time (percentile vs. other users), and memory usage percentile. Custom test case input supported.",
+    "error_feedback_granularity": "Medium — error messages show which test case failed (input + expected output + actual output). No line-level hints or explanations from the grader. Editorial solutions and community discussion available post-attempt."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Abstract puzzle framing with minimal context. Problem statements use fictional scenarios (e.g., 'Given an array of integers representing stock prices...') but these are thin wrappers, not coherent narratives. Interview-prep framing is the dominant context.",
+    "gamification_elements": "Prominent: global and country leaderboards (by problem count and contest rating); weekly/biweekly competitive contests (rated, ELO-like rating system); daily challenge streak badges; '100 Days' milestone badges; problem-count badges (50, 100, 200, 500 solved); profile stats dashboard. LeetCode Coins (earned from contests, spendable in LeetCode Store).",
+    "social_coding_features": "Per-problem discussion forums (solutions, approaches, complexity analysis); editorial solutions (Premium); solution sharing after acceptance (Premium can view before solving); LeetCode Weekly/Biweekly Contests with global ranking; Study Groups (Premium); company-specific problem lists indicate real interview relevance.",
+    "community_solution_visibility": "After successfully submitting a solution: free users can view the problem's Discussion tab (community solutions). Premium users can view 'Editorial' (official solutions) and sort community solutions by votes and language. No solution visibility before solving."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Full in-browser IDE for all 20+ supported languages. Code editor (Monaco-based), run against custom test cases, submit for full evaluation — all in-browser. No local setup required.",
+    "offline_or_local_execution": "No official offline support. LeetCode problems can be downloaded as JSON via unofficial tools (e.g., leetcode-cli, LeetHub browser extension). Local testing requires manual test case setup.",
+    "primary_device_target": "Desktop — coding interface requires a keyboard. Mobile app exists for browsing and reading problems, but code submission is desktop-optimized.",
+    "ai_assistance_integration": "LeetCode has integrated AI features (2024+): 'Ask AI' button for hints and explanations on Premium; AI-assisted editorial generation for some problems. Third-party AI tools (GitHub Copilot, ChatGPT) are commonly used by learners but not officially integrated into the submission flow."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python/Algorithms": ["Array", "String", "Hash Table", "Dynamic Programming", "Math", "Sorting", "Greedy", "Depth-First Search", "Binary Search", "Breadth-First Search", "Tree", "Matrix", "Bit Manipulation", "Two Pointers", "Prefix Sum", "Stack", "Heap (Priority Queue)", "Graph", "Simulation", "Backtracking", "Counting", "Sliding Window", "Union Find", "Linked List", "Monotonic Stack", "Trie", "Binary Search Tree", "Segment Tree"],
+      "SQL": ["SELECT basics", "JOINs", "Aggregation", "Subqueries", "Window functions", "CTEs", "String functions", "Date functions", "NULL handling", "RANK/DENSE_RANK"]
+    },
+    "content_update_model": "Mix of editorial-created and community-contributed problems. LeetCode staff reviews and approves community submissions. New problems added weekly, often aligned with recent interview reports from FAANG. Premium contest problems are staff-created.",
+    "content_volume_trajectory": "Rapidly growing — from ~1,000 problems in 2018 to 3,000+ in 2025. Weekly new problems added. Study plan collections expanding. AI-generated editorials being added to older problems.",
+    "assessment_portability": "No certificate for problem solving. LeetCode Verified (Premium) provides a score report shareable with employers. Contest rating is public on profile. Many recruiters and hiring managers view LeetCode profile as a signal but it is informal. LinkedIn integration for sharing contest achievements.",
+    "target_career_outcome": "Interview preparation — explicitly positioned for landing software engineering jobs at top companies. LeetCode Study Plans are titled after interview prep goals ('Top Interview 150', 'Amazon Top 50'). Not designed for beginners or full-stack learning."
+  },
+  "uncertain": [
+    "exercises_per_difficulty"
+  ]
+}

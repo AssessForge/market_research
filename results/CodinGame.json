@@ -1,0 +1,77 @@
+{
+  "basic_info": {
+    "platform_name": "CodinGame",
+    "url": "https://www.codingame.com",
+    "founding_year": 2012,
+    "business_model": "Freemium. The practice platform (puzzles, clash, contests) is entirely free for individual developers. Revenue comes from CodinGame for Work (B2B): technical screening, automated coding tests, and hiring tools sold to companies. No individual paid subscription tier for the practice side.",
+    "primary_languages": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C",
+      "C++",
+      "C#",
+      "TypeScript",
+      "Go",
+      "Rust",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin",
+      "Scala",
+      "Haskell",
+      "Clojure",
+      "Perl",
+      "Lua",
+      "Dart",
+      "F#",
+      "OCaml",
+      "Pascal",
+      "Groovy",
+      "VB.NET",
+      "Objective-C",
+      "25+ languages total supported across puzzles"
+    ],
+    "target_audience": "Beginner to advanced developers who enjoy game-framed and puzzle-based coding challenges; developers preparing for technical interviews or competitive programming; game developers interested in AI and bot programming contests; developers exploring new languages through play."
+  },
+  "trail_structure": {
+    "difficulty_levels": "Four named tiers: Easy, Medium, Hard, and Very Hard. Additionally, a 'Clash of Code' mode (short timed duels) is unleveled. Multiplayer game AI puzzles and competitive programming contests are separate tracks with their own progression (Bronze → Silver → Gold → Legend leagues in multiplayer games). Most practice puzzles are tagged with one of the four solo tiers.",
+    "exercises_per_difficulty": "Approximate counts across all languages (puzzles are language-agnostic, solved in any supported language): Easy: ~100–150 puzzles; Medium: ~150–200 puzzles; Hard: ~80–120 puzzles; Very Hard: ~30–50 puzzles. Multiplayer/bot-programming games: ~20+ games. Clash of Code: short algorithmic problems in a timed format (hundreds available). [uncertain: exact per-difficulty counts as community contributes new puzzles continuously]",
+    "total_exercises_per_language": "Puzzles are not organized per-language track — a single puzzle can be solved in any of the 25+ supported languages. Total solo puzzles on the platform: approximately 300–400 unique puzzles. Because any puzzle is available in all supported languages, the effective exercise count per language equals the total puzzle count. [uncertain: exact total puzzle count]",
+    "topic_ordering": "User-chosen, loosely guided by difficulty tag. There is no enforced curriculum or linear trail. Users browse the puzzle catalog filtered by difficulty (Easy → Very Hard) or by theme (Algorithms, Graph Theory, String manipulation, Math, etc.). A 'Practice' landing page groups puzzles by difficulty and highlights new arrivals. Puzzle Studio allows community-contributed puzzles which expand the catalog organically. No adaptive sequencing.",
+    "prerequisite_enforcement": "None enforced. All solo puzzles are accessible to any registered user regardless of prior completions or performance. Multiplayer games use a league system (Bronze → Silver → Gold → Legend) that requires beating the boss bot to advance, which functions as soft prerequisite enforcement for league progression. Clash of Code is always open.",
+    "trail_completion_signal": "Achievement badges and XP levels. Completing all puzzles in a difficulty tier earns a badge. Overall platform XP accumulates from puzzle solves, contest performance, and Clash wins, displayed as a level on the user profile. No formal certificate is issued. Puzzle completion percentage is shown on the profile. Top performers appear on leaderboards."
+  },
+  "exercise_design": {
+    "exercise_types": "Primarily game-framed algorithmic puzzles solved via stdin/stdout I/O. Types include: (1) Solo puzzles — read game state from stdin, output commands or answers to stdout; (2) Multiplayer bot-programming games — write an AI agent that competes against bots and other users in turn-based or real-time games; (3) Clash of Code — timed 15-minute coding duels (fastest, shortest, or reverse-engineering modes); (4) Optimization puzzles — maximize a score within constraints; (5) Community-contributed puzzles via Puzzle Studio. No multiple-choice, no video quizzes, no fill-in-the-blank.",
+    "exercise_grain_size": "Small to medium. Easy puzzles are small (one function or algorithm, ~10–30 lines of logic). Medium puzzles are small-to-medium (require a complete program reading structured input and producing structured output, ~30–80 lines). Hard and Very Hard puzzles are medium (complex algorithms — BFS, DP, simulation — complete multi-logic programs). Bot-programming games are large (AI agent architecture, game loop, decision heuristics). All fit in a single file.",
+    "starter_code_pattern": "Yes, always provided. Every puzzle opens with auto-generated starter code in the chosen language that includes the game loop, stdin reading boilerplate, and debug output template. The scaffold reads all required input variables and names them; users implement only the logic. The starter code is language-specific and generated by the platform for each of the 25+ languages.",
+    "expected_output_format": "Exact stdout match. The platform's judge compares the program's stdout output against expected values for a set of test cases (validators). For bot-programming games, output is consumed by the game engine each turn. There are no unit tests called against the user's functions — solutions are standalone programs communicating via stdin/stdout. Visual game replays are shown for bot-programming puzzles to illustrate the execution.",
+    "error_feedback_granularity": "Moderate to good. The in-browser IDE shows: test case pass/fail status with expected vs. actual output diff for each visible test; a visual game viewer for multiplayer puzzles showing the game state frame by frame; stderr output for custom debug prints. Submission runs against additional hidden validators. Error messages indicate which test case failed and what output was received, but do not provide algorithmic hints or step-by-step guidance. Community solutions and forum hints are available post-solve."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Game and sci-fi narrative framing is central to the platform identity. Solo puzzles are wrapped in game or sci-fi story contexts (e.g., navigating a robot through a maze, decoding alien transmissions, controlling a Mars rover, surviving a zombie apocalypse). Each puzzle has a thematic title, illustrated artwork, and a narrative description that frames the algorithmic problem as a game objective. Multiplayer games have full game rules with visual animated arenas (Coders Strike Back, Mad Pod Racing, Code Royale, etc.). This is one of CodinGame's most distinctive features: the puzzle is always 'why is your program the hero,' not 'implement function X.'",
+    "gamification_elements": "Multi-layered gamification: (1) XP and Levels — solving puzzles earns XP proportional to difficulty; overall level displayed on profile (levels 1–50+). (2) Achievement badges — earned for milestones: completing all Easy puzzles, first Hard solve, Clash wins, contest participation, etc. (3) League progression in multiplayer games — Bronze → Silver → Gold → Legend tiers, unlocked by beating the boss bot; strong competitive identity. (4) Leaderboards — global and per-puzzle/per-game rankings; language-specific leaderboards for competitive programmers. (5) Clash of Code rankings — win/loss record, win streaks, language stats. (6) Certification badges — 'Coding Speed', 'Puzzle Solver', 'Clash Champion' profile badges. (7) Contests — periodic competitive programming contests (CodinGame Spring/Fall/Winter Challenges) with prizes and global rankings. No virtual currency. Streaks are tracked informally via activity feed.",
+    "social_coding_features": "Strong community features: (1) Per-puzzle forums — discussion threads for hints, approaches, and edge cases (hints are spoiler-tagged by convention). (2) Community solutions — visible after solving, showing other users' accepted code with language filter and upvoting. (3) Clash of Code — live multiplayer coding duels with up to 8 players, chat during the game. (4) Puzzle Studio — community members create and publish puzzles, peer-reviewed before official approval. (5) Discord community and per-language chat channels on the platform. (6) Referral and friend systems — invite friends, see friends' progress. No pair programming or live mentoring.",
+    "community_solution_visibility": "Visible after solving. Once a user successfully passes all validators for a puzzle, the Solutions tab unlocks, showing accepted solutions from other users in any supported language, sortable by votes. For Clash of Code, solutions from all participants are revealed immediately after the clash ends (before the next round), creating a learning moment. Solutions are never visible before completion."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes. Full in-browser IDE for all 25+ supported languages. The IDE includes: syntax-highlighted code editor, stdin/stdout console, split-pane game viewer (animated visual for game puzzles), test case runner with pass/fail indicators, stderr debug output panel, and language switcher. Supported in-browser: Python (2 and 3), JavaScript (Node.js), Java, C, C++ (11/14/17), C#, TypeScript, Go, Rust, Ruby, PHP, Swift, Kotlin, Scala, Haskell, Clojure, Perl, Lua, Dart, F#, OCaml, Groovy, VB.NET, Objective-C, Pascal, and others.",
+    "offline_or_local_execution": "Not officially supported for the interactive puzzle flow. Exercises are tied to the platform's game engine (stdin/stdout protocol with real-time game state). Users can copy their solution code and run it locally, but the game engine referee cannot be run offline. For competitive contests, participants sometimes build local simulation environments. No official CLI or downloadable puzzle runner.",
+    "primary_device_target": "Desktop. The split-pane IDE with game viewer, code editor, and test panels is designed for large screens. No dedicated mobile app. The mobile website is accessible but the coding experience is not optimized for touchscreens.",
+    "ai_assistance_integration": "Limited, primarily via community and hints. As of early 2026, CodinGame does not embed AI tutors or code generation into the puzzle-solving flow. Puzzle descriptions include optional 'Hint' toggles (written by human authors or community). The CodinGame for Work (B2B) product has some AI-assisted candidate assessment features but these are separate from the practice platform. [uncertain: whether AI coding assistance has been integrated into the IDE post-2024]"
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "Puzzles are tagged by algorithmic theme rather than language-specific subtopics (since all puzzles are language-agnostic). Common tags/themes: Strings, Mathematics, Loops, Conditions (Easy); Graphs, BFS/DFS, Dynamic Programming, Simulation, Recursion, Binary Search, Sorting, Geometry (Medium); Advanced Graph Theory, Game Theory, Shortest Path, Parsing, Regex, Combinatorics (Hard); NP-hard problems, Genetic Algorithms, Minimax/Alpha-Beta, Complex Simulation, Optimization (Very Hard). Python and JavaScript subtopics effectively mirror this tag taxonomy. No language-specific curriculum (e.g., no 'Python list comprehensions' track). [uncertain: exact tag taxonomy as community puzzles expand coverage]",
+    "content_update_model": "Hybrid: core puzzle library maintained by CodinGame editorial team + community-contributed puzzles via Puzzle Studio. Community puzzles undergo peer review (solve, rate, comment) before official approval. Multiplayer games and contest problems are authored by the CodinGame team. Clash of Code problems are partially community-submitted. The platform runs seasonal programming contests (Spring, Fall, Winter Challenges) that add new multiplayer game content annually.",
+    "content_volume_trajectory": "Stable to growing. The core puzzle library has been largely stable since ~2018–2020, with incremental additions from community contributions through Puzzle Studio. Multiplayer game catalog grows with 1–2 new games per major contest. Clash of Code problem pool continues to expand. Contest cadence (2–3 per year) adds fresh competitive content. Overall growth is slower than community-driven platforms like Codewars but the catalog remains actively curated.",
+    "assessment_portability": "Moderate. CodinGame offers a shareable developer profile page with certifications and puzzle statistics. Certifications from the platform (e.g., language-specific skill badges) are recognized by some employers using CodinGame for Work for screening. Contest rankings and league positions (Legend league in multiplayer games) are credible signals in competitive programming communities. No direct LinkedIn certification integration. The B2B product (CodinGame for Work / CoderPad) provides employer-recognized assessments as a separate paid service.",
+    "target_career_outcome": "Technical interview preparation and competitive programming, with a secondary positioning for developer engagement and hiring pipeline. CodinGame explicitly markets to developers as a fun way to improve algorithmic and problem-solving skills. Contest performance and Legend-league standing are recognized in developer hiring communities. The B2B side (CodinGame for Work) directly targets companies for technical screening, making the platform a de-facto hiring funnel. Not designed for full-stack, web development, or project-based job readiness."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "subtopics_per_language",
+    "ai_assistance_integration"
+  ]
+}

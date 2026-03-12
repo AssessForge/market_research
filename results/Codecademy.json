@@ -1,0 +1,67 @@
+{
+  "basic_info": {
+    "platform_name": "Codecademy",
+    "url": "https://www.codecademy.com",
+    "founding_year": 2011,
+    "business_model": "Freemium. Free tier gives limited access (select introductory lessons/courses marked 'Partially Free'). Two paid plans: Codecademy Plus (~full course + quiz access, AI-powered practice) and Codecademy Pro (adds career paths, professional certifications, interview prep, job-readiness checker). Owned by Skillsoft as of 2022.",
+    "primary_languages": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "C++",
+      "C#",
+      "C",
+      "SQL",
+      "HTML",
+      "CSS",
+      "R",
+      "Go",
+      "PHP",
+      "Ruby",
+      "Lua",
+      "PowerShell",
+      "Bash/Shell"
+    ],
+    "target_audience": "Primarily beginners and career-changers seeking job-ready skills; also intermediate learners upskilling in web development, data science, AI engineering, and cybersecurity. Some content targets professionals looking to expand to new stacks. K-12 and college students are secondary audiences."
+  },
+  "trail_structure": {
+    "difficulty_levels": "Three informal tiers used across content: Beginner, Intermediate, Advanced. Individual courses declare a single level (e.g., 'Learn Python 3' is Beginner). Career Paths bundle courses across levels. No numeric rating system. Difficulty is set editorially per course, not computed from performance data.",
+    "exercises_per_difficulty": "[uncertain] Exact per-difficulty exercise counts are not publicly surfaced per language track. As a proxy: 'Learn Python 3' (Beginner, 13 modules) contains dozens of individual coding exercises and quizzes. Career paths like 'Full-Stack Engineer' (150h) aggregate hundreds of exercises across beginner-to-advanced content. No platform-wide breakdown of exercise counts by difficulty tier is published.",
+    "total_exercises_per_language": "[uncertain] Total exercise counts per language track are not published by Codecademy. Estimates based on course structure: 'Learn Python 3' has 13 modules x ~5–15 exercises each = approximately 80–150 exercises. 'Learn JavaScript' is 15h of content with a similar density. Full career paths aggregate across multiple courses, reaching 300–600+ exercises. These are estimates; official counts are not disclosed.",
+    "topic_ordering": "Strictly linear within a course. Modules are sequenced by the editorial team and must be completed in order. Within a module, lessons progress step-by-step. Career Paths are also linear sequences of courses with a fixed curriculum order. There is no branching, no adaptive sequencing, and no user-chosen ordering — users follow a predetermined curriculum track.",
+    "prerequisite_enforcement": "Yes, enforced within courses. Lessons and modules unlock sequentially — users must complete each step before advancing to the next. Free users are additionally gated by paywall: subscription-only content is locked regardless of progress. Career Path courses must be completed in order. There is no mechanism to skip ahead to advanced modules without completing prior ones.",
+    "trail_completion_signal": "Certificate of completion. Pro and Plus members receive a Codecademy Professional Certification upon passing an assessment exam at the end of a Career Path. Standard course completion awards a shareable certificate of completion (no exam required). Badges are awarded for milestones. No XP milestone system; progress is tracked as percentage completion."
+  },
+  "exercise_design": {
+    "exercise_types": "Multiple types used across the platform: (1) Interactive coding exercises — write code in the in-browser IDE to produce expected output; most common type. (2) Multiple-choice quizzes — test conceptual understanding between coding steps. (3) Fill-in-the-blank — modify or complete provided code snippets. (4) Guided projects — structured, multi-step projects with hints; build a real artifact (e.g., a website, a game). (5) Portfolio projects — open-ended, less scaffolded projects at the end of career paths. (6) Code challenges (optional) — additional practice problems after main lessons. (7) Assessments/exams — proctored or auto-graded for certificate eligibility (Pro).",
+    "exercise_grain_size": "Micro to small. Individual lesson exercises are micro-scale: typically 1 concept, 1–10 lines of code, single output. Guided projects are small-to-medium (single file, one working program). Portfolio projects are medium (multi-concept, real deliverable). The day-to-day learning unit is micro — one concept per step, with heavy scaffolding.",
+    "starter_code_pattern": "Always provided. Every coding exercise presents pre-written starter code in the in-browser editor. Users modify or extend the scaffold rather than writing from scratch. Blank editors are rare and reserved for open-ended portfolio projects. Instructions are displayed in a left panel alongside the code editor.",
+    "expected_output_format": "Exact stdout match combined with automated test checks. The platform's in-browser runner checks that the code produces expected output or passes hidden assertions. For coding exercises, correct output is verified programmatically. Quizzes use exact-match answer validation. Portfolio projects and some guided projects involve manual review or are self-assessed. No visual/graphical output evaluation.",
+    "error_feedback_granularity": "Moderate. The platform provides inline error messages from the language runtime (syntax errors, exceptions with line numbers) plus a contextual hint system. If code fails, users can reveal a hint or see a step-by-step explanation. The 'Get Unstuck' feature (AI-powered, available on paid tiers) provides conversational, Socratic guidance rather than direct answers. There is no human code review; feedback is automated and hint-driven."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Mostly abstract/instructional with occasional real-world scenario framing. Exercises are task-oriented ('print this', 'define this function') without a persistent story world. Some courses use a light real-world context (e.g., 'you are building a website for a client', 'analyze this dataset') but this is not a persistent RPG or story arc. The AI Builder feature uses project-based framing where the user builds a real application as the learning vehicle, which is the closest to a narrative/contextual approach. Overall: practical and direct, not story-driven.",
+    "gamification_elements": "Moderate gamification: (1) Streaks — daily coding streaks with a streak counter visible on the learner dashboard; streak reminders via email. (2) Badges — awarded for course completions, milestones, and community contributions; displayed on user profile. (3) Progress tracking — percentage completion bars per course and career path. (4) Points/XP — [uncertain] the platform has historically used a points system, but current prominence is unclear after the Skillsoft acquisition. (5) Certificates — shareable on LinkedIn as a completion reward mechanism. (6) Leaderboards — [uncertain] not prominently featured. Overall gamification is moderate; streaks and badges are the most prominent mechanisms.",
+    "social_coding_features": "Limited. Codecademy is primarily a solo learning platform. Community features include: (1) Community forums (discuss.codecademy.com) — Q&A, exercise help, general discussion. (2) Community-contributed docs — 150+ contributors to the reference documentation with a ranked contributor system. (3) 1:1 Coaching (paid add-on) — mentorship sessions with tech professionals and career coaches. (4) No built-in solution sharing within the exercise flow. (5) No pair programming. (6) Learner profiles are public but not social-network-style. Community engagement is forum-based, not integrated into the exercise experience.",
+    "community_solution_visibility": "Not available after solving. Codecademy does not show other users' solutions to coding exercises. There is no post-solve solution gallery or community answer comparison within the exercise interface. The Codecademy Docs site (community-contributed reference material) is separate from exercise solutions. This distinguishes Codecademy from platforms like Exercism or LeetCode."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes. All coding exercises run in a custom in-browser IDE with a two-panel layout: instructions/hints on the left, code editor and output panel on the right. Supported in-browser languages include Python, JavaScript, TypeScript, Java, C++, C#, SQL, HTML/CSS, R, Go, Ruby, PHP, Bash, and others. The environment handles compilation and execution server-side; users do not install anything. A separate 'Workspaces' feature provides a more open-ended VS Code-like in-browser IDE for projects.",
+    "offline_or_local_execution": "Not supported for core exercises. Codecademy exercises require the platform; there is no CLI tool or downloadable exercise format. The platform does encourage learners to 'take skills off-platform' once a course is complete, but exercise content itself is not downloadable. Workspaces (cloud IDE) can be accessed via browser from any device but require an internet connection.",
+    "primary_device_target": "Desktop. The split-panel IDE layout is designed for desktop/laptop screens. A mobile app exists (iOS and Android) for reading lessons and taking quizzes but does not support the full coding environment. Substantive coding exercises require a desktop browser.",
+    "ai_assistance_integration": "Yes, prominently integrated (paid tiers). Features include: (1) 'Get Unstuck' / AI Tutor — Socratic chatbot that guides users through stuck points using question-based prompting rather than direct answers; available in exercise flow on Plus and Pro plans. (2) AI Builder — generates a project from a prompt and creates a personalized learning roadmap reverse-engineered from the generated code; uses inductive learning and 5E STEM model. (3) Job-readiness checker — powered by OpenAI, evaluates resume/skills against job descriptions (Pro only). (4) AI-powered personalized practice — Plus feature that adapts practice to identified weak areas. AI integration is a core product differentiator as of 2025–2026."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "Python ('Learn Python 3', 13 modules): Hello World, variables, data types, arithmetic, print(); Control Flow (if/elif/else, boolean, logical operators); Lists (indexing, slicing, methods); Loops (for, while, break/continue); Functions (parameters, return, scope); Strings (methods, formatting); Modules (import, datetime, random); Dictionaries (CRUD, iteration); Files (text, CSV, JSON); Classes (OOP, inheritance); optional Code Challenges. Python Docs additionally cover: list comprehensions, generators, decorators, itertools, functools, type hints, regular expressions, recursion, context managers, threading, error handling. JavaScript ('Learn JavaScript', estimated 15h): variables, data types, conditionals, functions, scope, arrays, loops, iterators, objects, classes, modules, promises, async/await, error handling, DOM manipulation (in web-focused paths), closures, higher-order functions, destructuring, spread/rest, template literals.",
+    "content_update_model": "Editorial team with some community contribution. Core courses are created and maintained by Codecademy's curriculum team (internal editors and subject matter experts). The Docs section is community-contributed (150+ contributors, reviewed before publication). Content is updated periodically to reflect language changes and industry trends — not static. Since Skillsoft acquisition, content updates continue but pace is [uncertain]. No AI-generated curriculum content (AI is used in the learner-facing tools, not content creation).",
+    "content_volume_trajectory": "Growing, with AI/ML focus. As of 2025–2026, Codecademy is actively adding AI engineering, generative AI, and cloud computing courses. The blog and catalog show new course launches (Angular + AI, AI Engineer path). The catalog had 53+ courses and 5 major career paths as of early 2026. Historical trajectory has been consistent growth since 2011. The Skillsoft acquisition has maintained content investment.",
+    "assessment_portability": "Yes, with LinkedIn integration. Codecademy Professional Certifications (earned via assessed exams on Career Paths) are shareable to LinkedIn as credentials. Course completion certificates are also shareable via a public URL. The Job-readiness checker (Pro) bridges to employer-facing job applications. Certifications are Codecademy-branded (not industry-standard like AWS or Google certifications) and employer recognition varies.",
+    "target_career_outcome": "Job-ready career transition. Codecademy explicitly positions its Career Paths as preparation for entry-level tech jobs (Full-Stack Engineer, Front-End Engineer, Data Scientist, AI Engineer, etc.). The platform markets certifications, interview prep, and a job-readiness checker as career-transition tools. It is not primarily an academic platform or hobby platform — the core value proposition is career advancement and professional upskilling, especially for career-changers entering tech."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "gamification_elements"
+  ]
+}

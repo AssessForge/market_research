@@ -1,0 +1,72 @@
+{
+  "basic_info": {
+    "platform_name": "Codewars",
+    "url": "https://www.codewars.com",
+    "founding_year": 2012,
+    "business_model": "Freemium. Core platform is free (unlimited kata solving, community features). 'Codewars Red' premium subscription offers additional perks. Backed by Qualified.io, which sells B2B skill assessment, hiring, and upskilling products to organizations.",
+    "primary_languages": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C#",
+      "C++",
+      "TypeScript",
+      "Ruby",
+      "Go",
+      "Rust",
+      "PHP",
+      "Swift",
+      "Kotlin",
+      "Haskell",
+      "Scala",
+      "SQL",
+      "Shell",
+      "Clojure",
+      "Elixir",
+      "F#",
+      "Dart",
+      "and 40+ more (60+ languages total, split into Stable and Beta categories)"
+    ],
+    "target_audience": "Beginner to expert developers seeking skill improvement through deliberate practice; developers preparing for coding interviews; learners exploring new languages; educators and companies assessing candidate coding ability."
+  },
+  "trail_structure": {
+    "difficulty_levels": "8-level Kyu system (descending difficulty: 8 kyu = easiest, 1 kyu = hardest) followed by a Dan system (1 dan to 8 dan = mastery levels, ascending). Kyu represents distance from mastery; Dan represents mastery. In practice, the vast majority of kata fall between 8 kyu and 1 kyu. Rough mapping: 8–7 kyu = Beginner; 6–5 kyu = Intermediate; 4–3 kyu = Advanced; 2–1 kyu = Expert.",
+    "exercises_per_difficulty": "Python track (~5,891 total kata): 8 kyu has the highest count (most accessible, community-created entry-level kata); 7–6 kyu are also densely populated. 5–4 kyu have moderate volume. 3–2 kyu are less common. 1 kyu is rare (highest difficulty). JavaScript track (~6,590 kata) follows a similar distribution. Exact per-difficulty counts are not published as official statistics. [uncertain: exact per-kyu counts per language]",
+    "total_exercises_per_language": "Python: ~5,891 kata. JavaScript: ~6,590 kata. Other languages vary widely — most major languages have 1,000–4,000+ kata; beta languages may have fewer than 100. Platform-wide total exceeds 10,000 unique kata (many available in multiple languages via translations). [uncertain: exact totals for non-Python/JS languages]",
+    "topic_ordering": "User-chosen. There is no enforced linear curriculum or prerequisite graph. Users can search and filter kata by language, difficulty, topic tag, and sort order (newest, oldest, most completed, hardest, easiest, random). A 'Train' button provides the next recommended kata based on the user's current rank. Collections allow grouping kata into custom or curated sequences, but completion is not enforced.",
+    "prerequisite_enforcement": "No enforced prerequisites. Users can attempt any kata at any difficulty level regardless of their current rank or prior completions. The rank system guides users toward appropriate difficulty but does not lock content. Very hard kata may have a reputation/privilege threshold for certain authoring actions, but solving is unrestricted.",
+    "trail_completion_signal": "No formal trail completion signal. The platform is open-ended with no 'finish line.' Progression is tracked via rank advancement (kyu/dan) and honor points. Rank milestones generate honor bonuses. No certificates are issued. Users can set personal goals via collections."
+  },
+  "exercise_design": {
+    "exercise_types": "Primarily code kata: small, focused coding challenges solved in an in-browser IDE. All exercises are code-writing challenges — no multiple choice, no video quizzes, no fill-in-the-blank. A secondary activity is 'Kumite' (code forks/kata derivatives for experimentation and code golf). Some kata are explicitly tagged for interview prep, algorithms, data structures, math puzzles, or creative/code golf challenges.",
+    "exercise_grain_size": "Micro to small. The vast majority of kata are micro-to-small: implement a single function or class that solves a well-defined problem, typically 1–20 lines of solution code. 8–7 kyu kata are micro (single operation, trivial logic). 4–3 kyu kata can be small-to-medium (multiple functions, moderate algorithm). 1–2 kyu kata may require complex multi-step logic but still fit in a single file. No multi-file project-scale exercises.",
+    "starter_code_pattern": "Yes, a stub is always provided. Each kata includes a prefilled function signature (or class skeleton) matching what the test suite expects. The stub is ready to be called; users fill in the body. Users should not rename the function or change its signature.",
+    "expected_output_format": "Unit tests (automated test suite). Each kata ships with hidden submission tests and visible sample tests. The student's solution must pass all hidden tests. Tests invoke the student's function directly, pass arguments, and assert on return values. There is no stdout matching or visual output requirement — solutions return values consumed by the test framework.",
+    "error_feedback_granularity": "Moderate. When sample tests fail, the test runner shows which test cases failed with expected vs. actual values. When submission tests fail, feedback can be vague — the platform documentation explicitly recommends using print statements and adding custom sample tests to debug. There are no step-by-step explanations, AI hints, or line-level automated feedback built into the default flow. Feedback quality depends on how well the kata author wrote test failure messages."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Abstract puzzle or real-world scenario framing, with no persistent overarching story. Each kata has its own self-contained description, often framed as a word problem, mathematical puzzle, or practical utility function (e.g., 'write a function that validates a credit card number'). There is no RPG theme, no persistent character, and no story arc connecting kata. Some kata use light creative framing (games, fantasy scenarios) but these are incidental, not platform-level narrative.",
+    "gamification_elements": "Prominent dual-axis system: (1) Rank (kyu/dan) — skill-based progression from 8 kyu to 8 dan; advances only by completing kata; displayed on profile and in the UI; provides identity and bragging rights. (2) Honor points — activity-based score earned by solving kata (2–1,097 points per kata depending on difficulty), ranking up (20–12,800 points per rank milestone), authoring, translating, voting, commenting, and referrals; displayed on leaderboard. (3) Leaderboards — users ranked by total honor globally and within language communities. (4) Privileges — honor thresholds unlock platform capabilities (e.g., creating kata, voting on beta kata). (5) Honor percentile — shows where you stand relative to all users. No streaks, no virtual currency, no daily goals, no progress bars for individual kata topics.",
+    "social_coding_features": "Strong community features: (1) Kata Discourse — per-kata discussion threads where users post Questions, Suggestions, or Issues; markdown and code blocks supported; spoiler flagging required for solution hints. (2) Community solutions — visible after solving; sortable by best practices, clever, and language. (3) Solution upvoting — users vote on solutions they find elegant or instructive. (4) Kumite — code fork system for experimenting with and extending kata solutions. (5) Beta kata evaluation — community reviews new kata before approval. (6) Official Discord server with language-specific channels, #beginners, #help-solve, and #help-author. No pair programming or live mentoring.",
+    "community_solution_visibility": "Visible after solving. Once a user successfully submits a passing solution, they gain access to the full solutions tab showing all other users' accepted solutions, sortable by 'Best Practices' votes and 'Clever' votes. Solutions are not visible before submission. There is no way to unlock solutions without first completing the kata."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes. All kata are solved in a full in-browser IDE with syntax highlighting, a solution editor, a sample test editor, and an output/test results panel. Supported in-browser for all 60+ languages including Python (3.8–3.11), JavaScript (multiple Node versions), Java (8/11/17), C, C++, C#, Go, Rust, Ruby, PHP, TypeScript, Swift, Kotlin, Haskell, SQL, and all other Stable and Beta languages.",
+    "offline_or_local_execution": "Not officially supported. Codewars is entirely platform-dependent — there is no official CLI, no exercise download system, and no local runner. Users can manually copy kata problems and test code locally, but this is unsupported and unofficial. The platform is designed as a web-only experience.",
+    "primary_device_target": "Desktop. The in-browser IDE with split-pane code editor and test output panel is designed for desktop/laptop screens. No dedicated mobile app. Mobile browser access is technically possible but the editor UX is not optimized for small screens.",
+    "ai_assistance_integration": "None integrated into the standard exercise flow as of early 2026. No AI hints, AI tutors, or code generation features are embedded in the kata-solving interface. The platform relies on community discourse, peer solutions (post-solve), and self-debugging for assistance. [uncertain: whether Codewars Red or future updates include AI features]"
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "Python (~5,891 kata with tags): Fundamentals (2,631), Algorithms (2,527), Mathematics (1,105), Strings (1,038), Arrays (869), Data Structures, Recursion, Regular Expressions, Sorting, Search, Graph Theory, Dynamic Programming, Object-oriented Programming, Functional Programming, Number Theory, Cryptography, Parsing, Debugging, and 90+ additional topic tags. JavaScript (~6,590 kata): Fundamentals (3,118), Algorithms (2,598), Strings (1,106), Arrays (1,059), Mathematics (968), Regular Expressions (322), Games (416), Performance (236), Object-oriented Programming, Functional Programming (127), Data Structures (228), Recursion (128), Dynamic Programming (57), Cryptography (57), Graph Theory (44), Parsing (78), Debugging (87), and more. [uncertain: exact tag counts change as community adds kata]",
+    "content_update_model": "Entirely community-contributed. All kata are created by registered Codewars members. New kata enter a 'Beta' phase where the community solves them, rates them, and votes on approval. Upon reaching an approval threshold they become active and ranked. Kata can also be translated into additional languages by community members. There is no editorial team and no AI-generated content. Quality control is crowd-sourced through honor-gated authoring privileges and community discourse.",
+    "content_volume_trajectory": "Growing. The kata library has expanded continuously since 2012 via ongoing community contributions. Monthly platform statistics show 1M+ kata completions and 75,000+ new members per month, indicating an active contributor base. New languages are periodically added (Beta language track). The open contribution model means growth rate depends on community activity rather than a fixed editorial schedule.",
+    "assessment_portability": "Limited. No certificates are issued. Rank (kyu/dan) and honor points are platform-internal metrics. Codewars profile URLs can be shared as informal evidence of activity. Qualified.io (the parent company) offers separate B2B assessment certifications, but these are distinct products. No direct LinkedIn certification integration or employer-recognized credentials from the consumer platform.",
+    "target_career_outcome": "Interview preparation and algorithmic skill development. Codewars explicitly positions its kata as sharpening skills for technical interviews and competitive programming. The kata style (function-level algorithmic challenges, unit-tested, no project context) closely mirrors interview whiteboard and take-home problems. Secondary positioning: learning a new language through practice ('train in a language you know or learn a new one'). Not designed for project-based, full-stack, or job-simulation outcomes."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "subtopics_per_language",
+    "ai_assistance_integration"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "basic_info": {
+    "platform_name": "Brilliant",
+    "url": "https://brilliant.org",
+    "founding_year": 2012,
+    "business_model": "Freemium — free tier with daily key-based access (2 keys/day, each unlocks one lesson or practice set); Premium at $13.49/month (annual) or $27.99/month (monthly) with unlimited access, offline mode, and all courses",
+    "primary_languages": [
+      "Python",
+      "No dedicated JavaScript track — CS courses use pseudocode and Python; programming concepts are language-agnostic in foundational courses"
+    ],
+    "target_audience": "Curious learners aged ~13 and up, from beginners to college-level students; professionals seeking conceptual depth in math, CS, data science, and AI; not primarily job-seekers or interview-preppers"
+  },
+  "trail_structure": {
+    "difficulty_levels": "No explicit named tiers (e.g., no 'Beginner / Intermediate / Advanced' labels); instead, courses are sequenced from foundational to advanced within a learning path. The Programming & CS path goes: Thinking in Code → Programming with Python → Thinking in Python → Functions in Python → Algorithms & Data Structures → Machine Learning → Neural Networks",
+    "exercises_per_difficulty": "[uncertain] No publicly documented per-difficulty exercise counts. Each course chapter contains a set of quizzes (typically 5–20 questions per chapter). Full course lengths are not published as raw exercise counts.",
+    "total_exercises_per_language": "[uncertain] Specific total exercise counts for the Python track are not published. The platform states 'thousands of interactive lessons' across all subjects. The Python learning path spans approximately 6–8 courses, each with multiple chapters.",
+    "topic_ordering": "Linear within each course — chapters must be completed in order. At the path level, the platform recommends a sequential progression. Free users must follow the course sequence strictly; Premium users have flexibility to jump between courses. Adaptive spaced repetition is applied in practice sets to revisit weak areas.",
+    "prerequisite_enforcement": "Soft enforcement — within a course, earlier lessons must be completed before later ones unlock. Across courses in a path, the platform recommends an order but Premium users can freely access any course. Free-tier users are gated by the key system (2 keys/day) and must proceed sequentially within a course.",
+    "trail_completion_signal": "No certificate or formal credential awarded. Completion is tracked via personal progress dashboard showing completed courses and chapters, XP earned, and streak count. No external-facing certificate."
+  },
+  "exercise_design": {
+    "exercise_types": [
+      "Multiple-choice questions (most common)",
+      "Interactive visual/widget problems (drag-and-drop, fill-in-blank, slider-based)",
+      "In-browser code execution exercises (Python — write and run code snippets)",
+      "Step-by-step guided problem-solving (scaffolded multi-step problems)",
+      "Daily challenges (short standalone problems)"
+    ],
+    "exercise_grain_size": "Micro to small — the vast majority of exercises target a single concept and are solved in under 5 minutes. Code exercises are typically under 10 lines. The emphasis is on conceptual understanding rather than building complete programs. No multi-file project exercises.",
+    "starter_code_pattern": "Mixed — conceptual and visual problems provide no code; Python coding exercises typically provide partial starter code or a template with blanks to fill in. Exercises do not start from a completely blank editor.",
+    "expected_output_format": "Varies by type: multiple-choice problems check the selected answer; interactive widget problems check state (e.g., correct arrangement or value); code exercises check output against expected results with automated grading. Immediate feedback is given on all exercise types.",
+    "error_feedback_granularity": "Moderate — immediate pass/fail feedback with explanations shown after each question. Incorrect answers reveal a detailed written explanation of the correct approach. Code exercises provide custom intelligent feedback that catches mistakes. No line-level debugger; hints are available in guided lessons but intentionally withheld in practice sets to avoid becoming a crutch."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Abstract puzzle and conceptual framing — exercises do not use RPG storylines or character-driven narratives. Instead, Brilliant blends storytelling with problem-based learning by grounding abstract concepts in real-world scenarios (e.g., probability via games, algorithms via sorting real objects). The focus is on intellectual curiosity and the beauty of the problem itself rather than an overarching fictional narrative.",
+    "gamification_elements": "Deliberately minimalist gamification to keep focus on learning content. Key mechanisms: (1) Streaks — daily streak counter prominently shown, encourages daily habit; (2) XP / Points — earned for completing lessons, practice problems, and daily challenges; (3) Leagues — competitive weekly leagues where users rank against peers based on XP earned; (4) Badges / Achievements — earned for milestones (e.g., completing a course, maintaining a streak); (5) Level progression tied to XP. No virtual currency or store. The platform explicitly avoids excessive game mechanics.",
+    "social_coding_features": "Limited community features. Users can discuss problems via community discussion threads attached to each exercise. No pair programming, mentoring, or code review. No public solution sharing after solving (unlike Codewars/Exercism). Community forums exist but are not the primary feature.",
+    "community_solution_visibility": "Other users' solutions are not shown in the traditional sense. Discussion threads on exercises allow users to see others' approaches and explanations after attempting a problem. There is no gallery of submitted solutions. Interaction with community experts or personalized feedback is not available."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — Python code exercises run in-browser via an embedded code editor with execution support. Not all exercises require code; the majority are interactive visual/multiple-choice problems. Languages supported in-browser: Python. No JavaScript, SQL, or other language REPL is available.",
+    "offline_or_local_execution": "Premium users can download up to 6 courses for offline use via the mobile app. Offline content includes lessons and problems. Code execution in offline mode is available for downloaded courses. No CLI tool or downloadable exercise files.",
+    "primary_device_target": "Both desktop and mobile — native iOS and Android apps exist alongside the web platform. The platform is explicitly designed for mobile-first learning (bite-sized daily lessons). Desktop is fully supported for deeper sessions.",
+    "ai_assistance_integration": "No generative AI hint or tutoring assistant integrated into the exercise flow as of early 2026. Feedback is pre-authored and deterministic (custom intelligent feedback written by the editorial team). Brilliant offers courses about AI/ML topics but does not use AI to generate hints or personalize feedback in real-time."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python": [
+        "Variables and data types",
+        "Strings",
+        "Conditionals (if/elif/else)",
+        "While loops",
+        "For loops",
+        "Functions",
+        "Algorithmic thinking and pseudocode",
+        "Binary search",
+        "Selection sort",
+        "Insertion sort",
+        "Stable matching",
+        "Algorithmic complexity (Big-O)",
+        "Abstract data types",
+        "Lists and arrays",
+        "Queues and deques",
+        "Stacks",
+        "Associative arrays / dictionaries",
+        "Sets",
+        "Priority queues",
+        "Union-Find (disjoint-set)",
+        "Dynamic arrays",
+        "Recursion",
+        "Decomposition and abstraction (upcoming 2026)"
+      ],
+      "JavaScript": "No dedicated JavaScript track on Brilliant."
+    },
+    "content_update_model": "Editorial team — courses are created by a dedicated team of expert educators and curriculum designers, not community-contributed. Each exercise is hand-crafted. Content is updated and expanded by the internal team; new courses and paths (e.g., ML, networks) are announced via the Brilliant blog. Not AI-generated.",
+    "content_volume_trajectory": "Growing — Brilliant actively publishes new courses. In 2025–2026 the platform announced expanded CS coverage (algorithms/data structures completing college-level intro CS), new ML/networks tracks, and new decomposition/abstraction courses. The library is expanding.",
+    "assessment_portability": "Not portable — no completion certificates, no LinkedIn Learning integration, no shareable credentials. Progress is tracked internally only. Not recognized by employers or academic institutions as a formal credential.",
+    "target_career_outcome": "Academic enrichment and intellectual development, not job-readiness or interview prep. Brilliant positions itself as building deep conceptual understanding for students, curious adults, and professionals who want to understand the 'why' behind math, CS, and science. It is explicitly not an interview prep platform (unlike LeetCode/HackerRank) and not a bootcamp replacement."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language"
+  ]
+}

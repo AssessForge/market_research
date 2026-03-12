@@ -1,0 +1,61 @@
+{
+  "basic_info": {
+    "platform_name": "Edabit",
+    "url": "https://edabit.com",
+    "founding_year": 2017,
+    "business_model": "Freemium. Free tier allows up to 15 challenges before requiring a paid subscription. Paid plans: Monthly ($39/month), Yearly ($120/year), and Lifetime ($299 one-time). Majority of users opt for the annual plan. No B2B or enterprise tier publicly listed.",
+    "primary_languages": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C#",
+      "C++",
+      "PHP",
+      "Ruby",
+      "Swift"
+    ],
+    "target_audience": "Beginner to intermediate programmers seeking skill improvement through bite-sized, gamified practice. Also used in K-12 and classroom settings (has a teacher review on Common Sense Education). Positioned as a Duolingo-style daily coding habit platform rather than interview prep or job-readiness."
+  },
+  "trail_structure": {
+    "difficulty_levels": "Six named tiers: Very Easy, Easy, Medium, Hard, Very Hard, Expert. These map intuitively from absolute beginner tasks (Very Easy) to complex multi-step problems (Expert).",
+    "exercises_per_difficulty": "Exact per-difficulty counts are not publicly published. The platform advertises 10,000+ total challenges. Based on the challenge distribution typical for the platform, Very Easy and Easy tiers have the highest volume (likely 2,000–3,000 each), Medium is well-populated (~2,500+), and Hard/Very Hard/Expert taper off progressively. [uncertain: exact per-difficulty counts]",
+    "total_exercises_per_language": "Python: 2,500+ challenges. JavaScript: 2,500+ challenges. C++: 1,500+ challenges. PHP: 350+ challenges. Java, C#, Ruby, Swift: estimated 300–1,000+ each. Platform-wide total exceeds 10,000 challenges. [uncertain: exact per-language totals for non-Python/JS languages]",
+    "topic_ordering": "User-chosen. There is no enforced linear curriculum. Users freely browse and filter challenges by language, difficulty, and topic tags. The platform presents a default feed of challenges but users can reorder and filter freely. Learning Paths (if available) may impose a sequence, but the core challenge catalog is open.",
+    "prerequisite_enforcement": "No enforced prerequisites. Any registered user (free or paid, within plan limits) can attempt any challenge regardless of prior completions or current level. The difficulty filter guides users to appropriate content but does not lock access.",
+    "trail_completion_signal": "No formal trail completion certificate. Progression is tracked via XP points and level-ups. Achievements (badges) are unlocked for milestones. No externally recognized credential is issued upon completing all challenges in a language or difficulty tier."
+  },
+  "exercise_design": {
+    "exercise_types": "Primarily small coding challenges: implement a function that satisfies a given specification and passes automated tests. All exercises are code-writing tasks — no multiple choice, no video quizzes, no fill-in-the-blank. Some challenges may be tagged by topic (strings, arrays, math, OOP, etc.). No project-scale or multi-file exercises.",
+    "exercise_grain_size": "Micro to small. The platform's philosophy is explicit: bite-sized challenges, typically implementing a single function in under 10–20 lines. Very Easy challenges may be trivial one-liners. Expert challenges are more involved but still single-function scope. No medium or large project-style exercises.",
+    "starter_code_pattern": "Yes, starter code is provided. Each challenge includes a prefilled function stub with the correct signature. Users fill in the function body. The function name and parameter structure are predefined to match the test suite.",
+    "expected_output_format": "Automated unit tests. Each challenge has a hidden test suite that calls the user's function with various inputs and asserts on return values. Instant automated feedback is a core platform feature — users see pass/fail and which test cases failed immediately upon running their code.",
+    "error_feedback_granularity": "Moderate. On failure, the platform shows which test cases failed with expected vs. actual values, providing actionable feedback. The platform markets 'instant feedback' as a key differentiator. A built-in hints system is available to prevent frustration. No AI-powered step-by-step explanations, but hints and visible test cases provide guidance."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Abstract puzzle or practical utility framing with no persistent overarching story. Each challenge has its own self-contained description, typically a short word problem or a small real-world function spec (e.g., 'write a function that returns the sum of all even numbers in a list'). There is no RPG theme, no persistent character, and no story arc. The platform's meta-narrative is Duolingo-like: a daily coding habit builder, not a story-driven adventure.",
+    "gamification_elements": "Prominent XP-and-level system: (1) XP — users earn experience points upon completing each challenge; amount varies by difficulty level; drives level-up progression. (2) Levels — users advance through numbered levels as XP accumulates; level is displayed on their profile. (3) Achievements/Badges — milestone-based rewards unlocked for completing sets of challenges, reaching XP thresholds, maintaining activity, etc. (4) Leaderboard — users ranked by XP/activity; competitive element that encourages continued engagement (confirmed via edabit.com/leaderboard). (5) No explicit daily streak system publicly confirmed. [uncertain: whether daily streaks exist as a formal mechanic]",
+    "social_coding_features": "Moderate community features: (1) Solutions visible after solving — community solutions can be viewed once a challenge is completed. (2) User-authored challenges — registered users can contribute their own challenges to the platform, subject to review. (3) Collections — users can group challenges into custom collections. (4) Discussion/comment threads on individual challenges for questions and hints. No pair programming, live mentoring, or dedicated forum confirmed beyond challenge-level comments.",
+    "community_solution_visibility": "Visible after solving. Users can view other community members' solutions once they have successfully submitted a passing solution for a given challenge. Solutions are not accessible before completion."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes. All challenges are solved in a built-in browser-based code editor with syntax highlighting and an integrated test runner. Supported in-browser for all 8 languages: Python, JavaScript, Java, C#, C++, PHP, Ruby, and Swift. Users can switch languages for the same challenge where translations are available.",
+    "offline_or_local_execution": "Platform-dependent by default. No official CLI or exercise download system exists on the platform itself. However, a third-party open-source tool (edabit-downloader on GitHub) allows users to download challenge descriptions for local use. Official offline support is not provided.",
+    "primary_device_target": "Desktop. The in-browser IDE with code editor and test output panel is designed for desktop/laptop screens. No dedicated mobile app exists. Mobile browser access is possible but the editor experience is not optimized for small screens.",
+    "ai_assistance_integration": "No AI-powered hints or code generation features are confirmed as of early 2026. The platform offers a human-authored hints system within challenges to help users who are stuck. No AI tutor or code completion integration has been publicly announced. [uncertain: whether AI features have been added in recent platform updates]"
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "Python (2,500+ challenges): Strings, Lists/Arrays, Dictionaries, Mathematics, Recursion, Object-Oriented Programming, Sorting, Searching, Regular Expressions, Functional Programming, Number Theory, Logic/Conditionals, File I/O, and various topic tags. JavaScript (2,500+ challenges): Strings, Arrays, Objects, Mathematics, Regular Expressions, Recursion, Functional Programming, DOM/Browser (limited), Logic, Algorithms. Topic tag system is community-driven and less structured than Codewars. [uncertain: exhaustive list of all topic tags per language]",
+    "content_update_model": "Primarily community-contributed. Registered users can author and submit challenges, which are reviewed before becoming part of the public catalog. This is analogous to Codewars' beta kata system. There does not appear to be a dedicated editorial team producing original content, though some core challenges may be platform-authored. No AI-generated content confirmed.",
+    "content_volume_trajectory": "Stable to growing. The platform has maintained 10,000+ challenges since at least 2020, with community contributions continuing to expand the library. Growth rate appears slower than peak years (2018–2020), suggesting a stable but maturing library. [uncertain: recent annual growth rate of challenge library]",
+    "assessment_portability": "None. No certificates are issued. XP, levels, and achievements are platform-internal metrics only. There is no LinkedIn certification integration, no shareable credential, and no employer-recognized assessment output from Edabit. A profile URL can be shared informally.",
+    "target_career_outcome": "Skill building and coding habit formation — not explicitly career or interview-oriented. Edabit positions itself as a daily practice platform ('like Duolingo for coding'), emphasizing consistent micro-practice over job-readiness or interview preparation. The bite-sized challenge format is suited for beginners forming programming habits and intermediate learners reinforcing fundamentals, rather than preparing for FAANG-style technical interviews."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "subtopics_per_language",
+    "content_volume_trajectory",
+    "ai_assistance_integration",
+    "gamification_elements"
+  ]
+}

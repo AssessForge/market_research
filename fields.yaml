@@ -1,0 +1,118 @@
+topic: Coding exercise trail structure for programming languages
+
+fields:
+  # ─── Basic Info ───────────────────────────────────────────────────────────
+  - category: basic_info
+    fields:
+      - name: platform_name
+        description: Official name of the platform
+        detail_level: brief
+      - name: url
+        description: Primary website URL
+        detail_level: brief
+      - name: founding_year
+        description: Year the platform launched
+        detail_level: brief
+      - name: business_model
+        description: Free / Freemium / Paid / Open-source
+        detail_level: brief
+      - name: primary_languages
+        description: Programming languages the platform focuses on or covers
+        detail_level: moderate
+      - name: target_audience
+        description: Intended user base (beginners, intermediate, K-12, professionals, etc.)
+        detail_level: brief
+
+  # ─── Trail Structure ──────────────────────────────────────────────────────
+  - category: trail_structure
+    fields:
+      - name: difficulty_levels
+        description: Named difficulty tiers used (e.g., Beginner / Intermediate / Advanced or kyu system)
+        detail_level: moderate
+      - name: exercises_per_difficulty
+        description: Approximate number of exercises at each difficulty level per language/track
+        detail_level: detailed
+      - name: total_exercises_per_language
+        description: Total exercise count for a given language track (e.g., Python track end-to-end)
+        detail_level: moderate
+      - name: topic_ordering
+        description: How topics are sequenced within a trail (linear, branching, user-chosen, adaptive)
+        detail_level: detailed
+      - name: prerequisite_enforcement
+        description: Whether the platform enforces completing earlier exercises before unlocking later ones
+        detail_level: moderate
+      - name: trail_completion_signal
+        description: How the platform signals trail completion (certificate, badge, XP milestone, none)
+        detail_level: brief
+
+  # ─── Exercise Design ──────────────────────────────────────────────────────
+  - category: exercise_design
+    fields:
+      - name: exercise_types
+        description: Types of exercises used (coding challenge, multiple choice, fill-in-blank, project, video quiz, etc.)
+        detail_level: moderate
+      - name: exercise_grain_size
+        description: Typical scope of a single exercise — micro (1 concept, <10 lines), small (1 function), medium (complete program), large (multi-file project)
+        detail_level: moderate
+      - name: starter_code_pattern
+        description: Whether exercises provide starter/scaffold code or start from scratch
+        detail_level: brief
+      - name: expected_output_format
+        description: How correct answers are defined — exact stdout match, unit tests, visual output, manual review
+        detail_level: moderate
+      - name: error_feedback_granularity
+        description: Quality of error messages — generic pass/fail vs. line-level hints vs. step-by-step explanations
+        detail_level: moderate
+
+  # ─── Narrative & Gamification ─────────────────────────────────────────────
+  - category: narrative_and_gamification
+    fields:
+      - name: narrative_approach
+        description: Whether exercises use a story, theme, or context (RPG, real-world scenario, abstract puzzle, etc.)
+        detail_level: detailed
+      - name: gamification_elements
+        description: XP, streaks, leaderboards, badges, levels, virtual currency — which mechanisms are used and how prominent
+        detail_level: detailed
+      - name: social_coding_features
+        description: Community features — solution sharing, discussion, pair programming, mentoring, forums
+        detail_level: moderate
+      - name: community_solution_visibility
+        description: When and how other users' solutions are shown (after solving, always visible, never, mentor-only)
+        detail_level: moderate
+
+  # ─── Technology & Execution ───────────────────────────────────────────────
+  - category: technology_and_execution
+    fields:
+      - name: in_browser_ide
+        description: Whether the platform runs code in-browser (yes/no) and which languages are supported in-browser
+        detail_level: moderate
+      - name: offline_or_local_execution
+        description: Whether exercises can be completed locally via CLI, downloaded, or require the platform
+        detail_level: brief
+      - name: primary_device_target
+        description: Designed primarily for desktop, mobile, or both
+        detail_level: brief
+      - name: ai_assistance_integration
+        description: Any AI hints, tutors, or code generation features integrated into the exercise flow
+        detail_level: moderate
+
+  # ─── Content & Coverage ───────────────────────────────────────────────────
+  - category: content_and_coverage
+    fields:
+      - name: subtopics_per_language
+        description: Example list of subtopics covered for Python and/or JavaScript (e.g., list comprehensions, async/await, OOP)
+        detail_level: detailed
+      - name: content_update_model
+        description: How content is updated — community-contributed, editorial team, AI-generated, static (rarely updated)
+        detail_level: moderate
+      - name: content_volume_trajectory
+        description: Whether the platform is growing its exercise library, stable, or shrinking
+        detail_level: brief
+      - name: assessment_portability
+        description: Whether progress/certificates are exportable or recognized externally (LinkedIn, GitHub, employers)
+        detail_level: brief
+      - name: target_career_outcome
+        description: What the platform positions its trails as preparing users for (job-ready, interview prep, academic, hobby)
+        detail_level: moderate
+
+uncertain: []

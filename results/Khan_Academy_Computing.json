@@ -1,0 +1,51 @@
+{
+  "basic_info": {
+    "platform_name": "Khan Academy Computing",
+    "url": "https://www.khanacademy.org/computing",
+    "founding_year": 2006,
+    "business_model": "Free forever. Non-profit funded by donations and grants (Gates Foundation, Google, etc.). No paid tier for learners.",
+    "primary_languages": ["JavaScript (ProcessingJS / p5.js for visual/interactive)", "HTML/CSS", "SQL", "Python (limited, via newer courses)"],
+    "target_audience": "K-12 students (ages 10–18 primary), absolute beginners, classroom learners. Also used by self-taught adults as a free first step into programming."
+  },
+  "trail_structure": {
+    "difficulty_levels": ["Intro to JS (beginner)", "Advanced JS (intermediate)", "Intro to HTML/CSS (beginner)", "Advanced HTML/CSS (intermediate)", "Intro to SQL (beginner)", "Computer Science Principles (advanced)"],
+    "exercises_per_difficulty": "[uncertain] — Each course contains 20–60 exercises distributed across 4–10 units. 'Intro to JS: Drawing and Animation' has ~50 challenges. Exact per-difficulty breakdowns not published.",
+    "total_exercises_per_language": "[uncertain] — JavaScript track (Intro + Advanced + Games + Animations): approximately 100–150 coding challenges. HTML/CSS: ~60. SQL: ~40. Counts vary as content is updated.",
+    "topic_ordering": "Strictly linear within courses — units and lessons are locked in sequence. Students must progress through a unit's videos and exercises before the next unit unlocks. No adaptive reordering or branching.",
+    "prerequisite_enforcement": "Hard enforcement — units unlock only after completing prior units within a course. Cross-course prerequisites are suggested but not enforced.",
+    "trail_completion_signal": "Energy points (gamified internal currency), mastery badges (Meteorite → Moon → Earth → Sun → Black Hole), and course completion badges. No employer-facing certificate. Badges displayed on learner profile."
+  },
+  "exercise_design": {
+    "exercise_types": ["Interactive coding challenges (edit code in browser, see visual output live)", "Multiple-choice quizzes embedded in video lessons", "Talkthrough exercises (guided code walkthroughs, no output required)", "Project-style challenges (create a drawing, animation, or game)", "CS Principles-style written/conceptual exercises"],
+    "exercise_grain_size": "Micro to small — each exercise targets one concept (e.g., 'draw an ellipse at position x,y', 'add an if/else to change color on click'). Projects at unit end are small to medium.",
+    "starter_code_pattern": "Always provided — the editor is pre-filled with a visual scene or partial program. The learner modifies existing code to achieve the goal. Starting from scratch is rare.",
+    "expected_output_format": "Visual/behavioral output matching for JS (the program must produce a specific visual result or animation behavior). Multiple-choice quizzes: automatic correct/incorrect. SQL: query result matches expected table. No unit-test-based grading.",
+    "error_feedback_granularity": "Low to medium — JavaScript errors shown as console messages. No automated hint for wrong visual output (learner must visually compare). Hints available as 'get a hint' button (text-based nudge). No AI hint system."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Moderate narrative framing in some courses — Intro to JS uses a 'Winston the developer' character who explains concepts via short instructional videos. Exercises often have creative themes (draw a scene, make a game character move). Not an RPG or quest narrative, but friendlier than abstract puzzles.",
+    "gamification_elements": "Energy points earned per exercise/video; badge system (5 tiers: Meteorite to Black Hole); avatar customizable with earned badges; streak tracking ('practice days'); class leaderboards when used in classroom context. Gamification is prominent for K-12 engagement but lighter than dedicated platforms like Codédex.",
+    "social_coding_features": "Community programs section: learners can publish their JS sketches as 'programs,' vote on others' programs, and fork/remix them. Discussion threads under each lesson. No real-time collaboration. Classroom mode for teachers to assign content and view progress.",
+    "community_solution_visibility": "Community programs (published sketches) are publicly browsable and remixable. Exercise solutions themselves are not shared — but the community programs section effectively functions as an open gallery of user-created projects built with the skills taught."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — fully in-browser. JavaScript uses a split-pane editor (code left, live visual output right) powered by ProcessingJS (older courses) and p5.js (newer courses). SQL uses an in-browser query runner. HTML/CSS uses a live preview editor. No local setup required.",
+    "offline_or_local_execution": "Not supported — requires internet access and platform login. No downloadable exercise files or offline mode.",
+    "primary_device_target": "Desktop primary — the split-pane coding editor requires a reasonably sized screen. Mobile app (iOS/Android) supports video watching and some quiz exercises but not the full coding environment.",
+    "ai_assistance_integration": "Khanmigo — Khan Academy's AI tutor (GPT-4 based), available as a paid add-on (~$4/month for learners, free for teachers in the US). Khanmigo can explain concepts, provide Socratic hints, and review code without giving away answers. Not deeply integrated into the coding exercise flow by default."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "JavaScript (ProcessingJS/p5.js)": ["Drawing shapes (ellipse, rect, line)", "Colors (fill, stroke, RGB)", "Variables and expressions", "Animation (draw loop, frameCount)", "Interactivity (mouseX, mouseY, mouseClicked, keyPressed)", "Conditional logic", "Loops (for)", "Functions", "Arrays", "Objects and simulations", "DOM manipulation (newer courses)", "Object-oriented programming (advanced)"],
+      "SQL": ["SELECT basics", "Filtering (WHERE)", "Aggregation (GROUP BY, COUNT, SUM, AVG)", "Joins (INNER, OUTER)", "Creating and modifying tables (CREATE, INSERT, UPDATE, DELETE)", "Subqueries"]
+    },
+    "content_update_model": "Editorial team — Khan Academy produces content in-house with subject-matter educators. Not community-contributed. Updates happen slowly for core courses; newer topics (Python, AP CS Principles) were added in 2019–2022. ProcessingJS courses are older and rarely updated.",
+    "content_volume_trajectory": "Stable with occasional additions. Core JS/HTML/SQL courses have been stable since ~2016. New content (Python intro, updated CS Principles) added sporadically. Focus has shifted more toward Khanmigo AI tutor than new exercise volume.",
+    "assessment_portability": "Not exportable as formal credentials. Badges and energy points are profile-visible but not employer-recognized. Teacher dashboards track progress for classroom use. No LinkedIn integration or certificate download.",
+    "target_career_outcome": "Academic and foundational — not explicitly job-prep. Positioned as K-12 computational thinking and CS education. Learners who complete the full track gain foundational skills but need significantly more training for professional roles."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language"
+  ]
+}

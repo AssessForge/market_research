@@ -1,0 +1,111 @@
+{
+  "basic_info": {
+    "platform_name": "Scrimba",
+    "url": "https://scrimba.com",
+    "founding_year": 2017,
+    "business_model": "Freemium — free tier grants access to a subset of courses and scrims; Pro subscription (paid monthly or annually) unlocks all courses, career paths, bootcamp access, and community features. A Bootcamp tier (higher price) offers live mentoring and structured cohort experience.",
+    "primary_languages": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Python",
+      "SQL",
+      "Node.js",
+      "Vue.js"
+    ],
+    "target_audience": "Beginner to intermediate learners aiming to become frontend or fullstack web developers; career changers seeking job-ready skills; self-taught developers looking for structured, interactive learning; primarily adults, not K-12 focused."
+  },
+  "trail_structure": {
+    "difficulty_levels": "Courses are tagged as Beginner, Intermediate, or Advanced. Career Paths (e.g., Frontend Developer Career Path, React Developer Path) aggregate multiple courses into a curated sequence progressing from beginner to job-ready level. Individual courses also sequence topics from foundational to more complex within their scope.",
+    "exercises_per_difficulty": "[uncertain] — Scrimba does not publish explicit per-difficulty exercise counts. Estimated breakdown within the Frontend Developer Career Path (~70+ hours): beginner-level content (HTML/CSS basics, intro JavaScript) accounts for roughly 30–40% of lessons; intermediate (DOM, ES6, APIs, React) ~45–50%; advanced (TypeScript, performance, testing) ~10–20%. Each scrim lesson contains 1–5 interactive coding challenges embedded in the video.",
+    "total_exercises_per_language": "[uncertain] — Scrimba counts content in hours and lessons rather than discrete exercises. The Frontend Developer Career Path contains 1,000+ lessons/scrims; a large proportion are JavaScript and React. A standalone JavaScript course (e.g., 'Learn JavaScript') contains ~140 lessons. Python content is more limited (~50–80 lessons across available Python courses as of 2025).",
+    "topic_ordering": "Linear within courses and career paths — lessons are sequenced and presented in a fixed order set by the course author. Career Paths enforce a recommended module sequence (e.g., HTML → CSS → JavaScript → React). Learners can skip ahead but the platform's UX strongly nudges sequential progression. No adaptive or branching path logic.",
+    "prerequisite_enforcement": "Soft enforcement — the platform does not hard-lock later lessons behind completion of earlier ones. However, career paths present content in a recommended order and progress tracking is sequential. Free-tier users may be gated from advanced courses by the paywall rather than by prerequisite logic.",
+    "trail_completion_signal": "Certificate of completion — upon finishing a course or career path, learners receive a shareable completion certificate hosted on their Scrimba profile. Career path certificates are highlighted as portfolio-worthy and can be shared to LinkedIn."
+  },
+  "exercise_design": {
+    "exercise_types": [
+      "Interactive scrim challenges — the instructor pauses the video and the learner edits the exact code from the recording directly in the browser; the most distinctive Scrimba format",
+      "Coding challenges embedded in lessons (implement a feature or fix a bug in the paused scrim environment)",
+      "Solo projects (open-ended mini-projects at the end of modules, built from a provided design spec or brief)",
+      "Multiple-choice knowledge checks (used in some courses between coding tasks)",
+      "Code-along exercises (follow the instructor's coding steps within the scrim)",
+      "Weekly challenges / community challenges (optional timed challenges posted to the community)"
+    ],
+    "exercise_grain_size": "Predominantly micro to small — most in-lesson challenges focus on a single concept (e.g., add an event listener, use array.map(), style a component) and require fewer than 15 lines of new code. Solo projects at module boundaries are medium (a complete small program or UI component). Final career path projects are large (multi-file applications).",
+    "starter_code_pattern": "Starter/scaffold code is always provided — the learner begins with the instructor's codebase exactly as it appears at the pause point in the video. This is a core feature of the scrim format: the learner inherits the full context (HTML, CSS, JS) established during the lesson up to that point.",
+    "expected_output_format": "[uncertain] — Scrimba uses a combination of visual output verification (the browser preview pane updates live as the learner types) and, for some challenges, automated test assertions (a test suite runs against the learner's code and shows pass/fail results). Not all challenges have automated tests; many rely on the learner comparing their visual output to the expected result shown in the video.",
+    "error_feedback_granularity": "Moderate — when automated tests are present, pass/fail feedback is shown per test case with descriptive names. The browser live-preview provides immediate visual feedback. Error console messages appear inline. There are no AI-generated line-level hints in the base scrim format; the learner can re-watch the instructor's solution video if stuck. Some Pro courses include explicit hint systems or solution reveals."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Practical real-world context rather than story or RPG narrative. Exercises are framed around building recognizable web UI components or small apps (e.g., a color scheme generator, a mobile UI, a password generator, a travel journal app). Some courses use a consistent running project as the narrative thread across all lessons (e.g., building a complete landing page incrementally), giving a mild project-arc coherence. No fantasy themes or character-driven storylines.",
+    "gamification_elements": "Moderate gamification: (1) XP points awarded for completing lessons and challenges, visible on the learner's profile; (2) Streaks — daily streak counter encourages consistent practice; (3) Leaderboard — weekly XP leaderboard within the Scrimba community/Discord visible to Pro members; (4) Level system based on accumulated XP (e.g., levels tied to titles like 'Novice', 'Developer'); (5) Badges for completing courses and milestones; (6) No virtual currency. Gamification is more prominent than freeCodeCamp but less central than platforms like Codecademy.",
+    "social_coding_features": "Strong community focus, especially for Pro/Bootcamp tiers: (1) Discord community server (one of the largest coding learning communities, often cited at 100k+ members); (2) Community solution sharing — after completing a challenge, learners can share their scrim (a recorded version of their solution) with the community; (3) Code reviews from peers and mentors (Bootcamp tier); (4) Weekly community challenges with leaderboard; (5) Study groups; (6) Live Q&A sessions with instructors (Bootcamp). The ability to share a scrim (a shareable, interactive recording of one's own coding session) is a unique social feature.",
+    "community_solution_visibility": "After completing a challenge, learners can view shared solutions from other community members if those scrims have been posted publicly in the Discord or community feed. There is no automatic in-platform 'see all solutions' tab like Exercism or Codewars; sharing is opt-in and community-driven. Pro members have broader visibility through the community platform."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — all coding happens in Scrimba's proprietary browser-based scrim player, which embeds a code editor (supporting HTML, CSS, JavaScript, TypeScript, React/JSX, Python, and others) alongside a live preview pane and the instructor video. The scrim format allows learners to pause the video and edit the instructor's exact code in-place. No local setup is required.",
+    "offline_or_local_execution": "Not supported for offline use — the scrim format is entirely platform-dependent and requires an internet connection and the Scrimba web player. Learners cannot download scrims or run exercises locally. Solo projects can be exported or reproduced locally, but the interactive lesson experience is browser-only.",
+    "primary_device_target": "Primarily desktop — the scrim player with split video/editor/preview layout requires a sufficiently wide screen to be usable. A mobile experience exists but is significantly degraded for coding exercises. The platform recommends desktop for active learning.",
+    "ai_assistance_integration": "Yes — Scrimba integrated an AI tutor ('AI Tutor' feature, powered by GPT-4) into the scrim player, available to Pro subscribers. The AI tutor can answer questions about the current lesson's code, explain concepts, suggest fixes, and provide hints without leaving the exercise. As of 2024–2025, Scrimba has positioned AI-assisted learning as a core differentiator, also offering AI-focused courses (e.g., 'Learn AI Engineering', prompt engineering courses)."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "JavaScript": [
+        "Variables, data types, and operators",
+        "Functions (declarations, expressions, arrow functions)",
+        "Arrays and array methods (map, filter, reduce, forEach)",
+        "Objects and destructuring",
+        "DOM manipulation and event listeners",
+        "ES6+ features (template literals, spread/rest, optional chaining, nullish coalescing)",
+        "Asynchronous JavaScript (callbacks, promises, async/await)",
+        "Fetch API and working with REST APIs",
+        "Error handling (try/catch)",
+        "Modules (import/export)",
+        "Local storage and session storage",
+        "Functional programming concepts",
+        "Data structures and algorithms (introductory level)",
+        "Testing fundamentals (Jest)"
+      ],
+      "React": [
+        "JSX syntax",
+        "Functional components",
+        "Props and prop drilling",
+        "State with useState",
+        "useEffect and side effects",
+        "Event handling in React",
+        "Conditional rendering",
+        "Lists and keys",
+        "Forms and controlled components",
+        "Context API",
+        "Custom hooks",
+        "React Router",
+        "State management patterns",
+        "TypeScript with React"
+      ],
+      "Python": [
+        "Variables, data types, and operators",
+        "Control flow (if/else, for/while loops)",
+        "Functions",
+        "Lists, tuples, sets, dictionaries",
+        "String manipulation",
+        "File I/O",
+        "OOP (classes and objects)",
+        "Error handling",
+        "Modules and packages",
+        "Introduction to data science (NumPy, Pandas — limited coverage)"
+      ]
+    },
+    "content_update_model": "Editorial team and instructor-contributed. Scrimba courses are created by vetted instructors (both internal and external community educators) using the scrim recording format. The platform curates and publishes new courses regularly. Content is not open-source or community-editable in the way freeCodeCamp is. Courses are occasionally updated when technologies change (e.g., React 18 updates, new JavaScript features).",
+    "content_volume_trajectory": "Growing — Scrimba has been actively expanding its course catalog, particularly in AI/ML engineering, TypeScript, and advanced frontend topics. The Frontend Developer Career Path receives periodic updates. New AI-focused courses added in 2023–2025 represent a strategic growth area.",
+    "assessment_portability": "Completion certificates are hosted on the learner's Scrimba profile and are shareable via a public URL to LinkedIn and resumes. Scrimba is not accredited academically. The shareable scrim format (interactive code recordings) can serve as portfolio pieces. Some employers recognize Scrimba's Frontend Career Path certificate as a signal of practical skill, though recognition is informal.",
+    "target_career_outcome": "Job-ready for entry-level frontend and fullstack web developer roles. The platform explicitly markets its Frontend Developer Career Path as a route to a first developer job, including job search support, portfolio guidance, and interview prep content in the Bootcamp tier. Also positions AI engineering courses for learners wanting to build AI-powered applications."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "expected_output_format"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "basic_info": {
+    "platform_name": "HackerRank",
+    "url": "https://www.hackerrank.com",
+    "founding_year": 2012,
+    "business_model": "Freemium — core practice content is free for developers; monetization through B2B hiring/assessment products (HackerRank for Work, Skills Certifications, Screen, Interviews). No paid subscription tier for individual learners; employer-side tools are subscription-based.",
+    "primary_languages": [
+      "Python",
+      "Java",
+      "C",
+      "C++",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Ruby",
+      "Go",
+      "Scala",
+      "Swift",
+      "Kotlin",
+      "Rust",
+      "PHP",
+      "Perl",
+      "R",
+      "Haskell",
+      "Clojure",
+      "Bash/Shell",
+      "SQL",
+      "MySQL",
+      "Oracle SQL",
+      "DB2",
+      "TSQL"
+    ],
+    "target_audience": "Intermediate to advanced developers preparing for technical interviews and competitive programming; students and early-career engineers seeking skills certifications; employers screening candidates (B2B). Not primarily a beginner/learn-to-code platform."
+  },
+  "trail_structure": {
+    "difficulty_levels": "Four named difficulty levels used across challenges: Easy, Medium, Hard, and (in some domains) Expert. Subdomains (e.g., Python > Data Types, Python > Strings) implicitly increase difficulty as users progress through them. Skill-based certifications have their own assessed difficulty.",
+    "exercises_per_difficulty": "[uncertain] Approximate counts per domain vary widely. Python domain (~115 total challenges): ~45 Easy, ~50 Medium, ~20 Hard. SQL domain (~58 challenges): ~20 Easy, ~26 Medium, ~12 Hard. Data Structures domain (~110 challenges): ~30 Easy, ~45 Medium, ~35 Hard. Exact counts shift as challenges are added. No single authoritative public breakdown.",
+    "total_exercises_per_language": "[uncertain] Python domain: ~115 challenges. Java domain: ~100+ challenges. C++ domain: ~40+ challenges. SQL: ~58 challenges. JavaScript: ~40+ challenges. Algorithms domain (language-agnostic, largest): ~400+ challenges. Total platform-wide: 3,000+ challenges across all domains.",
+    "topic_ordering": "User-chosen within domains. Each domain (e.g., Python, Algorithms, Data Structures, SQL) contains subdomains (e.g., Introduction, Basic Data Types, Strings, Sets, Math, Itertools). Users can select any challenge within a subdomain in any order. Subdomains are listed roughly from foundational to advanced, but no hard ordering is enforced. No adaptive or branching path — it is a flat catalog organized by domain and subdomain.",
+    "prerequisite_enforcement": "Not enforced. Users can attempt any challenge in any order regardless of prior completions. There are no locks, prerequisites, or gated content. Difficulty filters and subdomain groupings serve as informal sequencing guides, but access is fully open.",
+    "trail_completion_signal": "Badges (domain completion badges and starred badges for full-domain completion) and HackerRank Skills Certifications (officially verified certificates for passing proctored assessments in areas such as Python, Problem Solving, SQL, Java, JavaScript, etc.)."
+  },
+  "exercise_design": {
+    "exercise_types": "Primarily algorithmic coding challenges (competitive-programming style): given a problem statement, write a complete function or program that reads from stdin and writes to stdout. Also: SQL query challenges, regex challenges, and shell/Bash scripting challenges. No multiple-choice, no fill-in-the-blank, no project-based exercises. Skills Certifications add timed multi-challenge assessments.",
+    "exercise_grain_size": "Small to medium. Most challenges require writing a single function or a short program (typically under 50 lines). The problem is self-contained (one input/output contract). No multi-file or project-scale exercises in the standard practice section. Contest problems can be medium complexity.",
+    "starter_code_pattern": "Yes, partially scaffolded. Most challenges provide a function signature stub (e.g., a function name and parameter list) plus boilerplate I/O handling (reading stdin, printing result). The solver fills in the function body. Some challenges provide a completely blank editor requiring full stdin/stdout wiring.",
+    "expected_output_format": "Exact stdout match against hidden test cases. The judge compares program output line-by-line against expected output. Whitespace and formatting must match exactly. No unit test framework visible to the user — pass/fail is reported per test case with the input and expected vs. actual output shown on failure.",
+    "error_feedback_granularity": "Moderate. For each submission, per-test-case results show: pass/fail, the input used, expected output, and actual output. Compilation errors and runtime errors (with stack traces) are shown. No step-by-step hints or explanations are given by the judge. Editorial solutions (written explanations and reference implementations) are often provided by HackerRank staff or the community and accessible after a challenge is attempted."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Abstract puzzle framing with occasional thematic flavor text. Challenge statements are written as math/CS problem descriptions (e.g., 'Given an array of integers, find the maximum sum subarray'). Some challenges have a light narrative wrapper (e.g., 'Alice and Bob are playing a game...') but this is purely cosmetic context, not a persistent story world or RPG system. No overarching narrative connecting challenges.",
+    "gamification_elements": "Moderate gamification: (1) Leaderboards — global and country-level rankings based on challenge scores; prominent on the platform, central to competitive identity. (2) Badges — awarded for completing domains (e.g., '5 Star Python', 'Gold Badge in SQL'); displayed prominently on public profile. Star ratings (1–5 stars) per domain based on cumulative score within that domain. (3) HackerRank Score — aggregate numeric score per domain displayed publicly. (4) Rank/percentile — developers can see their percentile relative to all users per domain. (5) Skills Certifications — verifiable certificates issued after proctored assessments. No XP leveling system, no streaks, no virtual currency.",
+    "social_coding_features": "Limited community features: (1) Discussion forums per challenge — users post questions, hints, and approaches; active on popular challenges. (2) Editorial solutions — official or community-written solution explanations unlocked after submission. (3) No pair programming, no mentoring system, no code reviews. Profile pages are public and shareable with employers. No dedicated forum outside challenge discussions.",
+    "community_solution_visibility": "Partially visible after submission. Editorials (official solution explanations) and community discussion posts become accessible once the user has attempted the challenge. Other users' code solutions are not directly viewable as a browseable list (unlike Exercism or Codewars), but discussion forum posts often contain solution code. Leaderboard shows top performers but not their code."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes. A full in-browser code editor (CodeMirror-based) supports all 30+ languages. Users write, compile, and run code directly in the browser with test input customization. Custom test cases can be entered manually before submission. No local setup required.",
+    "offline_or_local_execution": "Not natively supported. Challenges must be submitted through the HackerRank platform. There is no official CLI or downloadable exercise pack. Users can copy problem statements and test locally, but this is a manual workaround, not a supported workflow.",
+    "primary_device_target": "Desktop. The in-browser IDE, leaderboard dashboards, and challenge interface are designed for desktop/laptop use. No dedicated mobile app for practice; mobile browser experience is functional but not optimized.",
+    "ai_assistance_integration": "[uncertain] As of early 2026, HackerRank has been integrating AI features into its hiring/assessment products (e.g., AI-generated candidate reports, interview question suggestions for employers). On the developer-practice side, no official AI hint or code generation feature is embedded in the standard challenge flow. The platform has historically been anti-AI-assistance in competitive contexts to maintain assessment integrity."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "Python domain subdomains: Introduction, Basic Data Types, Strings, Sets, Math, Itertools, Collections, Date and Time, Errors and Exceptions, Classes, Built-ins, Python Functionals, Regex and Parsing, XML, Closures and Decorators, NumPy, Debugging. SQL domain subdomains: Basic Select, Advanced Select, Aggregation, Basic Join, Advanced Join, Alternative Queries. Algorithms domain (language-agnostic): Warmup, Implementation, Strings, Sorting, Search, Graph Theory, Greedy, Dynamic Programming, Constructive Algorithms, Bit Manipulation, Recursion, Game Theory, NP Complete, Debugging.",
+    "content_update_model": "Editorial team plus community contributions. HackerRank staff curate the core challenge library and write official editorials. Community-submitted problems exist, particularly in contest contexts. The hiring/assessment product line drives new content aligned with current industry job requirements. Challenge updates are relatively infrequent for the core library.",
+    "content_volume_trajectory": "Stable to slow growth. The core practice challenge library has been largely stable since ~2018-2020. Growth is concentrated in the B2B assessment product (new question banks for hiring). The competitive programming contest calendar remains active. No major expansion of the free practice library in recent years.",
+    "assessment_portability": "High portability by design. HackerRank Skills Certifications (Python, Problem Solving, SQL, Java, JavaScript, Go, Angular, React, etc.) are issued as verifiable certificates shareable on LinkedIn, GitHub, and directly with employers. The platform was built partly to serve as a hiring signal. Employer integrations are a core product feature.",
+    "target_career_outcome": "Technical interview preparation and job market signaling. HackerRank explicitly positions its platform for interview readiness (FAANG-style algorithm interviews, take-home assessments) and credential signaling to employers. The B2B side (HackerRank for Work) means the platform is directly embedded in real hiring pipelines, making it one of the few platforms where practice directly mirrors actual hiring tests."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "ai_assistance_integration"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "basic_info": {
+    "platform_name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org",
+    "founding_year": 2014,
+    "business_model": "Open-source, donor-supported 501(c)(3) nonprofit; entirely free to learners with no paid tiers",
+    "primary_languages": [
+      "JavaScript",
+      "Python",
+      "HTML",
+      "CSS",
+      "SQL",
+      "C#",
+      "Bash"
+    ],
+    "target_audience": "Adults seeking career transition into tech; beginners to intermediate learners; self-taught developers preparing for entry-level jobs"
+  },
+  "trail_structure": {
+    "difficulty_levels": "No explicit named difficulty tiers within individual certifications. Certifications themselves progress from foundational (Responsive Web Design, JavaScript) to more advanced (Back-End Development & APIs, Machine Learning with Python). Within each certification, challenges are ordered from simpler to more complex concepts implicitly.",
+    "exercises_per_difficulty": "[uncertain] — freeCodeCamp does not publish per-difficulty breakdowns. Estimated: each certification contains roughly 200–300 interactive step-by-step challenges (micro to small scope) plus 5 required capstone projects. The JavaScript Algorithms and Data Structures certification is historically ~300 challenges; Responsive Web Design ~300 steps.",
+    "total_exercises_per_language": "[uncertain] — Approximate counts based on public curriculum data: JavaScript track (JavaScript Algorithms & Data Structures + Front-End Libraries) ~500+ challenges; Python track (Scientific Computing with Python + Data Analysis with Python + Machine Learning with Python) ~300+ challenges. Overall platform hosts 'thousands of interactive coding challenges' across all tracks.",
+    "topic_ordering": "Linear within each certification — learners must complete challenges in sequence. Certifications themselves are recommended in a suggested order (e.g., Responsive Web Design → JavaScript → Front-End Libraries → Back-End & APIs) but are not hard-locked. The v9 redesign (underway as of 2025/2026) reorganizes content into a unified Full-Stack Developer curriculum with modular blocks.",
+    "prerequisite_enforcement": "Soft enforcement — within a certification, challenges unlock sequentially and must be completed in order. Across certifications, users can jump to any certification without completing prior ones, though the platform recommends a sequence.",
+    "trail_completion_signal": "Verified certificate — upon completing all challenges and submitting 5 required projects, learners earn a shareable, permanent certificate linked to their freeCodeCamp profile (exportable to LinkedIn and resume)"
+  },
+  "exercise_design": {
+    "exercise_types": [
+      "Interactive step-by-step coding lessons (guided, fill-in or modify code in browser IDE)",
+      "Standalone coding challenges (implement a function or algorithm from scratch)",
+      "Labs (hands-on project-style tasks within a guided environment)",
+      "Workshops (structured multi-step exercises on a specific concept)",
+      "Quizzes (multiple-choice comprehension checks)",
+      "Reviews (summary exercises revisiting prior concepts)",
+      "Capstone projects (full free-form projects submitted via external URL, e.g., CodePen or GitHub)",
+      "Project Euler and Rosetta Code problems (algorithmic/math challenges, optional)"
+    ],
+    "exercise_grain_size": "Predominantly micro to small: most interactive lessons cover a single concept in under 10 lines of modified code. Algorithm challenges are small (1 function). Capstone projects are large (multi-file, complete applications).",
+    "starter_code_pattern": "Starter/scaffold code is provided for most interactive lessons — learners modify or extend existing code. Algorithm challenges often provide a function stub. Capstone projects start from scratch with only a requirements specification.",
+    "expected_output_format": "Automated unit tests (JavaScript test suite runs in-browser via a test runner; Python exercises use similar assertion-based tests). Each challenge has a predefined set of test cases that must all pass. Capstone projects are reviewed by automated checks where possible; some require manual self-certification by the learner.",
+    "error_feedback_granularity": "Test-level feedback: the platform shows which specific test assertions passed or failed with descriptive test names (e.g., 'Your function should return X when given Y'). Error messages are moderate quality — better than generic pass/fail but typically do not provide line-level hints or step-by-step explanations. The v9 redesign introduces improved feedback in workshops and labs."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Minimal narrative framing. Exercises use real-world context (e.g., 'build a tribute page', 'create a budget calculator', 'build a cash register') rather than story or RPG themes. Some newer curriculum blocks use project-based scenarios (e.g., building a cafe menu, a city skyline) as practical context, but there is no overarching storyline or character-driven narrative.",
+    "gamification_elements": "Minimal gamification compared to competitors. Features include: (1) points awarded per completed challenge visible on user profile; (2) streak tracking (days of consecutive activity) on the user dashboard; (3) no leaderboards, no XP levels, no virtual currency, no badges beyond the certificate itself. The platform deliberately de-emphasizes gamification in favor of intrinsic motivation and real project output. The certificate is the primary completion reward.",
+    "social_coding_features": "Active community forum (forum.freecodecamp.org) for discussion and help-seeking; Discord server; freeCodeCamp News publication (technical articles by community members); YouTube channel; no built-in pair programming or mentoring features within the platform itself; solution sharing via forum posts.",
+    "community_solution_visibility": "[uncertain] — After completing a challenge, there is no built-in feature to browse other users' solutions directly in the platform. Learners commonly share solutions on the forum. The platform does not show a 'community solutions' tab after submission the way some competitors (e.g., Exercism) do."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — all interactive coding challenges run in a browser-based code editor (Monaco Editor). Supported in-browser: JavaScript, HTML/CSS, Python (via Pyodide or similar), SQL, and others depending on the track. A mobile app also supports in-browser coding.",
+    "offline_or_local_execution": "Not designed for offline/local use. The curriculum requires the freeCodeCamp platform. However, the open-source codebase can be run locally for contributors. Capstone projects can be built locally and submitted via URL.",
+    "primary_device_target": "Primarily desktop; mobile app available (iOS and Android) with limited exercise support. The in-browser IDE and step-by-step challenges work best on desktop.",
+    "ai_assistance_integration": "[uncertain] — As of early 2026, freeCodeCamp does not have deeply integrated AI hints or tutors within the exercise flow in the stable curriculum. The v9 redesign and recent 2025 updates introduced some AI-assisted features (e.g., AI-powered hints in labs/workshops), but broad rollout and scope are not fully confirmed in public sources."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "JavaScript": [
+        "Variables and data types",
+        "Functions and scope",
+        "Arrays and array methods",
+        "Objects and OOP",
+        "ES6+ features (arrow functions, destructuring, spread/rest, template literals, promises)",
+        "Regular expressions",
+        "Debugging",
+        "Data structures (stacks, queues, linked lists, trees, graphs)",
+        "Sorting and search algorithms",
+        "Dynamic programming",
+        "Functional programming",
+        "Intermediate algorithm scripting",
+        "React (via Front-End Libraries certification)",
+        "Redux",
+        "jQuery"
+      ],
+      "Python": [
+        "Variables and data types",
+        "Control flow (if/else, loops)",
+        "Functions",
+        "Lists, tuples, sets, dictionaries",
+        "String manipulation",
+        "File I/O",
+        "OOP (classes, inheritance)",
+        "Lambda functions",
+        "List comprehensions",
+        "Error handling",
+        "Data analysis with NumPy and Pandas",
+        "Data visualization with Matplotlib",
+        "Machine learning fundamentals (TensorFlow/Keras)",
+        "Neural networks",
+        "College Algebra with Python (math-focused track)"
+      ]
+    },
+    "content_update_model": "Community-contributed and editorial team hybrid. The curriculum is open-source (GitHub); contributors can submit issues and pull requests for corrections and new content. The core team reviews and merges changes. Major redesigns (e.g., v9) are driven by the freeCodeCamp editorial team.",
+    "content_volume_trajectory": "Growing — the platform has been steadily adding certifications (C# with Microsoft, language certifications in English/Spanish/Chinese, v9 full-stack curriculum) and expanding existing tracks. The v9 redesign (underway as of 2025/2026) represents a significant expansion with 700+ curriculum blocks.",
+    "assessment_portability": "Certificates are hosted on the learner's freeCodeCamp public profile URL and are shareable directly to LinkedIn. Recognized informally by some employers as a signal of self-taught initiative, but not accredited academically. No GitHub integration for certificates; projects are hosted externally (CodePen, GitHub, Replit) and linked.",
+    "target_career_outcome": "Job-ready for entry-level front-end, back-end, or full-stack developer roles. The platform explicitly positions itself as a path to a first developer job, citing thousands of alumni who secured developer positions annually. Also useful for interview preparation (Coding Interview Prep section with algorithmic challenges)."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "community_solution_visibility",
+    "ai_assistance_integration"
+  ]
+}

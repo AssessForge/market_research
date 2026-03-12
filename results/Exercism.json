@@ -1,0 +1,71 @@
+{
+  "basic_info": {
+    "platform_name": "Exercism",
+    "url": "https://exercism.org",
+    "founding_year": 2013,
+    "business_model": "Free / Open-source (not-for-profit, donation-supported; Insiders membership for supporters at $10+/month or via reputation contributions)",
+    "primary_languages": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C++",
+      "Go",
+      "Rust",
+      "Ruby",
+      "PHP",
+      "TypeScript",
+      "C#",
+      "Swift",
+      "Kotlin",
+      "Haskell",
+      "Elixir",
+      "Clojure",
+      "F#",
+      "Scala",
+      "R",
+      "Dart",
+      "Julia",
+      "and 61 more (81 tracks total)"
+    ],
+    "target_audience": "Beginners through advanced learners; anyone seeking programming fluency in a specific language; learners interested in idiomatic, mentor-reviewed code; socially mobile learners (explicit mission for economic accessibility)"
+  },
+  "trail_structure": {
+    "difficulty_levels": "Two exercise categories with different difficulty signals: (1) Concept Exercises — no explicit difficulty rating; ordered by prerequisite dependency tree (syllabus graph); (2) Practice Exercises — rated on a 1–10 numeric scale mapped to Easy (1–3), Medium (4–7), Hard (8–10). No named tiers like 'Beginner/Intermediate/Advanced.'",
+    "exercises_per_difficulty": "Python track (153 total: ~23 concept exercises + ~130 practice exercises): practice exercises span difficulty 1–9; exact counts per difficulty band not publicly surfaced as aggregate stats. JavaScript track: 158 exercises across 37 concepts. Exercism-wide: 8,072+ exercises across 81 tracks. [uncertain: exact per-difficulty counts per language]",
+    "total_exercises_per_language": "Varies by track. Python: ~153 exercises (23 concept + 130 practice). JavaScript: 158 exercises (37 concepts). Java: ~249K enrolled, exact exercise count not confirmed. [uncertain: exact totals for non-Python/JS tracks]",
+    "topic_ordering": "Hybrid: Concept Exercises follow a branching prerequisite dependency graph (syllabus tree) — each concept exercise declares prerequisites, forming a DAG that enforces foundational concepts before advanced ones. Practice Exercises are freely selectable in any order after prerequisites are met. The overall structure is branching/graph-based for concept exercises, user-chosen for practice exercises.",
+    "prerequisite_enforcement": "Yes, enforced for Concept Exercises: each exercise declares 'prerequisites' (list of concepts that must be completed first) and 'concepts' (what it teaches). Students cannot access a concept exercise until all prerequisites are completed. Practice exercises also list prerequisites but enforcement is softer — students can attempt practice exercises more freely.",
+    "trail_completion_signal": "Badges and reputation points (not a formal certificate). Completing a track earns badges; reputation is accumulated through submissions, mentoring, and contributions. No formal, employer-recognized certificate is issued."
+  },
+  "exercise_design": {
+    "exercise_types": "Two types: (1) Concept Exercises — teach a specific programming concept through a themed story with explicit tasks; scaffolded with introduction, instructions, and task-specific hints. (2) Practice Exercises — open-ended coding challenges applying multiple learned concepts; less structured, broader scope. All exercises are coding challenges (no multiple choice, no video quizzes, no fill-in-the-blank).",
+    "exercise_grain_size": "Small to medium. Concept exercises are focused on 1–2 concepts with a small implementation scope (typically 1–3 functions). Practice exercises are small-to-medium (single-file implementation passing a test suite). No multi-file project-scale exercises.",
+    "starter_code_pattern": "Yes, stub files are always provided. Every exercise includes a stub implementation file as a starting point, plus a README.md with specifications and test files. Hints.md is optionally available. Concept exercises also include an exemplar solution visible to mentors.",
+    "expected_output_format": "Unit tests. Each exercise ships with a pre-written test suite; the student's implementation must pass all tests. Automated test runners are integrated into the platform (both in-browser and via CLI). Some tracks also have automated code analyzers (representers/analyzers) that provide additional stylistic feedback beyond pass/fail.",
+    "error_feedback_granularity": "Multi-layered: (1) Test runner output — test-level pass/fail with test names and assertion messages. (2) Automated code analysis — track-specific analyzers provide style/idiom feedback (e.g., 'consider using list comprehension'). (3) Human mentor feedback — detailed, conversational code review on idiomatic usage, language conventions, and design. Quality ranges from generic test-level messages (automated) to deep line-level explanations (mentor)."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Light thematic framing. Concept exercises use a short story or real-world scenario as context for the coding task (e.g., a themed narrative describing what to implement), but the story is a vehicle for learning, not an immersive RPG. Practice exercises are abstract puzzles or kata-style problems (e.g., 'Allergies', 'Zebra Puzzle', 'Palindrome Products') without a persistent narrative world. No overarching storyline connecting exercises.",
+    "gamification_elements": "Moderate gamification: (1) Reputation points — earned by submitting exercises, mentoring, contributing to tracks; displayed on profile. (2) Badges — awarded for milestones (e.g., completing a track, contributing, mentoring); Insiders unlock exclusive rare badges over time. (3) Student enrollment counts — publicly visible per track (social proof). (4) Favorites — users can bookmark solutions. (5) GitHub Sync — progress backed up to GitHub. No XP level-up system, no streaks, no leaderboards. Gamification is understated compared to platforms like Duolingo or Codecademy.",
+    "social_coding_features": "Strong community model: (1) Human mentoring — free, asynchronous mentor sessions per exercise; mentors review code and provide conversational feedback. (2) Community solutions — visible after solving. (3) Discussion threads on exercises. (4) Discord server for real-time community chat. (5) Forum (forum.exercism.org) for longer discussions. (6) Contributors can become track maintainers or exercise authors. No pair programming or live coding features.",
+    "community_solution_visibility": "Available after solving: users can view other students' solutions once they have submitted their own solution. Solutions are not visible before submission. Mentors can see all submitted solutions. Approaches and articles (alternative solution strategies) are also available post-solve for some exercises."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes. An in-browser editor is available for all 81 language tracks, supporting code writing and execution without local setup. The editor integrates the test runner so students can run tests in-browser. ChatGPT Help Integration is available in the online editor for Insiders members.",
+    "offline_or_local_execution": "Strongly supported via CLI. The Exercism CLI tool allows downloading exercises locally, solving them in any local environment, and submitting via 'exercism submit'. Local execution uses the language's native test runner. Offline work is a first-class, recommended workflow.",
+    "primary_device_target": "Desktop. The CLI-first model and code editor interface are designed for desktop/laptop use. No dedicated mobile app; mobile browser use is possible but not the primary design target.",
+    "ai_assistance_integration": "Optional/Insiders-only. ChatGPT integration is available inside the online editor as 'ChatGPT Help' for Insiders members (donors or high-reputation contributors). It provides contextual help for getting unstuck. The platform explicitly notes it is 'often brilliant, sometimes totally wrong.' Core learning is human-mentor-driven; AI assistance is a supplementary perk, not embedded in the base learning flow."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": "Python (23 concept exercises covering): basics, booleans, conditionals, comparisons, numbers, strings, string methods, string formatting, lists, list methods, tuples, dicts, dict methods, sets, loops, generators, generator expressions, comprehensions, classes, class inheritance, class composition, class customization, operator overloading, rich comparisons, functions, function arguments, anonymous functions, higher-order functions, decorators, functools, itertools, enums, error handling, user-defined errors, type hinting, regular expressions, recursion, context managers, descriptors, unpacking/multiple assignment, file I/O. JavaScript (37 concept exercises): closures, and 36 other JS-specific concepts (full list not publicly enumerated in scraped content). [uncertain: complete JS concept list]",
+    "content_update_model": "Community-contributed. All exercises, tracks, and content are maintained by volunteer contributors and track maintainers via open-source repositories on GitHub (github.com/exercism). New exercises are scaffolded with tooling (configlet), reviewed by maintainers, and released as 'beta' before becoming active. No editorial team or AI-generated content.",
+    "content_volume_trajectory": "Growing. The platform has expanded from its 2013 origins to 81 tracks and 8,072+ exercises as of 2026. New tracks and exercises are added through community contributions. Some older exercises are deprecated rather than deleted.",
+    "assessment_portability": "Limited. No formal certificates are issued. Badges and reputation are platform-internal. Solutions are exportable to GitHub via GitHub Sync (Insiders feature). No LinkedIn certification integration or employer-recognized credentials. Progress is not portable outside the platform.",
+    "target_career_outcome": "Language fluency and idiomatic coding skill. Exercism positions itself as preparation for writing professional-quality, idiomatic code in a specific language — not explicitly interview prep or job-readiness. The mission emphasizes mastery and social mobility. Suitable as a complement to interview prep (code quality) but not a dedicated LeetCode-style interview prep tool."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "subtopics_per_language"
+  ]
+}

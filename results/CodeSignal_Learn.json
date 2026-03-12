@@ -1,0 +1,94 @@
+{
+  "basic_info": {
+    "platform_name": "CodeSignal Learn",
+    "url": "https://codesignal.com/learn",
+    "founding_year": "2024 (CodeSignal itself founded 2015; Learn platform launched February 2024)",
+    "business_model": "Freemium — free tier with limited AI interactions (energy system); premium subscription ~$24.99/month (annual ~50% off)",
+    "primary_languages": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "TypeScript",
+      "Ruby",
+      "C++",
+      "C#",
+      "Swift",
+      "SQL",
+      "React",
+      "Go",
+      "Rust"
+    ],
+    "target_audience": "Professionals and career-switchers seeking job-readiness and interview prep; also beginners and intermediate developers; enterprise teams for upskilling/reskilling"
+  },
+  "trail_structure": {
+    "difficulty_levels": "Not formally named tiers; learning paths range from beginner (Introduction to Programming) to intermediate (Clean Code, Full-Stack) to advanced (Interview Prep, Algorithms & Data Structures). Cosmo AI assesses learner level on intake and adapts path accordingly.",
+    "exercises_per_difficulty": "[uncertain] — Exact counts per difficulty not publicly documented. Individual courses typically contain 8–15 lessons with multiple practices each (one example course: 8 lessons, 38 practices). Path complexity varies; beginner paths likely 50–150 practice items, advanced paths (interview prep) likely 100–300+.",
+    "total_exercises_per_language": "[uncertain] — Platform lists 2,300+ courses total across all subjects. For Python specifically, dozens of courses and learning paths exist (Introduction to Python, Python for Beginners, Interview Prep with Python, Clean Code in Python, etc.), suggesting hundreds to thousands of individual practice exercises across the full Python catalog.",
+    "topic_ordering": "Adaptive and structured. Within a learning path, topics are sequenced linearly by the editorial/AI team to build progressively. Cosmo AI also creates personalized paths based on learner's stated goals and assessed skill level. Users can browse and select individual courses freely, but within a course the lesson order is fixed.",
+    "prerequisite_enforcement": "Soft enforcement — within a course, lessons are sequenced and must generally be completed in order. Across courses and paths, users can browse and start freely; there is no hard lock preventing access to advanced material without completing beginner courses.",
+    "trail_completion_signal": "Certificates — learners receive free completion certificates for courses and learning paths, shareable on LinkedIn. Industry assessments (Learn Assessments) provide skills credentials recognized by 100+ employers."
+  },
+  "exercise_design": {
+    "exercise_types": [
+      "Coding challenges (write/complete a function in an in-browser IDE)",
+      "Practice problems (algorithm and data structure exercises)",
+      "Lesson-based guided coding (step-by-step with Cosmo AI feedback)",
+      "Real-world scenario simulations (job-context problems)",
+      "Multiple-choice concept checks (within lessons)",
+      "Short micro-course swipe-through lessons (on mobile Cosmo app)"
+    ],
+    "exercise_grain_size": "Primarily micro to small — lessons target a single concept or function (e.g., mastering Python dictionaries, applying a data structure). The platform emphasizes short sessions that fit into a busy schedule. Some advanced paths include medium-scope problems (complete algorithmic solutions). Large multi-file projects are not a primary format.",
+    "starter_code_pattern": "Starter code provided — the system generates a scaffold containing the desired function name and input parameter names. Learners fill in the implementation. Cosmo provides contextual hints without requiring the learner to fully re-explain the problem.",
+    "expected_output_format": "Unit tests — submitted code is evaluated against a set of test cases. Sample test cases are shown to learners; hidden test cases run on submission. Pass/fail determined by automated test runner.",
+    "error_feedback_granularity": "High granularity via Cosmo AI — beyond pass/fail, Cosmo provides step-by-step explanations, targeted hints, and conceptual guidance. Cosmo already knows the lesson context and learner history, so a simple question like 'what am I doing wrong?' yields relevant, personalized feedback. Responses are cross-checked by multiple LLMs for accuracy."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Primarily professional/real-world scenario framing rather than RPG or story. Exercises are presented in a job-relevant context (e.g., debugging a button, writing a formula for a business scenario). The mobile Cosmo app uses conversational AI interactions styled as a friendly tutor rather than a narrative character. No RPG or fantasy theme — the brand leans into 'career readiness' as the motivating frame.",
+    "gamification_elements": "Energy system (free users have 5 energy bars consumed per AI interaction or code evaluation; recharges every 4 hours); premium 'Cosmo+' unlocks unlimited energy. Completion certificates and shareable credentials act as achievement signals. The platform references 'gamified learning and skills profiles that grow along with learners.' Community of 1M+ users provides social proof. Specific XP points, leaderboards, or streak counters are [uncertain] — not prominently documented in public sources.",
+    "social_coding_features": "[uncertain] — CodeSignal overall has a community of 1M+ users. The Learn platform does not prominently advertise forums, pair programming, or mentoring. Solution discussion exists informally (GitHub communities, external forums). No explicit mention of in-platform discussion threads or community solution comments for Learn courses.",
+    "community_solution_visibility": "[uncertain] — Not explicitly documented for CodeSignal Learn. The broader CodeSignal platform (Arcade/Practice) has historically allowed users to view others' solutions after submitting. It is unclear whether CodeSignal Learn courses expose community solutions after completing a lesson."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — full in-browser IDE available on the web platform (codesignal.com/learn). Supports Python, JavaScript, Java, TypeScript, Ruby, C++, C#, Swift, SQL, Go, and more. The IDE includes autocomplete and is integrated with Cosmo AI. Designed to simulate a real development environment.",
+    "offline_or_local_execution": "No offline or local execution — the platform requires an internet connection. Exercises must be completed in CodeSignal's cloud IDE. A mobile app (Cosmo, iOS and Android) exists for on-the-go learning, but coding exercises still run in the cloud.",
+    "primary_device_target": "Primarily desktop (web-based IDE for coding). A dedicated mobile app (Cosmo) launched on iOS in August 2025 and Android shortly after, targeting micro-learning and non-coding content (business, AI concepts). Heavy coding exercises are better suited to desktop.",
+    "ai_assistance_integration": "Core feature — Cosmo is an AI tutor built directly into the IDE and learning flow. It creates personalized learning paths, provides real-time hints, evaluates code, explains errors in context, and adapts to each learner's pace and style. Cosmo uses an orchestration of multiple LLMs cross-checked for accuracy. Claimed to improve learning retention by 3x."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python": [
+        "Variables, data types, and string operations",
+        "Lists, tuples, sets, and dictionaries",
+        "Control flow: if/elif/else",
+        "For and while loops, Pythonic iteration patterns",
+        "Functions, parameters, variable scope",
+        "Exception handling and error management",
+        "Object-oriented programming (classes, inheritance)",
+        "Hashing, dictionaries, and sets (advanced)",
+        "Algorithms and data structures (linked lists, trees, graphs, dynamic programming)",
+        "Clean code principles: DRY, KISS, SOLID",
+        "Coding interview preparation (algorithmic problem-solving)",
+        "Data science and machine learning fundamentals"
+      ],
+      "JavaScript": [
+        "JavaScript fundamentals (variables, functions, scope)",
+        "DOM manipulation and front-end development",
+        "Async/await and Promises",
+        "Full-stack JavaScript development",
+        "React framework",
+        "TypeScript integration"
+      ]
+    },
+    "content_update_model": "Editorial team-created content developed with subject matter experts, AI-assisted. CodeSignal produces courses in-house (not community-contributed). The platform actively adds new content — new learning paths and courses added regularly (e.g., Generative AI for Everyone in 2025, AWS partnership content). Not community-contributed in the open-source sense.",
+    "content_volume_trajectory": "Growing — platform launched with hundreds of courses in February 2024 and has expanded to 2,300+ courses by 2026. Active partnerships (AWS) adding new learning paths. Mobile app launched August 2025 with 300+ additional micro-courses.",
+    "assessment_portability": "Strong — completion certificates are free and shareable directly to LinkedIn. CodeSignal scores (from industry assessments) can be added as LinkedIn certifications. Over 100 employers accept CodeSignal assessment scores. Learn Academies embed skills validation into the learning journey with employer-recognized credentials.",
+    "target_career_outcome": "Job-readiness and interview prep — primary positioning is preparing learners for technical job interviews and demonstrating career-ready skills to employers. Also targets professional upskilling/reskilling within organizations (B2B). Not academic or hobbyist-focused; explicitly aims at employability and skill validation recognized by real employers."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "gamification_elements (XP points, leaderboards, streaks — not confirmed)",
+    "social_coding_features",
+    "community_solution_visibility"
+  ]
+}

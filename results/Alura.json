@@ -1,0 +1,56 @@
+{
+  "basic_info": {
+    "platform_name": "Alura",
+    "url": "https://www.alura.com.br",
+    "founding_year": 2013,
+    "business_model": "Paid subscription (no meaningful free tier). Plans: Plus, Pro, and Ultra Lab, billed annually in BRL. 7-day cancellation guarantee. Part of Grupo Alun (since 2025, also including FIAP and PM3).",
+    "primary_languages": ["Python", "JavaScript", "TypeScript", "Java", "PHP", "Node.js", "C#/.NET", "Go", "Rust", "Kotlin", "Swift", "C", "C++", "Dart/Flutter"],
+    "target_audience": "Brazilian and Latin American professionals seeking career development or transition into tech; all levels from beginners to advanced; also serves companies via B2B plans (Alura Para Empresas). Primary language: Portuguese (PT-BR)."
+  },
+  "trail_structure": {
+    "difficulty_levels": "No standardized named difficulty tiers enforced platform-wide. Courses described informally as 'do zero/iniciante' (beginner), 'intermediário', and 'avançado'. Descriptive labels, not a gated system.",
+    "exercises_per_difficulty": "[uncertain] — Alura does not publish per-difficulty exercise counts. The 'Praticando Python' formation (8 courses, 28 hours) is entirely practice-focused. Exact counts are not publicly disclosed.",
+    "total_exercises_per_language": "[uncertain] — Python has 50+ courses and 8 dedicated formations; JavaScript has 45+ courses. Estimated 100–300 distinct exercise activities for a full Python track, unconfirmed.",
+    "topic_ordering": "Linear and curated within formations — courses inside a formation are presented in a fixed recommended sequence. Learners can technically skip ahead. Individual courses follow a linear video-lesson sequence. The broader catalog outside formations is user-chosen.",
+    "prerequisite_enforcement": "Soft enforcement. Platform recommends a formation sequence but does not technically block access to later courses before completing earlier ones.",
+    "trail_completion_signal": "Certificate — issued per individual course and per completed formation, shareable on LinkedIn and professional profiles. Widely recognized in the Brazilian tech job market."
+  },
+  "exercise_design": {
+    "exercise_types": ["Video lessons with embedded multiple-choice quizzes", "Coding challenges ('desafios') — short tasks solved locally or in-browser", "Practice-focused courses ('Praticando' series) with hands-on exercises per subtopic", "Project-based activities — learners build small applications with instructor guidance", "Downloadable activity files for local execution", "Labs (Ultra Lab plan) — guided hands-on cloud/infrastructure exercises"],
+    "exercise_grain_size": "Predominantly small to medium. Most embedded exercises are small (1 function or short program). 'Praticando' courses target micro-to-small grain (one concept per session). Project-based activities are medium (complete programs).",
+    "starter_code_pattern": "[uncertain] — Varies by course. Many courses provide downloadable starter files or project scaffolds. Some challenge courses present a problem statement for coding from scratch.",
+    "expected_output_format": "[uncertain] — No uniform automated testing system documented publicly. Multiple-choice quizzes give immediate feedback. Coding challenge verification appears primarily self-checked (learner compares output to expected result) rather than automated unit tests.",
+    "error_feedback_granularity": "[uncertain] — Multiple-choice quizzes: immediate correct/incorrect with explanation. Coding challenges: self-check against expected output. Luri AI integration allows on-demand hints and code review with richer explanations."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Minimal narrative framing. Exercises use practical real-world professional contexts (building a stock management system, implementing an HR module, consuming a weather API). Some courses use a fictional company name (e.g., 'Bytebank', 'Adopet') for project continuity across a formation — professional scenario framing, not a game story.",
+    "gamification_elements": "[uncertain] — Limited gamification. Known: (1) Progress tracking — percentage completion per course/formation on learner dashboard; (2) Certificates as primary completion reward; (3) 'Alura Stars' — community recognition for active forum contributors. No confirmed streaks, public leaderboards, XP levels, or virtual currency.",
+    "social_coding_features": "Per-course discussion forum where learners post questions and instructors/monitors respond; Discord server with 130,000+ members, group mentorships, and collaborative study groups; 'Alura Stars' community recognition; no built-in pair programming; no public in-platform solution-sharing browser.",
+    "community_solution_visibility": "Not a prominent feature. The forum allows learners to share and discuss code after attempting exercises, but there is no dedicated 'view community solutions' flow after submission."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "[uncertain] — No general-purpose in-browser coding environment confirmed for all courses. Ultra Lab cloud labs run in a browser-based environment. General programming courses direct learners to install VSCode locally. A limited in-browser editor may exist for some challenge exercises but is not confirmed platform-wide.",
+    "offline_or_local_execution": "Hybrid — video content downloadable via mobile app for offline viewing. Coding exercises primarily intended for local execution (VSCode + local runtime). Lab exercises require platform access.",
+    "primary_device_target": "Primarily desktop — core learning experience (video courses + coding in local IDE) is designed for desktop. Mobile app available for video consumption; coding exercises not optimized for mobile.",
+    "ai_assistance_integration": "Luri — Alura's proprietary AI assistant available across all paid plans. Features: chat-based Q&A, image/Vision analysis for debugging screenshots, code review (paste code for feedback), personalized learning guidance and course recommendations. Positioned as an on-demand AI tutor/mentor."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python": ["Variables and data types", "Control flow", "Loops", "Strings and regex", "Lists and tuples", "Sets and dictionaries", "Functions", "Error handling (try/except)", "OOP (classes, encapsulation, inheritance, polymorphism, abstract classes)", "Async programming", "API integration", "JSON file handling", "Django / Flask / FastAPI", "Testing and code quality", "Microservices", "Domain-Driven Design", "Security (OWASP)", "Data Science (Pandas, NumPy)", "Machine learning"],
+      "JavaScript": ["Variables and data types", "Control flow and loops", "Functions and scope", "Arrays and array methods", "Objects", "DOM manipulation", "Form validation", "ES6+ features", "OOP", "Functional programming", "Promises and async/await", "HTTP requests and CRUD", "localStorage", "Regular expressions", "TypeScript", "Web accessibility (WAI-ARIA)", "Progressive Web Apps"]
+    },
+    "content_update_model": "Editorial team — Alura employs full-time instructors and a content production team. Not community-contributed in the open-source sense. New content released weekly.",
+    "content_volume_trajectory": "Growing — 2,183+ courses as of early 2026, with weekly new releases. Expanding since 2013 founding, adding new schools (AI, Innovation & Management). Grupo Alun membership suggests continued investment.",
+    "assessment_portability": "Certificates issued per course and per formation, shareable via unique URL and LinkedIn profile badges. Widely recognized in the Brazilian tech job market. Not formally MEC-accredited. No GitHub integration.",
+    "target_career_outcome": "Job-ready and career advancement — tracks prepare learners for professional roles (back-end developer, data scientist, mobile developer, DevOps engineer). B2B offering targets corporate training. Not primarily interview-prep focused."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language",
+    "starter_code_pattern",
+    "expected_output_format",
+    "error_feedback_granularity",
+    "in_browser_ide",
+    "gamification_elements"
+  ]
+}

@@ -1,0 +1,70 @@
+topic: Coding exercise trail structure for programming languages
+description: >
+  How major platforms structure beginner-to-advanced coding exercise trails
+  for Python, JavaScript, and other programming languages. Focus: number of
+  exercises per difficulty level, topic ordering, exercise types, and
+  narrative/storytelling approaches.
+
+items:
+  - name: freeCodeCamp
+    url: https://www.freecodecamp.org
+    notes: Open-source, project-based certifications; v9 redesign underway
+  - name: Exercism
+    url: https://exercism.org
+    notes: Mentor-guided, 67+ language tracks, community feedback model
+  - name: Codecademy
+    url: https://www.codecademy.com
+    notes: Interactive in-browser IDE, structured career paths
+  - name: CS50
+    url: https://cs50.harvard.edu
+    notes: Harvard free course, problem sets with autograder, C/Python/JS
+  - name: HackerRank
+    url: https://www.hackerrank.com
+    notes: Competitive programming + hiring platform, domain-based tracks
+  - name: Codewars
+    url: https://www.codewars.com
+    notes: Kata system (kyu/dan ranking), community-created challenges
+  - name: Alura
+    url: https://www.alura.com.br
+    notes: Brazilian platform, video + coding exercises, career tracks in PT-BR
+  - name: The Odin Project
+    url: https://www.theodinproject.com
+    notes: Full-stack open curriculum, project-heavy, no in-browser IDE
+  - name: LeetCode
+    url: https://leetcode.com
+    notes: DSA focus, 2500+ problems, interview prep, company-specific lists
+  - name: Codédex
+    url: https://www.codedex.io
+    notes: RPG narrative trail, Python/JS/SQL, gamified XP system for Gen Z
+  - name: CodeSignal Learn
+    url: https://codesignal.com/learn
+    notes: AI tutor Cosmo, adaptive learning paths, industry assessments
+  - name: Scrimba
+    url: https://scrimba.com
+    notes: Interactive scrim format (pause-and-edit video), frontend-focused
+  - name: DataCamp
+    url: https://www.datacamp.com
+    notes: Data science / Python / R focus, skill tracks + career tracks
+  - name: CodinGame
+    url: https://www.codingame.com
+    notes: 4.6M users, game-puzzle exercises, supports 25+ languages
+  - name: CodeCombat
+    url: https://codecombat.com
+    notes: K-12 hero/RPG game, Python and JavaScript, classroom mode
+  - name: Edabit
+    url: https://edabit.com
+    notes: 10,000+ bite-sized challenges, XP leveling, instant feedback
+  - name: Google Grasshopper
+    url: https://grasshopper.app
+    notes: JavaScript only, Google-backed, mobile-first, beginner-focused
+  - name: Khan Academy Computing
+    url: https://www.khanacademy.org/computing
+    notes: Visual JS (ProcessingJS), free forever, K-12 narrative approach
+  - name: Brilliant
+    url: https://brilliant.org
+    notes: Conceptual depth + interactive problems, math/CS/data science
+
+execution:
+  batch_size: 3
+  items_per_agent: 1
+  output_dir: ./coding-exercise-trails/results

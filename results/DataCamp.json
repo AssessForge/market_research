@@ -1,0 +1,118 @@
+{
+  "basic_info": {
+    "platform_name": "DataCamp",
+    "url": "https://www.datacamp.com",
+    "founding_year": 2013,
+    "business_model": "Freemium — limited free tier (first chapter of every course free, some practice exercises free); paid individual subscription (~$25/month billed annually or ~$39/month billed monthly); team and enterprise plans available; DataCamp for Classrooms (free for educators)",
+    "primary_languages": [
+      "Python",
+      "R",
+      "SQL",
+      "Julia",
+      "Scala",
+      "Shell (Bash)",
+      "Tableau",
+      "Power BI",
+      "Git"
+    ],
+    "target_audience": "Data practitioners at beginner to advanced professional level — aspiring data analysts, data scientists, data engineers, and ML engineers; working professionals upskilling in data science and analytics; also academia/classrooms via DataCamp for Classrooms"
+  },
+  "trail_structure": {
+    "difficulty_levels": "Three explicit tiers: Beginner, Intermediate, Advanced. Courses are individually tagged with one of these levels. Within career tracks and skill tracks, courses are sequenced from Beginner through Intermediate and occasionally Advanced, though most tracks conclude at Intermediate.",
+    "exercises_per_difficulty": "[uncertain] — DataCamp does not publicly publish per-difficulty exercise counts. Estimates based on course structure: Beginner courses typically contain 40–70 exercises across 4 chapters; Intermediate courses 50–80 exercises; Advanced courses 50–80 exercises. A full career track (10–15 courses) may contain roughly 500–900 total exercises. Practice problems (DataCamp Practice) add additional exercises per topic beyond course content.",
+    "total_exercises_per_language": "[uncertain] — Approximate totals: Python has the deepest coverage with 50+ courses, estimated 2,500–4,000+ exercises across all courses; R has 40+ courses, estimated 2,000–3,500+ exercises; SQL has 15+ courses, estimated 700–1,200 exercises. DataCamp Practice adds hundreds of standalone drill exercises per language on top of course exercises.",
+    "topic_ordering": "Linear within each course — learners progress chapter by chapter in fixed sequence. Within tracks (career tracks and skill tracks), courses are ordered in a recommended linear sequence. Learners can freely jump to any course or chapter regardless of completion status — there is no hard gating. Tracks provide a curated ordering but completion is tracked, not enforced.",
+    "prerequisite_enforcement": "Soft enforcement — no hard prerequisite locking. Learners can access any course or chapter directly without completing prior material. Tracks recommend a sequence and surface completion percentages, but do not block access. Some courses display a recommended prerequisites list as guidance only.",
+    "trail_completion_signal": "Statement of Accomplishment certificate — issued per course upon completing all chapters and exercises. Career track and skill track completion generates a separate track certificate. Certificates are shareable via URL and include a verification link; designed for LinkedIn and resume use."
+  },
+  "exercise_design": {
+    "exercise_types": [
+      "Interactive coding exercises (write or complete Python/R/SQL code in browser IDE, auto-evaluated)",
+      "Multiple choice questions (concept comprehension, no coding required)",
+      "Fill-in-the-blank exercises (complete a partial code snippet)",
+      "Drag-and-drop ordering exercises (arrange code blocks or steps in correct sequence)",
+      "Video lessons (5–10 minute instructional videos with embedded slide content, not graded)",
+      "DataCamp Projects (guided, notebook-based real-world data analysis projects with narrative and tasks)",
+      "DataCamp Competitions (Kaggle-style open-ended data challenges, leaderboard-ranked)",
+      "DataCamp Practice (standalone drill exercises outside course flow — flashcard-style with code execution)",
+      "Case studies (end-of-track or end-of-course applied exercises using real datasets)"
+    ],
+    "exercise_grain_size": "Predominantly micro to small — each interactive exercise covers a single concept or function call, typically 1–10 lines of code. Exercises are tightly scoped (e.g., 'use pd.merge() to join two DataFrames'). Projects are medium to large scope (multi-step analysis in a Jupyter-style notebook over a real dataset, spanning dozens of cells).",
+    "starter_code_pattern": "Starter/scaffold code is provided for virtually all interactive coding exercises — learners fill in specific lines, replace placeholders (___), or extend existing code blocks. Projects provide a pre-populated notebook with instructions in markdown cells and code cells to complete. Exercises almost never start from a blank slate.",
+    "expected_output_format": "Automated evaluation — the platform checks code output against expected results. For Python/R: output values, printed output, or object state (e.g., DataFrame shape, variable value) are compared. For SQL: query result sets are compared to expected tables. The system does not use a traditional unit test runner; it evaluates the script's runtime output directly. Projects use a mix of automated checks and expected output comparisons per task.",
+    "error_feedback_granularity": "Moderate quality — when code fails, the platform shows the error message from the interpreter (traceback for Python, error for R/SQL) plus a hint message authored by the course creator. Hints are contextual and exercise-specific (not generic pass/fail). A 'Show Solution' button is available after one or more failed attempts. Step-by-step explanations are not provided automatically, but the hint system and video lessons serve this function."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "Real-world data context rather than story or RPG narrative. Exercises are framed around realistic datasets and professional scenarios (e.g., 'Analyze sales data for a retail company', 'Clean a dataset of patient records', 'Build a recommendation system for an e-commerce platform'). Projects use named fictional or real companies with a narrative brief (e.g., 'You are a data analyst at a startup called Petal Power Hardware Supplies'). There is no overarching game storyline or character progression — the framing is professional and applied throughout.",
+    "gamification_elements": "Moderate gamification: (1) XP (experience points) awarded per completed exercise, chapter, and course — accumulated on the learner profile; (2) Streaks — daily learning streak tracked and displayed on the dashboard with streak freeze feature; (3) Leagues — weekly leaderboard system (Bronze → Silver → Gold → Diamond) ranking learners by XP earned that week within a cohort; (4) Badges — earned for milestones such as completing a track, achieving a streak length, or winning a competition; (5) No virtual currency; (6) Leaderboards exist within the Leagues feature and within Competitions. The gamification is visible but secondary to the professional credential signal.",
+    "social_coding_features": "Community features include: DataCamp Community (community.datacamp.com — Q&A forum, tutorials, data science articles written by practitioners); Slack community for subscribers; DataCamp Competitions with public leaderboards and solution sharing after competition closes; Workspace (cloud Jupyter notebooks) with public sharing. No built-in pair programming, mentoring matching, or live code review within the exercise flow.",
+    "community_solution_visibility": "Limited within exercises — after completing or using 'Show Solution', the learner sees the official solution only (no crowd-sourced solutions). In Competitions, solutions and notebooks can be shared publicly after the competition period ends, visible to all participants. The Community forum allows posting and viewing solutions to specific exercise questions."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "Yes — all interactive exercises run in a browser-based execution environment. Supported in-browser: Python (via a cloud backend, not Pyodide — full CPython environment with data science libraries pre-installed: NumPy, Pandas, scikit-learn, matplotlib, seaborn, TensorFlow, PyTorch, etc.), R (full R environment with tidyverse and other packages), SQL (PostgreSQL, MySQL dialects), Shell/Bash, Scala (via Spark). DataCamp Workspace is a separate full Jupyter notebook environment also running in-browser.",
+    "offline_or_local_execution": "No offline mode for course exercises — all execution is server-side in the cloud. Learners cannot download exercises for local completion. DataCamp Workspace notebooks can be downloaded as .ipynb files for local use, but course exercises are platform-locked.",
+    "primary_device_target": "Primarily desktop — the exercise IDE and video player are optimized for desktop browsers. A mobile app (iOS and Android) exists for consuming video lessons and some lighter exercises, but the full interactive coding experience is desktop-first.",
+    "ai_assistance_integration": "DataCamp AI (launched 2023–2024) is integrated across the platform: (1) AI-powered code assistant within DataCamp Workspace (similar to GitHub Copilot — code completion, explanation, debugging); (2) 'DataCamp AI' chatbot for asking questions about course concepts; (3) AI-generated personalized learning recommendations for next courses/tracks; (4) LearnAI — a dedicated learning path for AI/ML topics. As of 2024–2025, the AI assistant is available to premium subscribers within Workspace, with partial access in course exercises."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "Python": [
+        "Variables, data types, and operators",
+        "Control flow (if/else, for/while loops)",
+        "Functions and scope",
+        "Lists, tuples, sets, dictionaries",
+        "String manipulation",
+        "List comprehensions",
+        "Lambda functions and map/filter/reduce",
+        "Error handling and exceptions",
+        "Object-oriented programming (classes, inheritance, magic methods)",
+        "Modules and packages",
+        "File I/O",
+        "NumPy (array operations, broadcasting, linear algebra)",
+        "Pandas (DataFrames, groupby, merge, pivot, time series)",
+        "Matplotlib and Seaborn (data visualization)",
+        "Plotly (interactive visualization)",
+        "scikit-learn (classification, regression, clustering, pipelines, model evaluation)",
+        "Feature engineering and preprocessing",
+        "Unsupervised learning (PCA, k-means, hierarchical clustering)",
+        "Natural language processing (spaCy, NLTK, transformers)",
+        "Deep learning (TensorFlow, Keras, PyTorch)",
+        "Web scraping (BeautifulSoup, Scrapy, Selenium)",
+        "APIs and JSON handling",
+        "SQL integration (SQLAlchemy, psycopg2)",
+        "Apache Spark (PySpark for big data)",
+        "Statistical testing (SciPy, statsmodels)",
+        "Time series analysis and forecasting",
+        "Git and version control for data scientists"
+      ],
+      "R": [
+        "R syntax, vectors, and data types",
+        "Control flow and functions",
+        "Factors and categorical data",
+        "tidyverse (dplyr, tidyr, ggplot2, purrr, stringr, lubridate)",
+        "Data manipulation with dplyr (filter, select, mutate, group_by, summarize)",
+        "Data visualization with ggplot2",
+        "Data cleaning and reshaping (tidyr, pivot_longer/wider)",
+        "String manipulation (stringr, regex)",
+        "Date/time handling (lubridate)",
+        "Functional programming (purrr, apply family)",
+        "Statistical modeling (lm, glm, mixed effects models)",
+        "Hypothesis testing and ANOVA",
+        "Bayesian statistics",
+        "Machine learning (caret, tidymodels)",
+        "Time series (forecast, xts, tseries)",
+        "Text analysis (tidytext)",
+        "R Markdown and Shiny for reporting",
+        "Database access from R"
+      ]
+    },
+    "content_update_model": "Editorial team — DataCamp employs a dedicated curriculum team and partners with industry instructors (practitioners and academics) who develop courses. Instructors are contracted; content is not community-contributed in the open-source sense. DataCamp regularly retires outdated courses and publishes new ones as libraries and tools evolve. The platform publishes a changelog and retiring course notices to subscribers.",
+    "content_volume_trajectory": "Growing — DataCamp consistently adds new courses, tracks, and projects. As of 2024–2025, the platform offers 400+ courses, 50+ career and skill tracks, and 100+ projects. New tracks have been added for AI/LLM engineering, MLOps, and cloud data platforms. The library is expanding rapidly in the AI/ML domain.",
+    "assessment_portability": "Certificates (Statement of Accomplishment per course; track certificates) are shareable via permanent URL with a verification link and optimized for LinkedIn integration. DataCamp certificates are widely recognized within the data science community as a signal of practical skill, though they are not accredited by academic institutions. Some employers explicitly list DataCamp certifications as acceptable credentials. DataCamp also offers a proctored Data Analyst and Data Scientist Professional Certification (separate from course completion certificates) with timed exams and a practical case study component.",
+    "target_career_outcome": "Job-ready for data roles — specifically data analyst, data scientist, data engineer, ML engineer, and BI analyst positions. The platform explicitly markets career tracks as preparation for industry roles and partners with employers. DataCamp's Professional Certification is positioned as an interview differentiator. Also used for continuous upskilling by professionals already in data roles."
+  },
+  "uncertain": [
+    "exercises_per_difficulty",
+    "total_exercises_per_language"
+  ]
+}

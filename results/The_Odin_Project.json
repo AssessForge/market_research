@@ -1,0 +1,48 @@
+{
+  "basic_info": {
+    "platform_name": "The Odin Project",
+    "url": "https://www.theodinproject.com",
+    "founding_year": 2013,
+    "business_model": "Free / Open-source (donations accepted, no paid tier)",
+    "primary_languages": ["JavaScript", "Ruby", "HTML", "CSS", "SQL", "Ruby on Rails", "React", "Node.js", "PostgreSQL"],
+    "target_audience": "Beginner-to-intermediate self-taught developers seeking full-stack web development skills; not suitable for absolute beginners uncomfortable with self-directed learning"
+  },
+  "trail_structure": {
+    "difficulty_levels": ["Foundations (prerequisite)", "Full Stack JavaScript", "Full Stack Ruby on Rails"],
+    "exercises_per_difficulty": "Not applicable — curriculum is organized by course and project, not difficulty rating. Foundations: ~25 lessons + projects. Full Stack JS: 7 courses, ~30 projects. Full Stack Ruby: 8 courses, ~54 projects.",
+    "total_exercises_per_language": "JavaScript path: ~30 projects across 7 courses (Intermediate HTML/CSS, JavaScript, Advanced HTML/CSS, React, NodeJS, Getting Hired, plus Foundations). Ruby path: ~54 projects across 8 courses.",
+    "topic_ordering": "Strictly linear — lessons must be completed in order within each course. Courses must be completed in order within each path. No branching or adaptive reordering.",
+    "prerequisite_enforcement": "Soft enforcement — the platform cannot technically block access, but the curriculum design assumes prior Foundations completion and each lesson builds on the previous. Students who skip ahead regularly struggle.",
+    "trail_completion_signal": "No certificates, badges, or formal completion signal. Completion is marked by a portfolio of GitHub projects submitted and shared in community channels. No employer-facing credential."
+  },
+  "exercise_design": {
+    "exercise_types": ["Large project builds (primary)", "Reading comprehension with external resources", "External coding exercises (e.g., Exercism, JavaScript.info tasks)", "Self-assessed knowledge checks (embedded quiz questions, no grading)", "Research tasks"],
+    "exercise_grain_size": "Large — most exercises are multi-file, full-application projects (e.g., build a to-do list app, a chess game, a full Rails blog). Mini-exercises exist in Foundations but projects dominate.",
+    "starter_code_pattern": "No starter code provided. Students create repositories from scratch. Project specs are written in prose with requirements listed, not code scaffolding.",
+    "expected_output_format": "No automated checking. Students self-assess against the project spec, submit a GitHub repo link to the community, and optionally request peer review via Discord. No unit test grading.",
+    "error_feedback_granularity": "None from the platform. Feedback comes from Discord community members, mentors, or self-review against the project requirements list."
+  },
+  "narrative_and_gamification": {
+    "narrative_approach": "No narrative or storytelling. Real-world developer workflow framing: students set up a local dev environment, use Git/GitHub from day one, build real projects. Philosophy is 'learn by doing what real developers do.'",
+    "gamification_elements": "None. No XP, no streaks, no leaderboards, no badges, no virtual currency. The only progress indicator is a linear lesson completion tracker in the sidebar.",
+    "social_coding_features": "Discord server (100,000+ members) is the primary social layer: channels per course topic, project showcase channel, study groups. GitHub open-source curriculum with 6,800+ contributors.",
+    "community_solution_visibility": "Solutions are shared voluntarily in the Discord #project-showcase channel and via GitHub. The platform does not have a built-in solution-sharing mechanism; sharing is community-driven and optional."
+  },
+  "technology_and_execution": {
+    "in_browser_ide": "None. Local development environment is mandatory from Foundations. Students install VS Code, Node.js, Git, and a Linux-compatible terminal (WSL on Windows). This is a core design principle.",
+    "offline_or_local_execution": "Fully local. All exercises are completed on the student's own machine. Curriculum content requires internet access to read, but code is run locally.",
+    "primary_device_target": "Desktop only. Local dev environment setup requires a desktop OS (Linux, macOS, or Windows with WSL). Mobile is not supported.",
+    "ai_assistance_integration": "None built in. The platform discourages using AI to complete projects directly, as it undermines the learning-by-struggle philosophy. Community guidelines advise using AI as a reference, not a solution generator."
+  },
+  "content_and_coverage": {
+    "subtopics_per_language": {
+      "JavaScript": ["DOM manipulation", "Event handling", "OOP (factory functions, prototypes, classes)", "Async (promises, async/await, fetch)", "Testing (Jest)", "React (hooks, state, props, router)", "Node.js", "Express", "PostgreSQL", "Webpack/Vite", "Git workflows"],
+      "Ruby": ["OOP", "RSpec TDD", "Ruby on Rails (MVC, ActiveRecord, associations)", "REST APIs", "Authentication (Devise)", "Deployment (Heroku/Render)"]
+    },
+    "content_update_model": "Community-maintained open-source curriculum on GitHub (65,000+ commits, 6,800+ contributors). Core maintainer team reviews PRs. Content is regularly updated to reflect current industry practices.",
+    "content_volume_trajectory": "Stable with incremental growth. New lessons and projects added by community PRs. Major path restructuring happens occasionally (e.g., MongoDB removed in favor of PostgreSQL in 2023).",
+    "assessment_portability": "Not exportable as credentials. Students export their work as GitHub portfolios and project READMEs. No LinkedIn certificate, no employer-facing badge. Portfolio is the artifact.",
+    "target_career_outcome": "Job-ready as a full-stack web developer. Curriculum is explicitly designed to mirror real developer workflows (Git, local dev, building real projects). Many students report landing jobs after completion."
+  },
+  "uncertain": []
+}
