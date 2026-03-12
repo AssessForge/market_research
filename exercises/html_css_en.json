@@ -1,0 +1,1202 @@
+[
+  {
+    "topic": "html_css",
+    "subtopic": "html_structure",
+    "difficulty": "beginner",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "title": "Basic HTML Document Structure",
+    "statement": "Which of the following represents the correct minimal structure of an HTML5 document?",
+    "starter_code": "",
+    "expected_output": "<!DOCTYPE html><html><head><title>Page</title></head><body></body></html>",
+    "explanation": "A valid HTML5 document requires the DOCTYPE declaration, an <html> root element, a <head> section (with at least a <title>), and a <body> section. The DOCTYPE tells the browser to use standards mode.",
+    "options": [
+      "<!DOCTYPE html><html><head><title>Page</title></head><body></body></html>",
+      "<html><head></head><body></body></html>",
+      "<!DOCTYPE html><head><title>Page</title></head><body></body>",
+      "<!DOCTYPE html><html><body><head><title>Page</title></head></body></html>"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "headings",
+    "difficulty": "beginner",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "title": "HTML Heading Hierarchy",
+    "statement": "You are building a blog post page. Which statement about HTML headings is correct regarding SEO and accessibility best practices?",
+    "starter_code": "",
+    "expected_output": "There should be only one <h1> per page, and headings should not skip levels (e.g., going from <h2> directly to <h4>).",
+    "explanation": "Screen readers and search engines rely on heading hierarchy to understand page structure. A single <h1> defines the main topic; subheadings should follow a logical nested order without skipping levels.",
+    "options": [
+      "There should be only one <h1> per page, and headings should not skip levels (e.g., going from <h2> directly to <h4>).",
+      "You can use as many <h1> elements as needed — browsers treat them all equally.",
+      "Heading tags (<h1>–<h6>) are purely visual and have no impact on accessibility or SEO.",
+      "The <h1> tag should be placed inside the <head> element, not inside <body>."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "paragraphs_links",
+    "difficulty": "beginner",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "title": "Anchor Tags and href Attribute",
+    "statement": "Which HTML snippet correctly creates a link that opens 'https://example.com' in a new browser tab?",
+    "starter_code": "",
+    "expected_output": "<a href=\"https://example.com\" target=\"_blank\" rel=\"noopener noreferrer\">Visit</a>",
+    "explanation": "target=\"_blank\" opens the link in a new tab. rel=\"noopener noreferrer\" is a security best practice that prevents the new page from accessing the opener's window object and avoids referrer leaking.",
+    "options": [
+      "<a href=\"https://example.com\" target=\"_blank\" rel=\"noopener noreferrer\">Visit</a>",
+      "<a href=\"https://example.com\" target=\"new\">Visit</a>",
+      "<a src=\"https://example.com\" target=\"_blank\">Visit</a>",
+      "<link href=\"https://example.com\" target=\"_blank\">Visit</link>"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "images_alt",
+    "difficulty": "beginner",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "title": "Image Alt Text",
+    "statement": "A decorative divider image (purely visual, no information) is added to a page. What is the correct way to handle the alt attribute for accessibility?",
+    "starter_code": "",
+    "expected_output": "<img src=\"divider.png\" alt=\"\">",
+    "explanation": "For purely decorative images, the alt attribute should be present but empty (alt=\"\"). This tells screen readers to skip the image entirely. Omitting alt entirely causes some screen readers to announce the file name, which is worse UX.",
+    "options": [
+      "<img src=\"divider.png\" alt=\"\">",
+      "<img src=\"divider.png\">",
+      "<img src=\"divider.png\" alt=\"decorative divider image\">",
+      "<img src=\"divider.png\" role=\"presentation\">"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "lists_ul_ol",
+    "difficulty": "beginner",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "title": "Ordered vs Unordered Lists",
+    "statement": "You need to display a recipe's ingredients (order doesn't matter) and then the cooking steps (order matters). Which markup is semantically correct?",
+    "starter_code": "",
+    "expected_output": "<ul> for ingredients and <ol> for cooking steps.",
+    "explanation": "<ul> (unordered list) is for items without sequence importance, like ingredients. <ol> (ordered list) conveys that sequence matters, which is essential for step-by-step instructions. Using the right element aids screen reader users.",
+    "options": [
+      "<ul> for ingredients and <ol> for cooking steps.",
+      "<ol> for ingredients and <ul> for cooking steps.",
+      "Both should use <ul> — the numbering can be added with CSS.",
+      "Both should use <ol> — it is more semantic in all list scenarios."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "tables",
+    "difficulty": "beginner",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "title": "Accessible HTML Tables",
+    "statement": "Which element makes an HTML table accessible by providing a visible caption that describes the table's content to screen reader users?",
+    "starter_code": "",
+    "expected_output": "<caption>",
+    "explanation": "<caption> is placed immediately after the opening <table> tag and provides a text description of the table. Screen readers announce it before the table data, helping users decide whether to explore the table.",
+    "options": [
+      "<caption>",
+      "<summary>",
+      "<title>",
+      "<thead>"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "forms_input",
+    "difficulty": "beginner",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "title": "Form Labels and Inputs",
+    "statement": "What is the correct way to associate a <label> with an <input> so that clicking the label focuses the input?",
+    "starter_code": "",
+    "expected_output": "<label for=\"email\">Email:</label><input id=\"email\" type=\"email\">",
+    "explanation": "The for attribute on <label> must match the id attribute on the corresponding <input>. This creates an explicit association: clicking the label focuses/activates the input, and screen readers announce the label when the input is focused.",
+    "options": [
+      "<label for=\"email\">Email:</label><input id=\"email\" type=\"email\">",
+      "<label name=\"email\">Email:</label><input name=\"email\" type=\"email\">",
+      "<label><input type=\"email\"> Email:</label>",
+      "<label id=\"email\">Email:</label><input for=\"email\" type=\"email\">"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "div_span",
+    "difficulty": "beginner",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "title": "Block vs Inline Generic Containers",
+    "statement": "What is the key difference between <div> and <span>?",
+    "starter_code": "",
+    "expected_output": "<div> is a block-level container; <span> is an inline container.",
+    "explanation": "<div> creates a block formatting context: it takes the full width and starts on a new line. <span> is inline: it only takes as much width as its content and flows within a line of text. Both are semantically neutral generic containers.",
+    "options": [
+      "<div> is a block-level container; <span> is an inline container.",
+      "<div> is used only for text; <span> is used for layout.",
+      "<span> is a block-level container; <div> is an inline container.",
+      "Both are block-level; <span> just has less default margin."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "selectors_element_class_id",
+    "difficulty": "beginner",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "title": "CSS Selector Types",
+    "statement": "Given the CSS rule `.card#featured { color: red; }`, which HTML element does this selector target?",
+    "starter_code": "",
+    "expected_output": "An element with class \"card\" AND id \"featured\".",
+    "explanation": "Chaining a class selector and an ID selector without a space means both conditions must be true on the same element. The element must have class=\"card\" and id=\"featured\". An ID selector alone would be #featured; a class alone would be .card.",
+    "options": [
+      "An element with class \"card\" AND id \"featured\".",
+      "Any element with class \"card\" that is a descendant of the element with id \"featured\".",
+      "Either an element with class \"card\" OR an element with id \"featured\".",
+      "An element with id \"card\" inside an element with class \"featured\"."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "colors_background",
+    "difficulty": "beginner",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "title": "CSS Color Values",
+    "statement": "Which CSS declaration sets the background color of an element to a semi-transparent red (50% opacity)?",
+    "starter_code": "",
+    "expected_output": "background-color: rgba(255, 0, 0, 0.5);",
+    "explanation": "rgba() accepts red, green, blue (0–255) and alpha (0–1). rgba(255, 0, 0, 0.5) is red at 50% opacity. The hex shorthand #ff0000 has no alpha channel. opacity: 0.5 affects the whole element including children, not just the background.",
+    "options": [
+      "background-color: rgba(255, 0, 0, 0.5);",
+      "background-color: #ff000050;",
+      "background-color: rgb(255, 0, 0); opacity: 0.5;",
+      "background-color: red(50%);"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "typography_font",
+    "difficulty": "beginner",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "title": "Font Stacks and Web Fonts",
+    "statement": "In the CSS declaration `font-family: 'Roboto', Arial, sans-serif;`, what is the role of sans-serif at the end?",
+    "starter_code": "",
+    "expected_output": "It is a generic fallback that the browser uses if neither 'Roboto' nor Arial is available.",
+    "explanation": "CSS font stacks list fonts in preference order. The browser tries each in sequence. Generic families (serif, sans-serif, monospace, etc.) are always available as a last resort because the browser maps them to a built-in system font.",
+    "options": [
+      "It is a generic fallback that the browser uses if neither 'Roboto' nor Arial is available.",
+      "It tells the browser to render text without serifs, overriding the specific fonts listed.",
+      "It is redundant — listing Arial already guarantees a sans-serif font.",
+      "It sets the font-style property to sans-serif for the element."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "box_model",
+    "difficulty": "beginner",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "title": "CSS Box Model",
+    "statement": "An element has width: 200px, padding: 20px, border: 5px solid black, and margin: 10px. With the default box-sizing: content-box, what is the total rendered width including padding and border (but not margin)?",
+    "starter_code": "",
+    "expected_output": "250px",
+    "explanation": "With content-box, width applies to the content area only. Total rendered width = content width + left padding + right padding + left border + right border = 200 + 20 + 20 + 5 + 5 = 250px. Margin adds space outside but is not part of the element's rendered width.",
+    "options": [
+      "250px",
+      "200px",
+      "260px",
+      "230px"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "width_height",
+    "difficulty": "beginner",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "title": "Width, Height and box-sizing",
+    "statement": "You set an element to width: 300px, padding: 15px, and box-sizing: border-box. What is the content area width available for text?",
+    "starter_code": "",
+    "expected_output": "270px",
+    "explanation": "With border-box, the specified width includes padding and border. Content width = total width − left padding − right padding = 300 − 15 − 15 = 270px. This model makes layout math more predictable, which is why many developers apply box-sizing: border-box globally.",
+    "options": [
+      "270px",
+      "300px",
+      "330px",
+      "285px"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "display_property",
+    "difficulty": "beginner",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "title": "The display Property",
+    "statement": "What happens when you apply display: inline-block to an element?",
+    "starter_code": "",
+    "expected_output": "The element flows inline with surrounding content but can have width, height, padding, and margin applied like a block element.",
+    "explanation": "display: inline-block is a hybrid: the element sits in the normal text flow (inline) but internally creates a block formatting context, so width, height, and all four sides of padding/margin work as expected. Pure inline elements ignore width and height.",
+    "options": [
+      "The element flows inline with surrounding content but can have width, height, padding, and margin applied like a block element.",
+      "The element is removed from the normal flow and positioned absolutely.",
+      "The element behaves exactly like display: block but without taking the full width.",
+      "The element becomes invisible but still occupies space."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "position_static_relative",
+    "difficulty": "beginner",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "title": "Static vs Relative Positioning",
+    "statement": "An element has position: relative; top: 20px; left: 10px. What is the effect?",
+    "starter_code": "",
+    "expected_output": "The element is shifted 20px down and 10px right from where it would normally appear, but the original space is preserved.",
+    "explanation": "position: relative moves the element visually using top/left/right/bottom offsets relative to its normal document-flow position. Critically, the space it originally occupied is preserved — other elements are not reflowed around the new visual position.",
+    "options": [
+      "The element is shifted 20px down and 10px right from where it would normally appear, but the original space is preserved.",
+      "The element is positioned 20px from the top and 10px from the left of the viewport.",
+      "The element is positioned 20px from the top and 10px from the left of its nearest positioned ancestor.",
+      "Nothing changes because static is the default and relative has no effect."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "flexbox_basics",
+    "difficulty": "beginner",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "title": "Flexbox Basics",
+    "statement": "You have a flex container with three children. You want to center all children both horizontally and vertically. Which CSS on the container achieves this?",
+    "starter_code": "",
+    "expected_output": "display: flex; justify-content: center; align-items: center;",
+    "explanation": "In a flex container, justify-content controls alignment along the main axis (default: horizontal) and align-items controls alignment along the cross axis (default: vertical). Setting both to center places children at the center of the container in both dimensions.",
+    "options": [
+      "display: flex; justify-content: center; align-items: center;",
+      "display: flex; align-content: center;",
+      "display: flex; text-align: center; vertical-align: middle;",
+      "display: flex; justify-items: center; align-content: center;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "pseudo_classes_hover",
+    "difficulty": "beginner",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "title": "Pseudo-Classes :hover and :focus",
+    "statement": "Which CSS rule changes a button's background to blue when the user hovers over it AND when it is keyboard-focused?",
+    "starter_code": "",
+    "expected_output": "button:hover, button:focus { background-color: blue; }",
+    "explanation": ":hover activates on mouse-over; :focus activates when the element receives keyboard focus (Tab key). Including both ensures the style is consistent for mouse and keyboard users, which is an important accessibility practice.",
+    "options": [
+      "button:hover, button:focus { background-color: blue; }",
+      "button:hover { background-color: blue; }",
+      "button::hover, button::focus { background-color: blue; }",
+      "button:active, button:hover { background-color: blue; }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_variables",
+    "difficulty": "beginner",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "title": "CSS Custom Properties (Variables)",
+    "statement": "You declare --brand-color: #3498db; in :root. How do you apply this color to a paragraph's text?",
+    "starter_code": "",
+    "expected_output": "p { color: var(--brand-color); }",
+    "explanation": "CSS custom properties are defined with a double-dash prefix (--). They are referenced with the var() function. Defining them on :root makes them globally available. The var() function also accepts a fallback: var(--brand-color, black).",
+    "options": [
+      "p { color: var(--brand-color); }",
+      "p { color: $brand-color; }",
+      "p { color: --brand-color; }",
+      "p { color: @brand-color; }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "transitions",
+    "difficulty": "beginner",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "title": "CSS Transitions",
+    "statement": "Which CSS declaration animates a button's background-color change over 0.3 seconds with an ease-in-out timing function when the color changes (e.g., on hover)?",
+    "starter_code": "",
+    "expected_output": "transition: background-color 0.3s ease-in-out;",
+    "explanation": "The transition shorthand takes: property duration timing-function delay. Specifying the property (background-color) limits the transition to just that property for better performance. ease-in-out starts and ends slowly with a faster middle, providing a natural feel.",
+    "options": [
+      "transition: background-color 0.3s ease-in-out;",
+      "animation: background-color 0.3s ease-in-out;",
+      "transition: all 0.3s; animation-timing-function: ease-in-out;",
+      "transition-property: background-color; transition-speed: 0.3s;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "border_radius",
+    "difficulty": "beginner",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "title": "border-radius and Circles",
+    "statement": "You have a 100px × 100px <div>. What CSS makes it appear as a perfect circle?",
+    "starter_code": "",
+    "expected_output": "border-radius: 50%;",
+    "explanation": "border-radius: 50% sets each corner radius to 50% of the element's width/height. On a square element, this produces a circle. For non-square elements it produces an ellipse. A fixed pixel value like border-radius: 9999px also works on squares but is less flexible.",
+    "options": [
+      "border-radius: 50%;",
+      "border-radius: 100px;",
+      "border-style: circle;",
+      "shape: circle(50%);"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "flexbox_advanced",
+    "difficulty": "intermediate",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "title": "flex-grow, flex-shrink, flex-basis",
+    "statement": "Three flex items have flex: 1 0 100px, flex: 2 0 100px, and flex: 1 0 100px. The container is 500px wide. How is the extra space (200px) distributed?",
+    "starter_code": "",
+    "expected_output": "Item 1 gets 50px extra, item 2 gets 100px extra, item 3 gets 50px extra, for final widths of 150px, 200px, 150px.",
+    "explanation": "flex-grow distributes available space proportionally to each item's flex-grow value. Total grow units = 1+2+1 = 4. Extra space = 500 − 300 = 200px. Item 1: 200×(1/4)=50px; Item 2: 200×(2/4)=100px; Item 3: 50px. Final widths: 150, 200, 150.",
+    "options": [
+      "Item 1 gets 50px extra, item 2 gets 100px extra, item 3 gets 50px extra, for final widths of 150px, 200px, 150px.",
+      "All three items get equal extra space (66.6px each), resulting in equal widths of 166.6px.",
+      "Item 2 gets all the extra space: 100px, 300px, 100px.",
+      "Extra space is not distributed because flex-shrink is 0."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "grid_basics",
+    "difficulty": "intermediate",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "title": "CSS Grid: Defining Columns and Rows",
+    "statement": "What does grid-template-columns: repeat(3, 1fr) create?",
+    "starter_code": "",
+    "expected_output": "Three equal-width columns that each take one fraction of the available container width.",
+    "explanation": "repeat(3, 1fr) is shorthand for 1fr 1fr 1fr. The fr unit distributes the remaining free space. Three 1fr columns each receive one-third of the container's width. fr units are calculated after fixed widths and gaps are subtracted.",
+    "options": [
+      "Three equal-width columns that each take one fraction of the available container width.",
+      "Three columns each exactly 1px wide.",
+      "A single column that repeats its content three times.",
+      "Three rows of equal height that fill the container."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "grid_template_areas",
+    "difficulty": "intermediate",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "title": "Named Grid Template Areas",
+    "statement": "A grid is defined with grid-template-areas: \"header header\" \"sidebar main\" \"footer footer\". Which CSS places a child element into the main content area?",
+    "starter_code": "",
+    "expected_output": "grid-area: main;",
+    "explanation": "grid-template-areas assigns string names to grid cells. A child element is placed into a named area with grid-area: <name>. The name must exactly match one of the strings used in the template (case-sensitive). This technique makes the layout readable and self-documenting.",
+    "options": [
+      "grid-area: main;",
+      "grid-column: main;",
+      "grid-placement: main;",
+      "area: \"main\";"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "keyframes_animation",
+    "difficulty": "intermediate",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "title": "CSS @keyframes Animation",
+    "statement": "Which CSS snippet makes a div fade in from fully transparent to fully opaque over 1 second, running once?",
+    "starter_code": "",
+    "expected_output": "@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } } .box { animation: fadeIn 1s forwards; }",
+    "explanation": "@keyframes defines the animation's intermediate steps. from and to are aliases for 0% and 100%. animation: fadeIn 1s forwards applies it: name, duration, fill-mode. forwards keeps the final state (opacity:1) after the animation ends instead of reverting.",
+    "options": [
+      "@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } } .box { animation: fadeIn 1s forwards; }",
+      ".box { transition: opacity 1s; opacity: 1; }",
+      "@keyframes fadeIn { start { opacity: 0; } end { opacity: 1; } } .box { animation: fadeIn 1s; }",
+      ".box { animation-name: fade; animation-from: opacity 0; animation-to: opacity 1; }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "transforms_2d",
+    "difficulty": "intermediate",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "title": "CSS 2D Transforms",
+    "statement": "What does transform: translate(-50%, -50%) do when combined with position: absolute; top: 50%; left: 50% on an element?",
+    "starter_code": "",
+    "expected_output": "It centers the element exactly in its positioned ancestor, regardless of the element's own size.",
+    "explanation": "top: 50%; left: 50% moves the element's top-left corner to the center of its container. translate(-50%, -50%) then shifts it back by half its own width and height. This perfectly centers the element without knowing its dimensions.",
+    "options": [
+      "It centers the element exactly in its positioned ancestor, regardless of the element's own size.",
+      "It moves the element 50% away from the top-left corner of the viewport.",
+      "It scales the element to 50% of its original size in both directions.",
+      "It rotates the element 50% of the way through a full rotation."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "media_queries",
+    "difficulty": "intermediate",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "title": "Responsive Media Queries",
+    "statement": "You use a mobile-first approach. Which media query correctly applies styles only when the viewport is at least 768px wide?",
+    "starter_code": "",
+    "expected_output": "@media (min-width: 768px) { ... }",
+    "explanation": "Mobile-first means the default styles target small screens, and you progressively enhance for larger screens using min-width breakpoints. @media (min-width: 768px) applies styles when the viewport is 768px or wider. max-width queries work top-down (desktop-first).",
+    "options": [
+      "@media (min-width: 768px) { ... }",
+      "@media (max-width: 768px) { ... }",
+      "@media screen and (width: 768px) { ... }",
+      "@media (min-device-width: 768px) { ... }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "calc_function",
+    "difficulty": "intermediate",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "title": "CSS calc() Function",
+    "statement": "Which calc() expression correctly sets an element's width to fill the container minus a fixed 40px sidebar and a 16px gap?",
+    "starter_code": "",
+    "expected_output": "width: calc(100% - 56px);",
+    "explanation": "calc() allows mixing units: calc(100% - 56px) subtracts 56px (40px sidebar + 16px gap) from the container's full width. Spaces around the + and - operators are required. calc() is especially useful when combining relative and absolute lengths.",
+    "options": [
+      "width: calc(100% - 56px);",
+      "width: calc(100% - 40px - 16px);",
+      "width: 100% - 56px;",
+      "width: calc(100vw - 56);"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "pseudo_elements_before_after",
+    "difficulty": "intermediate",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "title": "::before and ::after Pseudo-Elements",
+    "statement": "Which CSS rule adds a red asterisk (*) before every required form label using the ::before pseudo-element?",
+    "starter_code": "",
+    "expected_output": "label.required::before { content: '* '; color: red; }",
+    "explanation": "::before inserts generated content before an element's content. The content property is mandatory — without it, the pseudo-element is not rendered. The generated content is not in the DOM and is not accessible to screen readers by default, so decorative use is appropriate here.",
+    "options": [
+      "label.required::before { content: '* '; color: red; }",
+      "label.required:before { insert: '* '; color: red; }",
+      "label.required::before { text: '* '; color: red; }",
+      "label.required { content::before: '* '; color: red; }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_filters",
+    "difficulty": "intermediate",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "title": "CSS filter Property",
+    "statement": "Which CSS rule converts an image to grayscale?",
+    "starter_code": "",
+    "expected_output": "img { filter: grayscale(100%); }",
+    "explanation": "The filter property applies graphical effects. grayscale(100%) fully desaturates the image. Values between 0% (original) and 100% (full grayscale) create partial effects. Other filter functions include blur(), brightness(), contrast(), and sepia().",
+    "options": [
+      "img { filter: grayscale(100%); }",
+      "img { color: grayscale; }",
+      "img { image-rendering: grayscale; }",
+      "img { opacity: grayscale(1); }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "clip_path",
+    "difficulty": "intermediate",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "title": "CSS clip-path",
+    "statement": "What shape does clip-path: circle(50% at 50% 50%) produce?",
+    "starter_code": "",
+    "expected_output": "A circle clipping region that covers the element exactly as a circle centered at its midpoint, showing only the circular area.",
+    "explanation": "clip-path: circle(radius at x y) clips the element to a circle. 50% radius means the circle's radius is half the element's size; 50% 50% centers it. Everything outside the circle is hidden. clip-path does not affect layout — other elements see the full box.",
+    "options": [
+      "A circle clipping region that covers the element exactly as a circle centered at its midpoint, showing only the circular area.",
+      "The element is resized to a 50% circle shape.",
+      "An oval (ellipse) is drawn around the element's border.",
+      "The element's border-radius is set to 50%."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "object_fit",
+    "difficulty": "intermediate",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "title": "object-fit for Images",
+    "statement": "An <img> is placed in a 300px × 200px container. The image's natural size is 600px × 600px. Which object-fit value preserves the image's aspect ratio while completely filling the container (cropping excess)?",
+    "starter_code": "",
+    "expected_output": "object-fit: cover;",
+    "explanation": "cover scales the image up or down so its smallest dimension fills the container, then crops the overflow. contain scales so the largest dimension fits within the container (may letterbox). fill stretches without preserving aspect ratio. none uses the image's natural size.",
+    "options": [
+      "object-fit: cover;",
+      "object-fit: contain;",
+      "object-fit: fill;",
+      "object-fit: scale-down;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "z_index_stacking",
+    "difficulty": "intermediate",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "title": "z-index and Stacking Contexts",
+    "statement": "Element A has z-index: 100. It is a child of a container with z-index: 1. Element B is a sibling of the container with z-index: 2. Which element appears on top?",
+    "starter_code": "",
+    "expected_output": "Element B appears on top because its stacking context (z-index: 2) beats Element A's parent context (z-index: 1).",
+    "explanation": "z-index comparisons only happen within the same stacking context. A positioned element with z-index creates a new stacking context. Element A's z-index: 100 only matters within its parent's context. Since the parent has z-index: 1 vs B's z-index: 2, B wins at the parent level.",
+    "options": [
+      "Element B appears on top because its stacking context (z-index: 2) beats Element A's parent context (z-index: 1).",
+      "Element A appears on top because z-index: 100 is always higher than z-index: 2.",
+      "Element A appears on top because children always render above their parents.",
+      "The result is unpredictable without knowing the source order."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "overflow",
+    "difficulty": "intermediate",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "title": "overflow Property",
+    "statement": "A container has a fixed height of 200px and its content is taller. Which overflow value shows a scrollbar only when the content actually overflows?",
+    "starter_code": "",
+    "expected_output": "overflow: auto;",
+    "explanation": "overflow: auto shows a scrollbar only when content overflows. overflow: scroll always shows scrollbars even when content fits. overflow: hidden clips content without scrollbars. overflow: visible (default) lets content spill outside the box.",
+    "options": [
+      "overflow: auto;",
+      "overflow: scroll;",
+      "overflow: hidden;",
+      "overflow: visible;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "visibility_vs_display",
+    "difficulty": "intermediate",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "title": "visibility: hidden vs display: none",
+    "statement": "What is the key difference between visibility: hidden and display: none?",
+    "starter_code": "",
+    "expected_output": "visibility: hidden hides the element but preserves its space in the layout; display: none removes it from the layout entirely.",
+    "explanation": "visibility: hidden makes the element invisible but it still occupies its box in the document flow, leaving a blank gap. display: none removes the element from the formatting context entirely — no space is reserved. Both remove the element from accessibility trees by default.",
+    "options": [
+      "visibility: hidden hides the element but preserves its space in the layout; display: none removes it from the layout entirely.",
+      "display: none hides the element but preserves its space; visibility: hidden removes it from the layout.",
+      "Both are identical — they both hide the element and remove it from layout.",
+      "visibility: hidden is only for inline elements; display: none works for block elements."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "specificity_cascade",
+    "difficulty": "intermediate",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "title": "CSS Specificity Calculation",
+    "statement": "Given these rules: (1) div p { color: blue; } (2) .content p { color: green; } (3) p { color: red; } — which color applies to a <p class=\"text\"> inside <div class=\"content\">?",
+    "starter_code": "",
+    "expected_output": "green — because .content p has specificity (0,1,1) which beats div p (0,0,2) and p (0,0,1).",
+    "explanation": "Specificity is calculated as (inline, IDs, classes/attributes/pseudo-classes, elements/pseudo-elements). Rule 2 has one class + one element = (0,1,1) = 11. Rule 1 has two elements = (0,0,2) = 2. Rule 3 has one element = (0,0,1) = 1. Highest wins: green.",
+    "options": [
+      "green — because .content p has specificity (0,1,1) which beats div p (0,0,2) and p (0,0,1).",
+      "blue — because div p is more specific than a class selector.",
+      "red — because the p rule is the last one declared.",
+      "green — but only because .content p appears last in the stylesheet."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "clamp_min_max",
+    "difficulty": "intermediate",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "title": "CSS clamp(), min(), max()",
+    "statement": "What does font-size: clamp(1rem, 2.5vw, 2rem) achieve?",
+    "starter_code": "",
+    "expected_output": "A fluid font size that scales with the viewport width but never goes below 1rem or above 2rem.",
+    "explanation": "clamp(min, preferred, max) clamps the preferred value between a minimum and maximum. Here, the font size is 2.5vw on medium screens, but is clamped to at least 1rem on small viewports and at most 2rem on large viewports. This enables fluid typography without media queries.",
+    "options": [
+      "A fluid font size that scales with the viewport width but never goes below 1rem or above 2rem.",
+      "A font size that is always exactly 2.5vw, with 1rem and 2rem as fallback values.",
+      "The font size clamps to 1rem on mobile and 2rem on desktop, ignoring the 2.5vw value.",
+      "A font size that averages 1rem, 2.5vw, and 2rem."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "scroll_snap",
+    "difficulty": "intermediate",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "title": "CSS Scroll Snap",
+    "statement": "Which combination of CSS properties creates a horizontal scroll container that snaps each child section to the start of the viewport?",
+    "starter_code": "",
+    "expected_output": "Container: overflow-x: scroll; scroll-snap-type: x mandatory; — Children: scroll-snap-align: start;",
+    "explanation": "scroll-snap-type on the container defines the axis (x) and strictness (mandatory: always snaps to a snap point). scroll-snap-align on each child defines where within the child the snap point is (start, center, end). Together they create swipeable paged sections.",
+    "options": [
+      "Container: overflow-x: scroll; scroll-snap-type: x mandatory; — Children: scroll-snap-align: start;",
+      "Container: scroll-behavior: snap; — Children: snap-point: start;",
+      "Container: overflow: scroll; snap-axis: horizontal; — Children: snap-align: left;",
+      "Container: scroll-snap: mandatory horizontal; — Children: scroll-position: snap;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_counters",
+    "difficulty": "intermediate",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "title": "CSS Counters",
+    "statement": "Which CSS correctly auto-numbers all <h2> elements on a page as '1.', '2.', '3.' etc. using CSS counters?",
+    "starter_code": "",
+    "expected_output": "body { counter-reset: section; } h2::before { counter-increment: section; content: counter(section) '. '; }",
+    "explanation": "counter-reset initializes a named counter (here on body). counter-increment increases it on each matched element. counter() in the content property outputs the current value. This technique allows automatic numbering without JavaScript or manual HTML attributes.",
+    "options": [
+      "body { counter-reset: section; } h2::before { counter-increment: section; content: counter(section) '. '; }",
+      "h2 { counter: section auto; } h2::before { content: counter(section); }",
+      "body { counter-start: 1; } h2::before { counter: increment; content: counter; }",
+      "body { list-style: decimal; } h2 { counter-increment: auto; }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "custom_properties_advanced",
+    "difficulty": "intermediate",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "title": "CSS Custom Properties: Scoping and Inheritance",
+    "statement": "You define --gap: 8px in a .card component and --gap: 24px in :root. What value does a child element inside .card inherit?",
+    "starter_code": "",
+    "expected_output": "8px — because .card defines a more locally-scoped value that overrides the :root definition for all descendants of .card.",
+    "explanation": "CSS custom properties follow the cascade and inheritance like regular properties. A definition on a more specific or closer ancestor wins over :root. The child inside .card inherits --gap: 8px from .card, not the 24px from :root.",
+    "options": [
+      "8px — because .card defines a more locally-scoped value that overrides the :root definition for all descendants of .card.",
+      "24px — because :root always has the highest priority for custom properties.",
+      "8px — but only if the child explicitly references var(--gap, 8px).",
+      "The value is undefined because custom property redefinition is not allowed."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "grid_auto_placement",
+    "difficulty": "intermediate",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "title": "CSS Grid Auto Placement",
+    "statement": "A grid has grid-template-columns: repeat(3, 1fr) and 7 child items with no explicit placement. What happens?",
+    "starter_code": "",
+    "expected_output": "The grid auto-creates a second row, placing items left-to-right: row 1 has items 1–3, row 2 has items 4–6, row 3 has item 7 alone.",
+    "explanation": "CSS Grid's auto-placement algorithm fills cells row by row (grid-auto-flow: row, the default). Once a row is full (3 columns), a new row is implicitly created. The implicit row height is sized by grid-auto-rows or defaults to auto (content height).",
+    "options": [
+      "The grid auto-creates a second row, placing items left-to-right: row 1 has items 1–3, row 2 has items 4–6, row 3 has item 7 alone.",
+      "Items 4–7 are hidden because the grid only has 3 defined cells.",
+      "All 7 items are placed in a single row, causing horizontal overflow.",
+      "The grid creates 7 columns to fit all items in one row."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "container_queries",
+    "difficulty": "advanced",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "title": "CSS Container Queries",
+    "statement": "What is the key advantage of container queries over media queries for component-based design?",
+    "starter_code": "",
+    "expected_output": "Container queries respond to the size of the component's own container, making components truly reusable regardless of where they are placed on the page.",
+    "explanation": "Media queries respond to the viewport size, which means a component's styles depend on the global viewport context. Container queries (@container) respond to the size of a declared containment ancestor, enabling components that adapt to their local context — a sidebar vs a main column, for example.",
+    "options": [
+      "Container queries respond to the size of the component's own container, making components truly reusable regardless of where they are placed on the page.",
+      "Container queries are faster than media queries because they skip the layout phase.",
+      "Container queries replace media queries entirely and work on all existing code without changes.",
+      "Container queries allow querying the number of child elements inside a component."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "has_selector",
+    "difficulty": "advanced",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "title": "The :has() Relational Pseudo-Class",
+    "statement": "Which CSS rule styles a <figure> element only if it contains an <img> with the class .hero?",
+    "starter_code": "",
+    "expected_output": "figure:has(img.hero) { ... }",
+    "explanation": ":has() is a relational pseudo-class that selects an element based on its descendants (or other relative selectors). figure:has(img.hero) selects any <figure> that has a descendant <img> with class hero. It is often called the 'parent selector' because it enables selecting parents based on children.",
+    "options": [
+      "figure:has(img.hero) { ... }",
+      "figure > img.hero:parent { ... }",
+      "figure:contains(img.hero) { ... }",
+      "img.hero:parent(figure) { ... }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_nesting",
+    "difficulty": "advanced",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "title": "Native CSS Nesting",
+    "statement": "In native CSS nesting (not Sass), which syntax correctly nests a :hover rule inside a .button rule?",
+    "starter_code": "",
+    "expected_output": ".button { color: white; &:hover { color: yellow; } }",
+    "explanation": "Native CSS nesting (supported in modern browsers without a preprocessor) uses & to refer to the parent selector. &:hover inside .button {} is equivalent to .button:hover {}. The & is required when the nested selector starts with a pseudo-class or pseudo-element to avoid ambiguity.",
+    "options": [
+      ".button { color: white; &:hover { color: yellow; } }",
+      ".button { color: white; :hover { color: yellow; } }",
+      ".button { color: white; } .button:hover { color: yellow; }",
+      ".button { color: white; this:hover { color: yellow; } }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "cascade_layers",
+    "difficulty": "advanced",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "title": "CSS Cascade Layers (@layer)",
+    "statement": "You declare @layer base, components, utilities; at the top of your stylesheet. A utility rule in the utilities layer has lower specificity than a component rule in the components layer targeting the same element. Which rule wins?",
+    "starter_code": "",
+    "expected_output": "The utilities layer rule wins, because layer order takes precedence over specificity within a layered system.",
+    "explanation": "In @layer, layers declared later in the layer order win over earlier layers, regardless of specificity. Since utilities is declared after components, its rules beat components rules even with lower specificity. This is the key power of cascade layers: specificity battles across layers are eliminated.",
+    "options": [
+      "The utilities layer rule wins, because layer order takes precedence over specificity within a layered system.",
+      "The components layer rule wins, because it has higher specificity.",
+      "The base layer rule wins, because base styles always have the highest priority.",
+      "The result is browser-dependent when specificity conflicts with layer order."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "logical_properties",
+    "difficulty": "advanced",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "title": "CSS Logical Properties",
+    "statement": "Why should you use margin-inline-start instead of margin-left for internationalized layouts?",
+    "starter_code": "",
+    "expected_output": "margin-inline-start maps to margin-left in left-to-right scripts and to margin-right in right-to-left scripts, automatically adapting the layout for RTL languages.",
+    "explanation": "Logical properties use writing-mode-relative axes (inline/block, start/end) instead of physical axes (left/right/top/bottom). This makes CSS layouts automatically mirror for RTL languages (Arabic, Hebrew) without needing separate overrides with [dir='rtl'] selectors.",
+    "options": [
+      "margin-inline-start maps to margin-left in left-to-right scripts and to margin-right in right-to-left scripts, automatically adapting the layout for RTL languages.",
+      "margin-inline-start always adds margin on both the left and right sides simultaneously.",
+      "margin-inline-start is a shorthand for margin-left and margin-right together.",
+      "margin-inline-start and margin-left are identical; the difference is only in naming convention."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "subgrid",
+    "difficulty": "advanced",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "title": "CSS Subgrid",
+    "statement": "You have a grid with three cards, each card is a grid item. The cards have their own internal grids. You want all card titles, images, and footers to align across cards. Which CSS feature solves this?",
+    "starter_code": "",
+    "expected_output": "Subgrid: each card declares display: grid; grid-row: span 3; grid-template-rows: subgrid; so its rows participate in the parent grid's row track definitions.",
+    "explanation": "subgrid allows a nested grid to inherit the track sizing of its parent grid. Without subgrid, each card's internal grid is independent and rows don't align across cards. With grid-template-rows: subgrid, the card's rows snap to the parent grid's row tracks.",
+    "options": [
+      "Subgrid: each card declares display: grid; grid-row: span 3; grid-template-rows: subgrid; so its rows participate in the parent grid's row track definitions.",
+      "CSS Grid alignment: using align-items: stretch on the parent automatically aligns all card internals.",
+      "Flexbox: switching all cards to flexbox columns makes heights uniform across cards.",
+      "Named grid lines: assigning the same line names to parent and child grids synchronizes their rows."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "scroll_driven_animations",
+    "difficulty": "advanced",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "title": "Scroll-Driven Animations",
+    "statement": "What does animation-timeline: scroll() do in a scroll-driven animation?",
+    "starter_code": "",
+    "expected_output": "It links the animation's progress to the scroll position of the nearest scrollable ancestor, so the animation plays as the user scrolls.",
+    "explanation": "Scroll-driven animations replace JavaScript scroll listeners. animation-timeline: scroll() ties the @keyframes progress to scroll position (0% at scroll start, 100% at scroll end). No JavaScript or IntersectionObserver is needed. You can also use view() for element-in-viewport-based animations.",
+    "options": [
+      "It links the animation's progress to the scroll position of the nearest scrollable ancestor, so the animation plays as the user scrolls.",
+      "It makes the element scroll-snappable and animates the snap transition.",
+      "It enables smooth scrolling behavior for the animated element.",
+      "It delays the animation until the element has been scrolled into view."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "view_transitions",
+    "difficulty": "advanced",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "title": "CSS View Transitions API",
+    "statement": "What is the purpose of the View Transitions API and the view-transition-name CSS property?",
+    "starter_code": "",
+    "expected_output": "It enables smooth animated transitions between different DOM states (or page navigations), where named elements cross-fade or morph from their old position to their new position.",
+    "explanation": "The View Transitions API captures the before/after DOM snapshots and animates between them using CSS animations. view-transition-name identifies elements that should be morphed individually (rather than the whole page cross-fading), enabling hero animations and shared-element transitions.",
+    "options": [
+      "It enables smooth animated transitions between different DOM states (or page navigations), where named elements cross-fade or morph from their old position to their new position.",
+      "It replaces CSS transitions for hover effects with a browser-native implementation.",
+      "It enables GPU-accelerated transitions for any CSS property.",
+      "It defines which elements should trigger a page scroll when clicked."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "oklch_color",
+    "difficulty": "advanced",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "title": "OKLCH Color Space",
+    "statement": "What is the main advantage of the oklch() color function over hsl() for creating color palettes?",
+    "starter_code": "",
+    "expected_output": "OKLCH is perceptually uniform: equal numeric steps in lightness or chroma produce colors that appear equally different to the human eye, unlike HSL where the same numeric shift produces varying apparent brightness.",
+    "explanation": "HSL's lightness is not perceptually uniform — yellow at L:50 appears much brighter than blue at L:50. OKLCH (using the OKLab color space) is perceptually uniform, making it much easier to create accessible, consistent color scales. oklch(L C H) maps to Lightness (0–1), Chroma (0+), and Hue (0–360).",
+    "options": [
+      "OKLCH is perceptually uniform: equal numeric steps in lightness or chroma produce colors that appear equally different to the human eye, unlike HSL where the same numeric shift produces varying apparent brightness.",
+      "OKLCH supports a wider range of colors but is otherwise identical to HSL.",
+      "OKLCH automatically calculates contrast ratios, ensuring WCAG compliance.",
+      "OKLCH uses fewer bytes than HSL, improving CSS file transfer performance."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "color_mix",
+    "difficulty": "advanced",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "title": "color-mix() Function",
+    "statement": "What does color-mix(in oklch, red 30%, blue) produce?",
+    "starter_code": "",
+    "expected_output": "A color that is 30% red and 70% blue, mixed in the OKLCH color space.",
+    "explanation": "color-mix() interpolates between two colors in a specified color space. The percentages define the mixing ratio; if only one percentage is given, the other is the remainder (100% minus the first). Mixing in oklch or lab gives perceptually smooth gradients, while mixing in srgb can produce gray muddy midpoints.",
+    "options": [
+      "A color that is 30% red and 70% blue, mixed in the OKLCH color space.",
+      "A color that is 30% brighter than red, adjusted towards blue.",
+      "A color defined by OKLCH values L=30, C=0, H=blue-hue.",
+      "A gradient from red to blue where 30% of the element is red and 70% is blue."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "backdrop_filter",
+    "difficulty": "advanced",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "title": "backdrop-filter",
+    "statement": "What does backdrop-filter: blur(10px) do, and what CSS requirement must the element meet for it to be visible?",
+    "starter_code": "",
+    "expected_output": "It blurs the content behind the element. The element must have a non-opaque background (e.g., background: rgba(255,255,255,0.3)) so the blurred backdrop shows through.",
+    "explanation": "backdrop-filter applies filter effects to the area behind the element, not the element itself. For this to be visible, the element must be at least partially transparent — if it has a fully opaque background, the backdrop effect is completely hidden. This is the key gotcha developers encounter.",
+    "options": [
+      "It blurs the content behind the element. The element must have a non-opaque background (e.g., background: rgba(255,255,255,0.3)) so the blurred backdrop shows through.",
+      "It blurs the element's own content and background together.",
+      "It blurs all sibling elements adjacent to the element.",
+      "It is identical to filter: blur(10px) but uses the GPU for better performance."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "aspect_ratio",
+    "difficulty": "advanced",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "title": "CSS aspect-ratio Property",
+    "statement": "You want a responsive video wrapper that always maintains 16:9 proportions as its width changes. Which modern CSS is the cleanest solution?",
+    "starter_code": "",
+    "expected_output": ".video-wrapper { width: 100%; aspect-ratio: 16 / 9; }",
+    "explanation": "aspect-ratio: 16 / 9 tells the browser to automatically calculate the height based on the width to maintain the ratio. Before this property existed, the padding-top hack (padding-top: 56.25%) was the workaround. aspect-ratio works on any element, including replaced elements like <img> and <video>.",
+    "options": [
+      ".video-wrapper { width: 100%; aspect-ratio: 16 / 9; }",
+      ".video-wrapper { width: 100%; padding-top: 56.25%; position: relative; }",
+      ".video-wrapper { width: 100%; height: 56.25vw; }",
+      ".video-wrapper { width: 100%; ratio: 16:9; }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "content_visibility",
+    "difficulty": "advanced",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "title": "content-visibility for Rendering Performance",
+    "statement": "What does content-visibility: auto do, and why does it improve performance on long pages?",
+    "starter_code": "",
+    "expected_output": "It tells the browser to skip rendering (layout and paint) of off-screen sections until they are near the viewport, significantly reducing initial render time on long pages.",
+    "explanation": "content-visibility: auto enables layout containment for off-screen elements. The browser skips the rendering work for sections outside the viewport, dramatically reducing initial page load time. contain-intrinsic-size should be paired with it to provide a size hint so layout doesn't collapse the hidden sections.",
+    "options": [
+      "It tells the browser to skip rendering (layout and paint) of off-screen sections until they are near the viewport, significantly reducing initial render time on long pages.",
+      "It hides content that is not visible, equivalent to overflow: hidden.",
+      "It enables virtualized scrolling similar to a JavaScript virtual scroller library.",
+      "It defers the loading of images and iframes below the fold."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "anchor_positioning",
+    "difficulty": "advanced",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "title": "CSS Anchor Positioning",
+    "statement": "What problem does the CSS Anchor Positioning API (anchor-name / position-anchor) solve that previously required JavaScript?",
+    "starter_code": "",
+    "expected_output": "It allows a positioned element (like a tooltip or popover) to be tethered to another element's position in the DOM, automatically repositioning even when the anchor scrolls or the page reflowss.",
+    "explanation": "Before anchor positioning, tooltips and floating UI needed JavaScript to read getBoundingClientRect() and manually set position on scroll/resize. The CSS anchor positioning API provides anchor-name on the reference element and position-anchor + anchor() functions on the floating element, handled entirely in CSS.",
+    "options": [
+      "It allows a positioned element (like a tooltip or popover) to be tethered to another element's position in the DOM, automatically repositioning even when the anchor scrolls or the page reflows.",
+      "It enables elements to be anchored to fixed positions in the viewport without position: fixed.",
+      "It replaces the href attribute for internal page links with a CSS-based solution.",
+      "It locks an element's position so it cannot be moved by JavaScript or user interaction."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_scope",
+    "difficulty": "advanced",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "title": "@scope in CSS",
+    "statement": "What does @scope (.card) to (.card__footer) { p { color: blue; } } do?",
+    "starter_code": "",
+    "expected_output": "It styles <p> elements that are inside .card but NOT inside .card__footer (the scope lower boundary excludes the donut hole).",
+    "explanation": "@scope defines a scoping root and an optional lower boundary (the 'donut hole'). Selectors inside @scope match elements within the root but stop at the lower boundary. This is useful for styling component internals without bleeding into nested sub-components.",
+    "options": [
+      "It styles <p> elements that are inside .card but NOT inside .card__footer (the scope lower boundary excludes the donut hole).",
+      "It styles <p> elements inside .card__footer only.",
+      "It styles <p> elements inside both .card and .card__footer.",
+      "It creates a new cascade layer for .card styles up to .card__footer."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "relative_color_syntax",
+    "difficulty": "advanced",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "title": "CSS Relative Color Syntax",
+    "statement": "What does oklch(from var(--brand) l c calc(h + 180)) produce?",
+    "starter_code": "",
+    "expected_output": "The complementary color of --brand: the same lightness and chroma but with the hue rotated 180 degrees.",
+    "explanation": "Relative color syntax (from <color>) destructures an existing color into its channel values (l, c, h for OKLCH). You can then use and modify those channels. Adding 180 to the hue produces the complementary color. This enables dynamic theme generation from a single brand color entirely in CSS.",
+    "options": [
+      "The complementary color of --brand: the same lightness and chroma but with the hue rotated 180 degrees.",
+      "A new color that is 180% brighter than --brand.",
+      "The --brand color darkened by 180 lightness units.",
+      "A color created by averaging --brand with a 180-degree hue color."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "houdini_paint_basics",
+    "difficulty": "advanced",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "title": "CSS Houdini Paint Worklet",
+    "statement": "What is a CSS Houdini Paint Worklet and what capability does it add that pure CSS cannot achieve?",
+    "starter_code": "",
+    "expected_output": "A Paint Worklet lets you define custom CSS image values using a Canvas-like 2D drawing API, enabling programmatically generated backgrounds and borders that respond to element size and custom CSS properties.",
+    "explanation": "Houdini's CSS Painting API (registerPaint) lets JavaScript define a paint worklet that is called whenever the browser needs to paint a custom image. Unlike CSS, it can draw arbitrary shapes, patterns, and graphics. It is referenced via background: paint(myWorklet). Custom CSS properties (--*) pass data from CSS to the worklet.",
+    "options": [
+      "A Paint Worklet lets you define custom CSS image values using a Canvas-like 2D drawing API, enabling programmatically generated backgrounds and borders that respond to element size and custom CSS properties.",
+      "A Paint Worklet replaces the browser's layout engine with a JavaScript-based alternative.",
+      "A Paint Worklet is a CSS preprocessor that compiles custom syntax to standard CSS at build time.",
+      "A Paint Worklet allows direct GPU shader code (GLSL) to be used as CSS background values."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "is_where_not_selectors",
+    "difficulty": "advanced",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "title": ":is(), :where(), and :not()",
+    "statement": "What is the key specificity difference between :is(h1, h2, h3) and :where(h1, h2, h3)?",
+    "starter_code": "",
+    "expected_output": ":is() takes the specificity of its most specific argument; :where() always has zero specificity, making it easy to override.",
+    "explanation": "Both :is() and :where() match the same elements, but their specificity differs. :is(h1, .title, #main) has the specificity of #main (the most specific argument). :where() always contributes 0 to specificity, making it ideal for base/reset styles that should be easily overridden without specificity wars.",
+    "options": [
+      ":is() takes the specificity of its most specific argument; :where() always has zero specificity, making it easy to override.",
+      ":where() takes the specificity of its most specific argument; :is() always has zero specificity.",
+      "Both :is() and :where() have zero specificity; :not() takes the specificity of its argument.",
+      "There is no specificity difference; both behave identically in all cases."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_grid_masonry",
+    "difficulty": "advanced",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "title": "CSS Grid Masonry Layout",
+    "statement": "What CSS declaration (currently a draft/experimental feature) enables a masonry-style layout within CSS Grid?",
+    "starter_code": "",
+    "expected_output": "grid-template-rows: masonry; (or grid-template-columns: masonry; for a horizontal masonry)",
+    "explanation": "The CSS Grid Level 3 draft introduces a masonry value for grid-template-rows or grid-template-columns. Items span variable sizes on one axis while packing tightly on the other, similar to Pinterest-style layouts. Browser support is still behind a flag, but the syntax is standardizing.",
+    "options": [
+      "grid-template-rows: masonry; (or grid-template-columns: masonry; for a horizontal masonry)",
+      "display: masonry;",
+      "grid-auto-flow: masonry;",
+      "layout-type: masonry;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "performance_will_change",
+    "difficulty": "advanced",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "title": "Performance: will-change",
+    "statement": "When is it appropriate to use will-change: transform on an element, and what is the risk of overusing it?",
+    "starter_code": "",
+    "expected_output": "Use will-change: transform when an element is about to be animated (set it just before the animation starts and remove it after). Overusing it wastes GPU memory by promoting too many layers, potentially degrading overall performance.",
+    "explanation": "will-change hints the browser to promote the element to its own compositing layer before an animation starts, avoiding jank from layer promotion during the animation. However, each composited layer consumes GPU memory. Applying it to many elements simultaneously — or leaving it on permanently — is an anti-pattern.",
+    "options": [
+      "Use will-change: transform when an element is about to be animated (set it just before the animation starts and remove it after). Overusing it wastes GPU memory by promoting too many layers, potentially degrading overall performance.",
+      "Apply will-change: transform to all animated elements permanently for the best performance across the entire page.",
+      "will-change: transform is equivalent to transform: translateZ(0) and should be used interchangeably.",
+      "will-change should be applied in CSS, never in JavaScript, to avoid layout thrashing."
+    ],
+    "verified": false,
+    "notes": null
+  }
+]

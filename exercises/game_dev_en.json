@@ -1,0 +1,942 @@
+[
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Loop",
+    "difficulty": "beginner",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Update game logic and render the scene repeatedly every frame",
+    "explanation": "The game loop is the heart of any game. It continuously executes three steps: process player input, update game state (physics, AI, collisions), and render the scene to the screen. This cycle repeats dozens of times per second, creating the illusion of movement and interactivity.",
+    "options": [
+      "A) Load all game assets once during initialization",
+      "B) Check collisions only when the player presses a key",
+      "C) Update game logic and render the scene repeatedly every frame",
+      "D) Save player progress periodically to disk"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Coordinate System",
+    "difficulty": "beginner",
+    "trail_order": 2,
+    "type": "coding",
+    "starter_code": "# A player is at position (x=3, y=5) on a 10x10 grid.\n# They move 2 units to the right and 3 units up.\n# Calculate the new position and check if it is within bounds (0-9 on each axis).\n\nx = 3\ny = 5\n\n# Apply the movement\n# Check bounds (clamp between 0 and 9)\n# Print: \"New position: (x, y)\" and \"Within bounds: True/False\"\n",
+    "expected_output": "New position: (5, 8)\nWithin bounds: True",
+    "explanation": "In 2D games, the coordinate system defines where each object is in the world. Clamping values prevents the player from going out of bounds. The Y axis in many engines grows downward (screen coordinates), but here we use world coordinates where Y grows upward.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Collision Detection (AABB)",
+    "difficulty": "beginner",
+    "trail_order": 3,
+    "type": "coding",
+    "starter_code": "# Detect collision between two rectangles using AABB (Axis-Aligned Bounding Box).\n# Each rectangle is defined by (x, y, width, height) where (x, y) is the top-left corner.\n\ndef aabb_collide(r1, r2):\n    # r1 and r2 are tuples: (x, y, width, height)\n    # Return True if they collide, False otherwise\n    pass\n\n# Tests:\nr1 = (0, 0, 50, 50)\nr2 = (30, 30, 50, 50)\nr3 = (100, 100, 50, 50)\n\nprint(aabb_collide(r1, r2))\nprint(aabb_collide(r1, r3))\n",
+    "expected_output": "True\nFalse",
+    "explanation": "AABB (Axis-Aligned Bounding Box) is the simplest collision detection technique. Two rectangles collide when there is NO separation on either axis. The non-collision condition is: r1 is completely to the right, left, below, or above r2. Negating that condition gives us a collision.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Sprites",
+    "difficulty": "beginner",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) A 2D image used to represent characters, objects, or visual elements in the game",
+    "explanation": "Sprites are 2D images (usually PNG with transparency) that visually represent characters, items, projectiles, and other elements on screen. Sprite sheets group multiple animation frames into a single image to optimize loading and memory usage.",
+    "options": [
+      "A) A compressed audio file for in-game sound effects",
+      "B) A 2D image used to represent characters, objects, or visual elements in the game",
+      "C) A script that controls artificial intelligence behavior",
+      "D) A 3D lighting technique for creating dynamic shadows"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Frame Rate and Delta Time",
+    "difficulty": "beginner",
+    "trail_order": 5,
+    "type": "coding",
+    "starter_code": "# Calculate delta time (time between frames) and use it for FPS-independent movement.\n# An object should move at 200 pixels per second.\n# Given two timestamps in seconds, calculate how far the object moved.\n\ndef calculate_movement(speed_pps, previous_time, current_time):\n    # speed_pps: speed in pixels per second\n    # Calculate delta_time and the displacement\n    # Return (delta_time rounded to 4 decimals, displacement rounded to 2 decimals)\n    pass\n\nprevious_time = 1000.0\ncurrent_time = 1000.016  # ~60 FPS\n\ndelta, movement = calculate_movement(200, previous_time, current_time)\nprint(f\"Delta time: {delta}s\")\nprint(f\"Movement: {movement} pixels\")\n",
+    "expected_output": "Delta time: 0.016s\nMovement: 3.2 pixels",
+    "explanation": "Delta time is the elapsed time between two consecutive frames. Multiplying speed by delta time ensures objects move at the same real-world speed regardless of FPS. Without delta time, the game runs faster on more powerful hardware.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game States",
+    "difficulty": "beginner",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) A pattern that organizes a game into distinct phases such as Menu, Playing, Paused, and Game Over",
+    "explanation": "Game state management is a design pattern that divides a game into well-defined phases. Each state has its own logic for input, update, and render. Transitioning between states (e.g., Menu → Playing → Game Over) keeps the code organized and avoids complex conditional chains.",
+    "options": [
+      "A) A save file that stores the player's progress between sessions",
+      "B) A pattern that organizes a game into distinct phases such as Menu, Playing, Paused, and Game Over",
+      "C) A list of all active enemies in the current level",
+      "D) A variable that tracks the player's current health points"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Input Handling",
+    "difficulty": "beginner",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Polling checks input every frame while event-driven reacts only when input changes",
+    "explanation": "Polling queries the input device state every frame (e.g., 'is W pressed right now?'), which is ideal for continuous movement. Event-driven input fires a callback only when something changes (key down, key up), which is more efficient for one-time actions like jumping or shooting.",
+    "options": [
+      "A) Polling is only for gamepads; event-driven is only for keyboard and mouse",
+      "B) Event-driven input is always faster than polling because it avoids per-frame checks",
+      "C) Polling checks input every frame while event-driven reacts only when input changes",
+      "D) Both approaches produce identical behavior and the choice is purely stylistic"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Simple Text Adventure",
+    "difficulty": "beginner",
+    "trail_order": 8,
+    "type": "coding",
+    "starter_code": "# Implement a simple text adventure with two rooms.\n# The player starts in 'hall'. They can move 'north' to 'dungeon' or 'south' to stay.\n# Simulate a sequence of actions and print results.\n\nrooms = {\n    'hall': {'description': 'A dimly lit hall.', 'north': 'dungeon'},\n    'dungeon': {'description': 'A cold dungeon.', 'south': 'hall'}\n}\n\ndef move(current_room, direction):\n    # Return the new room name if the direction is valid, else return current_room\n    # Print 'Moved to {room}: {description}' or 'Cannot go that way.'\n    pass\n\ncurrent = 'hall'\nprint(f\"Start: {rooms[current]['description']}\")\ncurrent = move(current, 'north')\ncurrent = move(current, 'north')\ncurrent = move(current, 'south')\n",
+    "expected_output": "Start: A dimly lit hall.\nMoved to dungeon: A cold dungeon.\nCannot go that way.\nMoved to hall: A dimly lit hall.",
+    "explanation": "Text adventures demonstrate core game logic without graphics: room navigation, state tracking, and valid action checking. This pattern maps directly to graph-based world structures used in real games, where nodes are locations and edges are traversable connections.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Randomness in Games",
+    "difficulty": "beginner",
+    "trail_order": 9,
+    "type": "coding",
+    "starter_code": "# Simulate a random loot drop system.\n# Item drop chances: 'Gold' 50%, 'Potion' 30%, 'Sword' 15%, 'Shield' 5%.\n# Use a seeded random to produce deterministic output for testing.\n\nimport random\n\ndef loot_drop(seed):\n    random.seed(seed)\n    roll = random.random()  # value in [0.0, 1.0)\n    # Determine and return the dropped item based on the roll\n    pass\n\nfor seed in [42, 7, 99]:\n    item = loot_drop(seed)\n    print(f\"Seed {seed}: {item}\")\n",
+    "expected_output": "Seed 42: Gold\nSeed 7: Gold\nSeed 99: Potion",
+    "explanation": "Randomness drives loot systems, critical hits, and procedural generation. Weighted probability ranges (0-0.5 Gold, 0.5-0.8 Potion, 0.8-0.95 Sword, 0.95-1.0 Shield) let you tune drop rates precisely. Seeded RNG makes randomness reproducible, which is essential for testing and replay systems.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Score System",
+    "difficulty": "beginner",
+    "trail_order": 10,
+    "type": "coding",
+    "starter_code": "# Implement a score system with combo multiplier.\n# Rules: base points per kill = 100.\n# Combo multiplier increases by 0.5 for each consecutive kill within 2 seconds.\n# Combo resets to 1.0 if more than 2 seconds pass between kills.\n\ndef calculate_score(kill_timestamps):\n    # kill_timestamps: list of floats (seconds)\n    # Return total score as integer\n    pass\n\nkills = [0.0, 1.0, 1.8, 2.5, 5.0, 5.9]\nprint(f\"Total score: {calculate_score(kills)}\")\n",
+    "expected_output": "Total score: 950",
+    "explanation": "Combo multipliers reward skillful play by granting bonus points for rapid successive actions. The score breakdown: kill 1 (100×1.0=100), kill 2 (100×1.5=150), kill 3 (100×2.0=200), kill 4 (100×2.5=250, within 2s of kill 3), kill 5 (100×1.0=100, reset), kill 6 (100×1.5=150). Total: 950.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "2D vs 3D Coordinate Systems",
+    "difficulty": "beginner",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) In screen space, Y increases downward; in world space (mathematical), Y increases upward",
+    "explanation": "Screen coordinates originate at the top-left corner with Y increasing downward, matching how memory is laid out for pixel buffers. World coordinates often follow mathematical convention with Y increasing upward. Game engines typically let you work in world space and handle the conversion to screen space internally.",
+    "options": [
+      "A) In screen space, Y increases downward; in world space (mathematical), Y increases upward",
+      "B) Both screen and world coordinate systems always have Y increasing upward",
+      "C) 3D games always use a left-handed coordinate system; 2D games always use right-handed",
+      "D) The origin (0, 0) is always at the center of the screen in all game engines"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Object Basics",
+    "difficulty": "beginner",
+    "trail_order": 12,
+    "type": "coding",
+    "starter_code": "# Create a simple GameObject class with position, velocity, and an update method.\n# update(dt) should move the object by velocity * dt each frame.\n# After 3 updates with dt=0.016, print the final position.\n\nclass GameObject:\n    def __init__(self, x, y, vx, vy):\n        pass  # Store position and velocity\n\n    def update(self, dt):\n        pass  # Move by velocity * dt\n\n    def __str__(self):\n        return f\"Position: ({self.x:.3f}, {self.y:.3f})\"\n\nplayer = GameObject(0.0, 0.0, 150.0, 75.0)\nfor _ in range(3):\n    player.update(0.016)\nprint(player)\n",
+    "expected_output": "Position: (7.200, 3.600)",
+    "explanation": "A GameObject is the foundational building block of game engines. Position plus velocity updated each frame with delta time produces smooth, frame-rate-independent movement. This pattern scales to hundreds of objects and is the basis of Unity's MonoBehaviour and Godot's Node systems.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Level Design Concepts",
+    "difficulty": "beginner",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) A teaching progression where early levels introduce a mechanic safely before adding challenge",
+    "explanation": "'Introduce, then challenge' is a core level design principle. Players encounter a new mechanic in a safe context (e.g., a pit with a wide platform to jump over), then face it in a harder context (narrower platform, enemies nearby). This teaches without a tutorial screen and is used by games like Super Mario Bros.",
+    "options": [
+      "A) Placing the most difficult obstacles at the beginning to filter out casual players",
+      "B) A teaching progression where early levels introduce a mechanic safely before adding challenge",
+      "C) Randomly generating level layouts to ensure every playthrough is unique",
+      "D) Keeping all levels the same length to ensure a consistent play session duration"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Health and Damage System",
+    "difficulty": "beginner",
+    "trail_order": 14,
+    "type": "coding",
+    "starter_code": "# Implement a character with health, armor, and a take_damage method.\n# Damage formula: effective_damage = max(0, damage - armor)\n# Health cannot go below 0. Print is_alive after each hit.\n\nclass Character:\n    def __init__(self, name, health, armor):\n        pass\n\n    def take_damage(self, damage):\n        # Apply damage formula and clamp health\n        # Print: \"{name} takes {effective} damage. HP: {health}\"\n        pass\n\n    @property\n    def is_alive(self):\n        pass\n\nhero = Character('Hero', 100, 10)\nhero.take_damage(25)\nhero.take_damage(80)\nhero.take_damage(50)\nprint(f\"Alive: {hero.is_alive}\")\n",
+    "expected_output": "Hero takes 15 damage. HP: 85\nHero takes 70 damage. HP: 15\nHero takes 40 damage. HP: 0\nAlive: False",
+    "explanation": "The health and damage system is fundamental to almost every game genre. Armor as a flat damage reduction is simple and predictable for players. Clamping health at 0 prevents negative values that could cause bugs in UI and respawn logic. The is_alive property cleanly encapsulates the death condition.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Inventory System",
+    "difficulty": "beginner",
+    "trail_order": 15,
+    "type": "coding",
+    "starter_code": "# Implement a simple inventory with a capacity limit.\n# add_item returns True if successful, False if inventory is full.\n# remove_item returns True if the item existed, False otherwise.\n\nclass Inventory:\n    def __init__(self, capacity):\n        self.capacity = capacity\n        self.items = []\n\n    def add_item(self, item):\n        pass\n\n    def remove_item(self, item):\n        pass\n\n    def __str__(self):\n        return f\"Inventory: {self.items}\"\n\ninv = Inventory(3)\nprint(inv.add_item('Sword'))\nprint(inv.add_item('Shield'))\nprint(inv.add_item('Potion'))\nprint(inv.add_item('Bow'))   # Should fail\nprint(inv.remove_item('Shield'))\nprint(inv.remove_item('Axe'))  # Should fail\nprint(inv)\n",
+    "expected_output": "True\nTrue\nTrue\nFalse\nTrue\nFalse\nInventory: ['Sword', 'Potion']",
+    "explanation": "Inventory systems manage item collection with constraints (weight, capacity, unique slots). This basic list-based inventory can be extended with item stacking, categories, and drag-and-drop UI. Returning booleans from add/remove makes it easy for the game logic to give feedback to the player.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Camera Concepts",
+    "difficulty": "beginner",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Camera smoothly follows the player with a slight lag, reducing jarring movement",
+    "explanation": "Camera smoothing (lerping toward the player position) avoids sudden cuts that disorient the player. The formula position = lerp(camera_pos, player_pos, smoothing_factor) moves the camera a fraction of the remaining distance each frame. A smoothing factor of 0.1 creates gentle following; 1.0 snaps instantly.",
+    "options": [
+      "A) The camera is always locked to the exact center of the game world",
+      "B) The camera teleports instantly to the player every frame with no delay",
+      "C) Camera smoothing makes the camera smoothly follow the player with a slight lag, reducing jarring movement",
+      "D) Camera smoothing only applies in 3D games; 2D games always use a fixed camera"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Basic AI Behavior",
+    "difficulty": "beginner",
+    "trail_order": 17,
+    "type": "coding",
+    "starter_code": "# Implement a simple enemy AI with three behaviors: patrol, chase, attack.\n# Rules:\n# - distance > 10: patrol (move in a fixed pattern)\n# - 3 < distance <= 10: chase (move toward player)\n# - distance <= 3: attack\n\ndef enemy_behavior(distance):\n    # Return the behavior string: 'patrol', 'chase', or 'attack'\n    pass\n\nfor dist in [15, 10, 3, 1]:\n    print(f\"Distance {dist}: {enemy_behavior(dist)}\")\n",
+    "expected_output": "Distance 15: patrol\nDistance 10: chase\nDistance 3: attack\nDistance 1: attack",
+    "explanation": "Finite State Machine (FSM) based AI uses distance thresholds to transition between behaviors. This is the simplest form of game AI and is still used in many shipped games. The boundaries create predictable, learnable enemy behavior that players can strategize around.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Tilemap Basics",
+    "difficulty": "beginner",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) A grid of small reusable images (tiles) used to build 2D game worlds efficiently",
+    "explanation": "Tilemaps divide the game world into a uniform grid where each cell holds a tile ID. This is memory-efficient because many cells share the same image. Tilemaps also simplify collision detection (solid tiles vs walkable tiles) and make level editing easy with tools like Tiled. Minecraft's voxel grid is the 3D equivalent.",
+    "options": [
+      "A) A list of all texture files loaded into GPU memory for the current level",
+      "B) A grid of small reusable images (tiles) used to build 2D game worlds efficiently",
+      "C) A mapping from controller button IDs to in-game actions",
+      "D) A data structure that stores enemy spawn points and patrol routes"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Sound Effects Concepts",
+    "difficulty": "beginner",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Short audio clips triggered by game events; music is a continuous background loop",
+    "explanation": "Sound effects (SFX) are short, event-triggered audio clips (jump, explosion, coin pickup). Background music (BGM) is a longer looping track that sets the mood. Games typically manage them separately: SFX use one-shot channels and can play multiple simultaneously, while BGM uses a dedicated streaming channel at lower volume.",
+    "options": [
+      "A) Short audio clips triggered by game events; music is a continuous background loop",
+      "B) Sound effects and music are the same type of asset and are handled identically",
+      "C) Sound effects are always stereo; background music is always mono",
+      "D) Background music must be regenerated procedurally to avoid copyright issues"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Win and Lose Conditions",
+    "difficulty": "beginner",
+    "trail_order": 20,
+    "type": "coding",
+    "starter_code": "# Implement a simple game loop that checks win and lose conditions.\n# Win: collect all 3 keys before time runs out (10 turns).\n# Lose: run out of turns without all keys.\n# Simulate a fixed sequence of actions.\n\ndef simulate_game(actions):\n    # actions: list of strings — 'collect_key' or 'move'\n    keys = 0\n    turns = 0\n    max_turns = 10\n\n    for action in actions:\n        if turns >= max_turns:\n            break\n        turns += 1\n        if action == 'collect_key' and keys < 3:\n            keys += 1\n        if keys == 3:\n            return f\"You win in {turns} turns!\"\n    return f\"You lose! Keys collected: {keys}/{3}\"\n\nactions1 = ['move', 'collect_key', 'move', 'collect_key', 'collect_key']\nactions2 = ['move', 'move', 'collect_key', 'move', 'move', 'move', 'move', 'move', 'move', 'move']\nprint(simulate_game(actions1))\nprint(simulate_game(actions2))\n",
+    "expected_output": "You win in 5 turns!\nYou lose! Keys collected: 1/3",
+    "explanation": "Clearly defined win and lose conditions are a fundamental game design requirement. Without them, there is no game — just an interactive experience. This simulation pattern is used in game design tools to balance difficulty without running the full game engine.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Vector Math — Normalize and Dot Product",
+    "difficulty": "intermediate",
+    "trail_order": 21,
+    "type": "coding",
+    "starter_code": "# Implement vector utility functions used in game movement.\nimport math\n\ndef normalize(vx, vy):\n    # Return (nx, ny) unit vector, rounded to 4 decimals\n    # If magnitude is 0, return (0.0, 0.0)\n    pass\n\ndef dot(ax, ay, bx, by):\n    # Return the dot product of two 2D vectors\n    pass\n\ndef angle_between(ax, ay, bx, by):\n    # Return angle in degrees between two vectors, rounded to 2 decimals\n    pass\n\nnx, ny = normalize(3.0, 4.0)\nprint(f\"Normalized: ({nx}, {ny})\")\nprint(f\"Dot product: {dot(1, 0, 0, 1)}\")\nprint(f\"Angle: {angle_between(1, 0, 0, 1)} degrees\")\n",
+    "expected_output": "Normalized: (0.6, 0.8)\nDot product: 0\nAngle: 90.0 degrees",
+    "explanation": "Vector normalization produces a direction with magnitude 1, allowing speed to be controlled independently. The dot product of two unit vectors equals cos(θ), making it cheap to check if an enemy is in front of the player (dot > 0) or behind (dot < 0). These operations appear in movement, AI vision cones, and physics.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Tilemaps",
+    "difficulty": "intermediate",
+    "trail_order": 22,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Store the map as a 2D array of tile IDs and look up tile properties (solid, passable) from a separate dictionary",
+    "explanation": "Separating tile ID data (the map array) from tile properties (a lookup table) follows the data-driven design principle. The map array is small (integers), while properties describe behavior. This makes it easy to add new tile types without changing map files, and enables efficient collision queries by just checking tile ID flags.",
+    "options": [
+      "A) Store each tile as a separate GameObject with its own update method in the scene",
+      "B) Embed all tile properties directly into the map image pixels using color codes",
+      "C) Store the map as a 2D array of tile IDs and look up tile properties (solid, passable) from a separate dictionary",
+      "D) Generate tile collision shapes at runtime by analyzing pixel transparency in the tile image"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Entity Component System (ECS)",
+    "difficulty": "intermediate",
+    "trail_order": 23,
+    "type": "coding",
+    "starter_code": "# Implement a minimal ECS in Python.\n# Components: Position(x, y), Velocity(vx, vy), Health(hp)\n# Systems operate on entities that have the required components.\n\nclass World:\n    def __init__(self):\n        self.entities = {}  # entity_id -> {component_type: component}\n        self._next_id = 0\n\n    def create_entity(self):\n        eid = self._next_id\n        self._next_id += 1\n        self.entities[eid] = {}\n        return eid\n\n    def add_component(self, entity_id, component):\n        self.entities[entity_id][type(component).__name__] = component\n\n    def get_entities_with(self, *component_names):\n        result = []\n        for eid, comps in self.entities.items():\n            if all(c in comps for c in component_names):\n                result.append(eid)\n        return result\n\nclass Position:\n    def __init__(self, x, y): self.x, self.y = x, y\nclass Velocity:\n    def __init__(self, vx, vy): self.vx, self.vy = vx, vy\nclass Health:\n    def __init__(self, hp): self.hp = hp\n\n# Movement system: update position by velocity\ndef movement_system(world, dt):\n    for eid in world.get_entities_with('Position', 'Velocity'):\n        pos = world.entities[eid]['Position']\n        vel = world.entities[eid]['Velocity']\n        pos.x += vel.vx * dt\n        pos.y += vel.vy * dt\n\nworld = World()\nplayer = world.create_entity()\nworld.add_component(player, Position(0.0, 0.0))\nworld.add_component(player, Velocity(100.0, 50.0))\nworld.add_component(player, Health(100))\n\nwall = world.create_entity()\nworld.add_component(wall, Position(200.0, 200.0))  # No velocity\n\nmovement_system(world, 0.016)\npos = world.entities[player]['Position']\nprint(f\"Player: ({pos.x:.2f}, {pos.y:.2f})\")\nprint(f\"Movable entities: {len(world.get_entities_with('Position', 'Velocity'))}\")\n",
+    "expected_output": "Player: (1.60, 0.80)\nMovable entities: 1",
+    "explanation": "ECS separates data (components) from behavior (systems) and identity (entities). This avoids deep inheritance hierarchies and enables efficient batch processing of homogeneous component data. Unity DOTS, Bevy (Rust), and Flecs all use ECS. Systems only process entities that have all required components, so adding a component changes which systems affect an entity.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Physics — Gravity",
+    "difficulty": "intermediate",
+    "trail_order": 24,
+    "type": "coding",
+    "starter_code": "# Simulate a platformer character subject to gravity.\n# Rules: gravity = 980 pixels/s^2 downward (positive y = down).\n# Jump gives initial vy = -400 pixels/s.\n# Character lands when y >= 300 (ground level). On landing, vy = 0, y = 300.\n\ndef simulate_jump(steps, dt=0.016):\n    x, y = 0.0, 300.0\n    vy = -400.0  # initial jump velocity (upward)\n    gravity = 980.0\n    results = []\n    for _ in range(steps):\n        if y >= 300.0 and vy > 0:\n            y, vy = 300.0, 0.0\n            break\n        vy += gravity * dt\n        y += vy * dt\n        if y > 300.0:\n            y, vy = 300.0, 0.0\n            break\n    return round(y, 2), round(vy, 2)\n\ny, vy = simulate_jump(20)\nprint(f\"After 20 steps: y={y}, vy={vy:.2f}\")\ny, vy = simulate_jump(50)\nprint(f\"After 50 steps (landed): y={y}, vy={vy:.2f}\")\n",
+    "expected_output": "After 20 steps: y=179.97, vy=-86.24\nAfter 50 steps (landed): y=300.0, vy=0.00",
+    "explanation": "Platformer physics integrates gravity each frame: vy += gravity * dt, then y += vy * dt (Euler integration). The character rises while vy is negative, reaches the apex when vy = 0, then falls. Clamping at the ground level prevents sinking through floors. More accurate physics use Verlet integration.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Pathfinding — A* Concept",
+    "difficulty": "intermediate",
+    "trail_order": 25,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) f(n) = g(n) + h(n), where g is the cost from start and h is the estimated cost to goal",
+    "explanation": "A* evaluates each node with f(n) = g(n) + h(n). g(n) is the actual cost to reach node n from the start; h(n) is the heuristic estimate of cost from n to the goal (e.g., Manhattan distance on a grid). A* always finds the optimal path when h(n) never overestimates the true cost (admissible heuristic).",
+    "options": [
+      "A) A* explores all nodes in breadth-first order and picks the shortest path at the end",
+      "B) f(n) = g(n) + h(n), where g is the cost from start and h is the estimated cost to goal",
+      "C) A* is only suitable for 2D grid maps; it cannot handle 3D navigation meshes",
+      "D) The heuristic h(n) must be the exact remaining distance, otherwise the algorithm fails"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Animation State Machine",
+    "difficulty": "intermediate",
+    "trail_order": 26,
+    "type": "coding",
+    "starter_code": "# Implement an animation state machine for a platformer character.\n# States: 'idle', 'run', 'jump', 'fall'\n# Transitions:\n#   idle -> run if speed > 0\n#   run -> idle if speed == 0\n#   any ground state -> jump if jump_pressed\n#   jump -> fall if vy > 0\n#   fall -> idle if on_ground\n\ndef next_animation_state(current, speed, vy, jump_pressed, on_ground):\n    if current in ('idle', 'run'):\n        if jump_pressed:\n            return 'jump'\n        if speed > 0:\n            return 'run'\n        return 'idle'\n    if current == 'jump':\n        if vy > 0:\n            return 'fall'\n        return 'jump'\n    if current == 'fall':\n        if on_ground:\n            return 'idle'\n        return 'fall'\n    return current\n\nstates = ['idle']\nframes = [\n    (0, -300, True, False),   # jump\n    (0, 100, False, False),   # rising -> falling\n    (0, 200, False, False),   # falling\n    (0, 0, False, True),      # land\n    (50, 0, False, True),     # run\n]\nfor speed, vy, jump_pressed, on_ground in frames:\n    states.append(next_animation_state(states[-1], speed, vy, jump_pressed, on_ground))\n\nprint(' -> '.join(states))\n",
+    "expected_output": "idle -> jump -> jump -> fall -> idle -> run",
+    "explanation": "Animation state machines ensure the correct animation plays for the character's current action. They prevent visual glitches like playing the idle animation while the character is mid-air. Unity's Animator and Godot's AnimationTree both implement this pattern visually. The key insight is that each state only checks its own valid transitions.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Audio Concepts",
+    "difficulty": "intermediate",
+    "trail_order": 27,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) 3D positional audio attenuates sound volume based on distance and panning based on direction from the listener",
+    "explanation": "3D audio (spatial audio) simulates how sound behaves in space: volume decreases with distance (attenuation) and the stereo pan shifts left/right based on relative position to the listener. Doppler effect shifts pitch for moving sources. This greatly increases immersion in 3D games and is standard in engines like Unity (AudioSource) and Unreal (SoundAttenuation).",
+    "options": [
+      "A) 3D audio encodes sounds in a 3D file format that contains depth information in the waveform",
+      "B) 3D audio plays sounds through a surround sound system only; stereo speakers produce no effect",
+      "C) 3D positional audio attenuates sound volume based on distance and panning based on direction from the listener",
+      "D) 3D audio requires the player to wear headphones; it has no effect on standard speakers"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Particle Systems",
+    "difficulty": "intermediate",
+    "trail_order": 28,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Spawn many short-lived visual elements with randomized properties to simulate fire, smoke, explosions, and magic effects",
+    "explanation": "Particle systems emit many small objects (particles) with randomized initial velocity, lifetime, color, and size. Each particle ages each frame, changing color/opacity over its lifetime and eventually dying. Because no single particle matters, the system tolerates individual variation and creates convincing natural phenomena like smoke trails and spell effects at low CPU cost.",
+    "options": [
+      "A) A physics simulation that precisely models every molecule in a fluid or gas",
+      "B) Spawn many short-lived visual elements with randomized properties to simulate fire, smoke, explosions, and magic effects",
+      "C) A rendering technique that splits a 3D model into individual polygon particles for destruction effects",
+      "D) A network packet batching system that groups multiple player inputs into a single update"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Save and Load Game State",
+    "difficulty": "intermediate",
+    "trail_order": 29,
+    "type": "coding",
+    "starter_code": "import json\nimport io\n\n# Implement save/load functions for a simple game state.\n# Game state: {'player_name': str, 'level': int, 'hp': int, 'inventory': list}\n\ndef save_game(state, file_obj):\n    # Serialize state to JSON and write to file_obj\n    pass\n\ndef load_game(file_obj):\n    # Read and deserialize game state from file_obj\n    pass\n\noriginal_state = {\n    'player_name': 'Hero',\n    'level': 5,\n    'hp': 80,\n    'inventory': ['Sword', 'Potion']\n}\n\nbuffer = io.StringIO()\nsave_game(original_state, buffer)\nbuffer.seek(0)\nloaded = load_game(buffer)\n\nprint(f\"Name: {loaded['player_name']}\")\nprint(f\"Level: {loaded['level']}\")\nprint(f\"HP: {loaded['hp']}\")\nprint(f\"Inventory: {loaded['inventory']}\")\n",
+    "expected_output": "Name: Hero\nLevel: 5\nHP: 80\nInventory: ['Sword', 'Potion']",
+    "explanation": "JSON is the most common format for save files due to its human readability and language support. In production, save files are often encrypted to prevent cheating. Critical patterns include versioning (adding a 'save_version' field) and migration logic to handle saves from older game versions that may have missing or differently-named fields.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "UI and HUD Concepts",
+    "difficulty": "intermediate",
+    "trail_order": 30,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) HUD elements are rendered in screen space on top of the game world, independent of the camera",
+    "explanation": "The Heads-Up Display (HUD) contains persistent UI elements like health bars, minimaps, and ammo counters. They are drawn in screen space (fixed pixel positions) after the 3D/2D world is rendered, ensuring they always appear at the same location regardless of camera movement. Diegetic UI elements (health bars on characters) exist in world space instead.",
+    "options": [
+      "A) HUD elements are rendered in screen space on top of the game world, independent of the camera",
+      "B) HUD elements are 3D objects placed in the game world that the camera always faces",
+      "C) The HUD is rendered before the game world so it appears behind characters",
+      "D) HUD performance cost is negligible because it consists of only a few polygons"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Quadtree for Spatial Queries",
+    "difficulty": "intermediate",
+    "trail_order": 31,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Recursively subdivide 2D space into four quadrants to quickly find nearby objects without checking every pair",
+    "explanation": "A quadtree partitions 2D space into four quadrants recursively until each leaf node holds few objects. Collision detection with a quadtree reduces from O(n²) naive pair-checking to O(n log n) by only checking objects in the same or adjacent nodes. This is essential for games with hundreds of objects. Octrees extend this to 3D.",
+    "options": [
+      "A) Sort all objects by X position so that only adjacent elements in the sorted list need collision checks",
+      "B) Recursively subdivide 2D space into four quadrants to quickly find nearby objects without checking every pair",
+      "C) Store all game objects in a queue and process collision checks one at a time in order",
+      "D) Group objects by their type (player, enemy, projectile) and only check inter-group collisions"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Object Pooling",
+    "difficulty": "intermediate",
+    "trail_order": 32,
+    "type": "coding",
+    "starter_code": "# Implement an object pool for bullets to avoid frequent memory allocation.\n\nclass Bullet:\n    def __init__(self):\n        self.active = False\n        self.x = 0.0\n        self.y = 0.0\n\n    def fire(self, x, y):\n        self.active = True\n        self.x, self.y = x, y\n\n    def deactivate(self):\n        self.active = False\n\nclass BulletPool:\n    def __init__(self, size):\n        self.pool = [Bullet() for _ in range(size)]\n\n    def get(self):\n        # Return first inactive bullet, or None if all active\n        pass\n\n    def active_count(self):\n        return sum(1 for b in self.pool if b.active)\n\npool = BulletPool(5)\nb1 = pool.get()\nb1.fire(10, 20)\nb2 = pool.get()\nb2.fire(30, 40)\nprint(f\"Active: {pool.active_count()}\")\nb1.deactivate()\nprint(f\"Active after deactivate: {pool.active_count()}\")\nb3 = pool.get()\nb3.fire(50, 60)\nprint(f\"Reused bullet at: ({b3.x}, {b3.y})\")\nprint(f\"Active: {pool.active_count()}\")\n",
+    "expected_output": "Active: 2\nActive after deactivate: 1\nReused bullet at: (50, 60)\nActive: 2",
+    "explanation": "Object pooling pre-allocates a fixed set of objects and reuses them instead of creating and garbage-collecting them. Frequent allocation causes GC pauses that stutter gameplay. Bullet pools, particle pools, and enemy pools are standard optimizations in game development. Unity's ObjectPool<T> and Unreal's TObjectPool implement this pattern.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Coroutines in Games",
+    "difficulty": "intermediate",
+    "trail_order": 33,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Coroutines allow game logic to pause execution for a duration or until a condition is met without blocking the main thread",
+    "explanation": "Coroutines (Unity's IEnumerator, Godot's yield, Python's async/await) let game code express time-based sequences naturally: 'play animation, wait 0.5s, spawn explosion, wait 1s, respawn enemy'. Without coroutines, this logic requires complex state machines or timers. They run on the main thread using cooperative multitasking, not OS threads.",
+    "options": [
+      "A) Coroutines run on separate OS threads to allow physics and rendering in parallel",
+      "B) Coroutines are only useful for networking; game logic should use callbacks instead",
+      "C) Coroutines allow game logic to pause execution for a duration or until a condition is met without blocking the main thread",
+      "D) Coroutines in games work exactly like goroutines in Go, running concurrently on multiple cores"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Finite State Machine",
+    "difficulty": "intermediate",
+    "trail_order": 34,
+    "type": "coding",
+    "starter_code": "# Implement a Finite State Machine (FSM) for a traffic light.\n# States: 'green' -> 'yellow' -> 'red' -> 'green' (cycles)\n# Each state has a duration in seconds. Simulate advancing time.\n\nclass TrafficLight:\n    STATES = [\n        ('green', 30),\n        ('yellow', 5),\n        ('red', 25),\n    ]\n\n    def __init__(self):\n        self.state_index = 0\n        self.elapsed = 0.0\n\n    def update(self, dt):\n        self.elapsed += dt\n        _, duration = self.STATES[self.state_index]\n        if self.elapsed >= duration:\n            self.elapsed -= duration\n            self.state_index = (self.state_index + 1) % len(self.STATES)\n\n    @property\n    def current_state(self):\n        return self.STATES[self.state_index][0]\n\nlight = TrafficLight()\nprint(light.current_state)\nlight.update(30)\nprint(light.current_state)\nlight.update(5)\nprint(light.current_state)\nlight.update(25)\nprint(light.current_state)\n",
+    "expected_output": "green\nyellow\nred\ngreen",
+    "explanation": "FSMs are ubiquitous in games: NPC AI, UI menus, game flow control, and animation controllers. Tracking elapsed time per state allows duration-based transitions. The modulo wrap-around creates a cyclic FSM. For more complex behavior, hierarchical FSMs (HFSM) or behavior trees layer states within states.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Tweening and Easing",
+    "difficulty": "intermediate",
+    "trail_order": 35,
+    "type": "coding",
+    "starter_code": "# Implement linear and ease-in-out tween functions.\n# t is a normalized time value in [0.0, 1.0].\n\ndef lerp(a, b, t):\n    # Linear interpolation from a to b\n    pass\n\ndef ease_in_out(t):\n    # Smooth step: 3t^2 - 2t^3\n    pass\n\ndef tween(start, end, t, easing=False):\n    # Apply easing to t if easing=True, then lerp\n    pass\n\nfor t in [0.0, 0.25, 0.5, 0.75, 1.0]:\n    linear = round(tween(0, 100, t), 2)\n    smooth = round(tween(0, 100, t, easing=True), 2)\n    print(f\"t={t}: linear={linear}, smooth={smooth}\")\n",
+    "expected_output": "t=0.0: linear=0.0, smooth=0.0\nt=0.25: linear=25.0, smooth=15.63\nt=0.5: linear=50.0, smooth=50.0\nt=0.75: linear=75.0, smooth=84.38\nt=1.0: linear=100.0, smooth=100.0",
+    "explanation": "Tweening interpolates a value from start to end over time. Easing functions shape this interpolation: ease-in-out (smooth step) accelerates slowly, reaches full speed at midpoint, then decelerates. This makes UI animations, camera movements, and object transitions feel polished. Libraries like DOTween (Unity) and Tween.js expose dozens of easing curves.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Event System",
+    "difficulty": "intermediate",
+    "trail_order": 36,
+    "type": "coding",
+    "starter_code": "# Implement a simple event bus for decoupled game communication.\n\nclass EventBus:\n    def __init__(self):\n        self._listeners = {}  # event_name -> list of callbacks\n\n    def subscribe(self, event_name, callback):\n        if event_name not in self._listeners:\n            self._listeners[event_name] = []\n        self._listeners[event_name].append(callback)\n\n    def publish(self, event_name, data=None):\n        for cb in self._listeners.get(event_name, []):\n            cb(data)\n\nlog = []\nbus = EventBus()\nbus.subscribe('player_died', lambda d: log.append(f\"UI: show death screen ({d['cause']})\"))\nbus.subscribe('player_died', lambda d: log.append(f\"Audio: play death sound\"))\nbus.subscribe('enemy_killed', lambda d: log.append(f\"Score: +{d['points']}\"))\n\nbus.publish('player_died', {'cause': 'fall damage'})\nbus.publish('enemy_killed', {'points': 100})\nbus.publish('level_complete', {})  # No listeners, should be silent\n\nfor entry in log:\n    print(entry)\n",
+    "expected_output": "UI: show death screen (fall damage)\nAudio: play death sound\nScore: +100",
+    "explanation": "An event bus (publish-subscribe pattern) decouples game systems. The score system does not need a reference to the UI, and the audio system does not need to know about the player object. Any system can subscribe to any event. This prevents spaghetti dependencies and makes it easy to add new reactions to existing events.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Balance Concepts",
+    "difficulty": "intermediate",
+    "trail_order": 37,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) The difficulty curve should increase gradually, with occasional moments of relief, to keep players in the flow state",
+    "explanation": "Csikszentmihalyi's Flow Theory describes an optimal engagement zone between boredom (too easy) and anxiety (too hard). Game designers track this curve using playtesting data. Pacing includes 'breather' moments after intense sequences (e.g., a safe room before a boss) to manage stress and provide cognitive rest before the next challenge spike.",
+    "options": [
+      "A) Difficulty should increase linearly from tutorial to end-game with no variation",
+      "B) The difficulty curve should increase gradually, with occasional moments of relief, to keep players in the flow state",
+      "C) Games should always present maximum difficulty to ensure only the most skilled players finish",
+      "D) Player feedback is not useful for balance because players always want easier games"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Scene Management",
+    "difficulty": "intermediate",
+    "trail_order": 38,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Scenes group objects for a context (level, menu), and the scene manager handles loading, unloading, and transitions between them",
+    "explanation": "Scene management separates the game into loadable units: main menu, gameplay levels, cutscenes, and loading screens. When transitioning, the old scene is unloaded (freeing memory), and the new scene is loaded. Additive loading lets scenes coexist (e.g., keeping the HUD scene while changing the level scene), which is a common pattern in Unity and Godot.",
+    "options": [
+      "A) Scenes are only used in cinematic games; action games keep all objects loaded permanently",
+      "B) The player GameObject must be destroyed and recreated each time a new scene is loaded",
+      "C) Scenes group objects for a context (level, menu), and the scene manager handles loading, unloading, and transitions between them",
+      "D) Scene transitions always require a full application restart to free memory correctly"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Achievements System",
+    "difficulty": "intermediate",
+    "trail_order": 39,
+    "type": "coding",
+    "starter_code": "# Implement an achievements system.\n# Each achievement has a name, description, condition function, and unlocked status.\n\nclass Achievement:\n    def __init__(self, name, description, condition):\n        self.name = name\n        self.description = description\n        self.condition = condition\n        self.unlocked = False\n\n    def check(self, stats):\n        if not self.unlocked and self.condition(stats):\n            self.unlocked = True\n            print(f\"Achievement unlocked: {self.name}\")\n\nstats = {'kills': 0, 'deaths': 0, 'play_time': 0}\n\nachievements = [\n    Achievement('First Blood', 'Get your first kill', lambda s: s['kills'] >= 1),\n    Achievement('Unstoppable', 'Reach 10 kills', lambda s: s['kills'] >= 10),\n    Achievement('No Escape', 'Play for 60 minutes', lambda s: s['play_time'] >= 60),\n]\n\nstats['kills'] = 1\nfor a in achievements: a.check(stats)\n\nstats['kills'] = 10\nfor a in achievements: a.check(stats)\n\nstats['kills'] = 15  # Already unlocked, should not re-trigger\nfor a in achievements: a.check(stats)\n",
+    "expected_output": "Achievement unlocked: First Blood\nAchievement unlocked: Unstoppable",
+    "explanation": "Achievements use the observer pattern: game events update stats, then conditions are checked. The unlocked flag prevents duplicate notifications. Data-driven achievements (loaded from JSON) are more scalable than hardcoded ones. Platforms like Steam and PlayStation integrate with this pattern via their achievement APIs.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Replay System Concept",
+    "difficulty": "intermediate",
+    "trail_order": 40,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Record all player inputs with timestamps and replay them deterministically to recreate the exact game state",
+    "explanation": "Input recording replays are compact and exact: record every input event with its timestamp, then replay it against the same initial seed to reproduce the entire session. This requires deterministic game logic (no random calls with uncontrolled seeds, no frame-rate-dependent behavior). Games like StarCraft and Rocket League use this approach. Full state snapshots work for non-deterministic games but are much larger.",
+    "options": [
+      "A) Record all player inputs with timestamps and replay them deterministically to recreate the exact game state",
+      "B) Record a compressed video of the screen at 30 FPS and store it as an MP4 file",
+      "C) Store the position of every object every frame in a large binary file",
+      "D) Replays require dedicated server infrastructure and cannot be implemented client-side"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Unity — MonoBehaviour Lifecycle",
+    "difficulty": "advanced",
+    "trail_order": 41,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Awake -> OnEnable -> Start -> Update (every frame) -> OnDisable -> OnDestroy",
+    "explanation": "Unity's MonoBehaviour lifecycle is fundamental: Awake initializes the component regardless of whether it's enabled; Start runs on the first frame the component is active; Update runs every frame. Awake runs before Start across all objects, making it ideal for setting up inter-component references. FixedUpdate runs at a fixed timestep (default 50Hz) for physics.",
+    "options": [
+      "A) Start -> Awake -> Update -> FixedUpdate -> OnDestroy",
+      "B) Awake -> OnEnable -> Start -> Update (every frame) -> OnDisable -> OnDestroy",
+      "C) OnEnable -> Start -> Awake -> Update -> LateUpdate -> OnDisable",
+      "D) Awake and Start are identical and can be used interchangeably for initialization"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Unreal Engine — Blueprints vs C++",
+    "difficulty": "advanced",
+    "trail_order": 42,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Blueprints are visual scripting for rapid iteration; C++ offers full engine access and better performance for complex logic",
+    "explanation": "Blueprints compile to bytecode interpreted by the Unreal VM, making them slower than native C++ for complex loops. Best practice: implement performance-critical systems (AI, physics queries, bulk data processing) in C++ and expose them to Blueprints via UFUNCTION() macros. Game designers use Blueprints for level scripting and prototyping without needing to recompile.",
+    "options": [
+      "A) Blueprints are for art assets only; all gameplay logic must be written in C++",
+      "B) C++ and Blueprints produce identical machine code; the choice is purely aesthetic",
+      "C) Blueprints are visual scripting for rapid iteration; C++ offers full engine access and better performance for complex logic",
+      "D) Blueprints cannot communicate with C++ classes; they are completely separate systems"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Godot — GDScript Equivalent Logic",
+    "difficulty": "advanced",
+    "trail_order": 43,
+    "type": "coding",
+    "starter_code": "# The following logic mirrors a Godot GDScript snippet.\n# Translate the behavior to Python and simulate the result.\n#\n# GDScript reference:\n#   signal enemy_died(enemy_name)\n#   func _on_enemy_died(name):\n#       score += 50\n#       print(\"Enemy defeated: \" + name)\n#\n# Implement a signal-based system in Python and fire the signal twice.\n\nclass Signal:\n    def __init__(self):\n        self._callbacks = []\n\n    def connect(self, callback):\n        self._callbacks.append(callback)\n\n    def emit(self, *args):\n        for cb in self._callbacks:\n            cb(*args)\n\nscore = 0\nenemy_died = Signal()\n\ndef on_enemy_died(name):\n    global score\n    score += 50\n    print(f\"Enemy defeated: {name}\")\n\nenemy_died.connect(on_enemy_died)\nenemy_died.emit('Goblin')\nenemy_died.emit('Orc')\nprint(f\"Score: {score}\")\n",
+    "expected_output": "Enemy defeated: Goblin\nEnemy defeated: Orc\nScore: 100",
+    "explanation": "Godot's signal system is equivalent to the observer/event pattern. Signals decouple emitters from listeners: the enemy node emits 'died' without knowing who is listening. Python's implementation shows the same mechanics. In Godot, signals are declared with 'signal' keyword and connected in the editor or via code with .connect(), making the pattern visual and explicit.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Shader Concepts",
+    "difficulty": "advanced",
+    "trail_order": 44,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Vertex shaders transform 3D positions to screen coordinates; fragment shaders determine the color of each pixel",
+    "explanation": "The GPU pipeline processes vertices (position, UV, normals) through the vertex shader, then rasterizes triangles into fragments, which the fragment (pixel) shader colors using textures, lighting, and material properties. Custom shaders enable effects like cel-shading, water reflections, heat distortion, and dissolve effects. HLSL (DirectX), GLSL (OpenGL/Vulkan), and Godot's shader language are variations of the same concept.",
+    "options": [
+      "A) Shaders are CPU-side scripts that precompute lighting before the game starts",
+      "B) Vertex shaders transform 3D positions to screen coordinates; fragment shaders determine the color of each pixel",
+      "C) Fragment shaders only handle shadow calculations; vertex shaders handle all color output",
+      "D) Shaders can only be written in C++ and must be compiled with the game engine source code"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Procedural Dungeon Generation",
+    "difficulty": "advanced",
+    "trail_order": 45,
+    "type": "coding",
+    "starter_code": "# Generate a simple random dungeon floor plan using BSP (Binary Space Partitioning) concept.\n# Simplified: divide a 20x10 grid into rooms by randomly placing walls.\n# Use seed for reproducibility. Rooms are defined by non-wall cells.\n\nimport random\n\ndef generate_dungeon(width, height, seed):\n    random.seed(seed)\n    grid = [['.' for _ in range(width)] for _ in range(height)]\n    \n    # Place border walls\n    for x in range(width):\n        grid[0][x] = '#'\n        grid[height-1][x] = '#'\n    for y in range(height):\n        grid[y][0] = '#'\n        grid[y][width-1] = '#'\n    \n    # Place a random vertical dividing wall with a doorway\n    wall_x = random.randint(5, width - 6)\n    door_y = random.randint(1, height - 2)\n    for y in range(height):\n        if grid[y][wall_x] != '#':\n            grid[y][wall_x] = '#'\n    grid[door_y][wall_x] = 'D'  # doorway\n    \n    return grid\n\ndungeon = generate_dungeon(20, 10, 42)\nfor row in dungeon:\n    print(''.join(row))\n",
+    "expected_output": "####################\n#......#D..........#\n#......#...........#\n#......#...........#\n#......#...........#\n#......#...........#\n#......#...........#\n#......#...........#\n#......#...........#\n####################",
+    "explanation": "BSP dungeon generation recursively splits a space into two regions with a wall and door. This produces connected rooms with clear navigation. Real BSP dungeons recurse several levels deep to create multiple rooms. Roguelikes like Nethack and Dungeon Crawl Stone Soup use BSP variants. The seed makes generation deterministic and shareable.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Multiplayer — Netcode Concepts",
+    "difficulty": "advanced",
+    "trail_order": 46,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Client-side prediction runs movement locally without waiting for server confirmation, then reconciles with the authoritative server state",
+    "explanation": "Without prediction, player movement feels laggy by the full round-trip time (RTT). Client-side prediction runs input locally immediately, while simultaneously sending it to the server. When the server response arrives, the client compares its predicted state with the server-authoritative state and applies any correction. This technique was pioneered by Quake and is used in all major multiplayer shooters.",
+    "options": [
+      "A) Client-side prediction allows clients to cheat by determining hit detection locally with no server check",
+      "B) Rollback netcode requires all clients to be paused while the slowest player catches up",
+      "C) Client-side prediction runs movement locally without waiting for server confirmation, then reconciles with the authoritative server state",
+      "D) Peer-to-peer networking is always preferred over client-server because it removes latency"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Optimization — CPU",
+    "difficulty": "advanced",
+    "trail_order": 47,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Cache-coherent data layouts (struct of arrays) allow the CPU to load multiple component values in a single cache line, reducing cache misses",
+    "explanation": "CPU cache misses are a major performance bottleneck in games. Array of Structs (AoS) layouts scatter component data, causing a cache miss for each component access. Struct of Arrays (SoA) packs all x-values, then all y-values, etc., so iterating over positions loads a full cache line of position data per memory fetch. ECS systems like Bevy and Unity DOTS use SoA to achieve near-SIMD throughput.",
+    "options": [
+      "A) Always use virtual functions for game objects to maximize polymorphism performance",
+      "B) Cache-coherent data layouts (struct of arrays) allow the CPU to load multiple component values in a single cache line, reducing cache misses",
+      "C) Reducing the number of game objects always improves performance regardless of how they are stored",
+      "D) Python-based game engines are faster than C++ engines because Python avoids manual memory management"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Monetization Models",
+    "difficulty": "advanced",
+    "trail_order": 48,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Battle Pass monetizes engagement over time by offering a time-limited reward track that requires consistent play to complete",
+    "explanation": "Battle Passes (Fortnite, Halo Infinite) sell a progression tier unlocked by playing during a season. They drive daily engagement (FOMO), offer cosmetic rewards (non-pay-to-win), and provide predictable revenue. Compared to loot boxes, they are more transparent about what players receive. The season model also creates natural content update cadences that keep the game feeling fresh.",
+    "options": [
+      "A) Premium (pay-once) games generate more lifetime revenue than free-to-play games on average",
+      "B) Loot boxes are the most ethically uncontroversial monetization model and are preferred by regulators",
+      "C) Battle Pass monetizes engagement over time by offering a time-limited reward track that requires consistent play to complete",
+      "D) Subscription models have never succeeded in the gaming industry"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Physics Engine — Rigid Bodies",
+    "difficulty": "advanced",
+    "trail_order": 49,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Rigid bodies cannot deform; constraints and joints define how they connect; forces are applied to change velocity over time",
+    "explanation": "Rigid body physics assumes objects don't deform. Constraints (distance, hinge, ball-and-socket joints) restrict relative motion between bodies, allowing vehicles, ragdolls, and mechanisms. Forces accumulated each physics step change velocity (F = ma), and velocities change position. Engines like Bullet (used by Blender/Godot) and PhysX (Nvidia/Unreal) implement this with continuous collision detection to prevent tunneling at high speeds.",
+    "options": [
+      "A) Rigid bodies simulate soft deformation using finite element methods",
+      "B) Rigid bodies cannot deform; constraints and joints define how they connect; forces are applied to change velocity over time",
+      "C) In rigid body simulations, collision response is always elastic (no energy loss)",
+      "D) Rigid body physics only applies to 3D games; 2D games use a completely different model"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Observer Pattern",
+    "difficulty": "advanced",
+    "trail_order": 50,
+    "type": "coding",
+    "starter_code": "# Implement the Observer pattern for a game achievement system.\n# Subject: PlayerStats (tracks stats, notifies observers on change)\n# Observers: AchievementChecker, StatLogger\n\nfrom abc import ABC, abstractmethod\n\nclass Observer(ABC):\n    @abstractmethod\n    def update(self, event, value):\n        pass\n\nclass PlayerStats:\n    def __init__(self):\n        self._observers = []\n        self.kills = 0\n        self.score = 0\n\n    def attach(self, observer):\n        self._observers.append(observer)\n\n    def notify(self, event, value):\n        for obs in self._observers:\n            obs.update(event, value)\n\n    def add_kill(self):\n        self.kills += 1\n        self.score += 100\n        self.notify('kill', self.kills)\n\nclass AchievementChecker(Observer):\n    def update(self, event, value):\n        if event == 'kill' and value == 5:\n            print(\"Achievement: Killing Spree (5 kills)\")\n\nclass StatLogger(Observer):\n    def update(self, event, value):\n        if event == 'kill':\n            print(f\"Log: Total kills = {value}\")\n\nstats = PlayerStats()\nstats.attach(AchievementChecker())\nstats.attach(StatLogger())\n\nfor _ in range(5):\n    stats.add_kill()\n",
+    "expected_output": "Log: Total kills = 1\nLog: Total kills = 2\nLog: Total kills = 3\nLog: Total kills = 4\nAchievement: Killing Spree (5 kills)\nLog: Total kills = 5",
+    "explanation": "The Observer pattern (from GoF) decouples the subject from its observers. PlayerStats does not know anything about achievements or logging — it only calls notify(). New systems (leaderboard sync, analytics) can be added by creating new Observer implementations and calling attach(). This is the foundation of Unity's event system and Godot's signal system.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Command Pattern",
+    "difficulty": "advanced",
+    "trail_order": 51,
+    "type": "coding",
+    "starter_code": "# Implement the Command pattern for an undo/redo system in a game editor.\n\nfrom abc import ABC, abstractmethod\n\nclass Command(ABC):\n    @abstractmethod\n    def execute(self):\n        pass\n    @abstractmethod\n    def undo(self):\n        pass\n\nclass MoveCommand(Command):\n    def __init__(self, obj, dx, dy):\n        self.obj = obj\n        self.dx, self.dy = dx, dy\n\n    def execute(self):\n        self.obj['x'] += self.dx\n        self.obj['y'] += self.dy\n\n    def undo(self):\n        self.obj['x'] -= self.dx\n        self.obj['y'] -= self.dy\n\nclass CommandHistory:\n    def __init__(self):\n        self._history = []\n\n    def execute(self, command):\n        command.execute()\n        self._history.append(command)\n\n    def undo(self):\n        if self._history:\n            self._history.pop().undo()\n\nplayer = {'x': 0, 'y': 0}\nhistory = CommandHistory()\n\nhistory.execute(MoveCommand(player, 5, 0))\nhistory.execute(MoveCommand(player, 0, 3))\nprint(f\"After moves: ({player['x']}, {player['y']})\")\nhistory.undo()\nprint(f\"After undo: ({player['x']}, {player['y']})\")\nhistory.undo()\nprint(f\"After 2nd undo: ({player['x']}, {player['y']})\")\n",
+    "expected_output": "After moves: (5, 3)\nAfter undo: (5, 0)\nAfter 2nd undo: (0, 0)",
+    "explanation": "The Command pattern encapsulates actions as objects with execute() and undo(). The history stack enables unlimited undo/redo — essential for game editors (Unity Editor, Godot Editor). Each command captures the data needed to reverse itself. This pattern also enables replay systems (replay = execute all recorded commands) and networked commands (serialize and send).",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Level of Detail (LOD)",
+    "difficulty": "advanced",
+    "trail_order": 52,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Switch to lower-polygon mesh versions as objects get farther from the camera to reduce GPU vertex processing",
+    "explanation": "LOD (Level of Detail) assigns multiple mesh versions with decreasing polygon counts. The engine selects the appropriate LOD based on screen-space size or distance. At 500m, a character with 10,000 triangles might switch to a 500-triangle mesh — visually identical at that distance but using 95% fewer GPU resources. Unreal's Nanite renders microtriangle geometry and automates LOD selection at runtime.",
+    "options": [
+      "A) LOD loads higher-resolution textures for objects close to the camera to improve visual quality",
+      "B) LOD is a technique for dynamically increasing the physics simulation accuracy of nearby objects",
+      "C) Switch to lower-polygon mesh versions as objects get farther from the camera to reduce GPU vertex processing",
+      "D) LOD only applies to terrain; character and prop meshes always use a single polygon count"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Behavior Tree",
+    "difficulty": "advanced",
+    "trail_order": 53,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Behavior trees compose AI logic from Sequence (all children must succeed), Selector (first succeeding child wins), and Leaf nodes (atomic actions/conditions)",
+    "explanation": "Behavior trees replaced FSMs for complex AI because they are modular and reusable. Sequence nodes succeed only if all children succeed (AND logic). Selector nodes succeed if any child succeeds (OR/fallback logic). Leaf nodes are atomic actions ('AttackPlayer') or conditions ('IsPlayerInRange'). Trees can be interrupted by higher-priority sub-trees using 'reactive' composites. Used in Halo, The Sims, and most AAA games.",
+    "options": [
+      "A) Behavior trees are a visual programming language that compiles to bytecode for GPU execution",
+      "B) Behavior trees compose AI logic from Sequence (all children must succeed), Selector (first succeeding child wins), and Leaf nodes (atomic actions/conditions)",
+      "C) Behavior trees replace the game loop entirely; the tree tick replaces the Update() call",
+      "D) Behavior trees can only represent reactive behavior; planned goal-directed AI requires neural networks"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "PBR — Physically Based Rendering",
+    "difficulty": "advanced",
+    "trail_order": 54,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) PBR uses real-world physically measurable material properties (metallic, roughness, albedo) to produce consistent lighting across environments",
+    "explanation": "PBR (Physically Based Rendering) standardizes material authoring: albedo (base color), metallic (0=dielectric, 1=metal), and roughness (0=mirror, 1=diffuse) map directly to physical properties. PBR materials look correct in any lighting condition (day, indoor, flashlight) because the shader math approximates real light-matter interaction. This replaced ad hoc specular maps in modern engines like Unity's HDRP and Unreal's default shading model.",
+    "options": [
+      "A) PBR uses real-world physically measurable material properties (metallic, roughness, albedo) to produce consistent lighting across environments",
+      "B) PBR simulates every photon path individually using ray tracing; it requires RTX hardware",
+      "C) PBR only applies to metallic surfaces; non-metallic objects use a separate legacy shading pipeline",
+      "D) PBR materials cannot be used on mobile platforms due to shader complexity"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Procedural Generation — Noise",
+    "difficulty": "advanced",
+    "trail_order": 55,
+    "type": "coding",
+    "starter_code": "# Generate a simple 1D heightmap using value noise.\n# Value noise: interpolate randomly assigned values at integer positions.\n# Use linear interpolation between adjacent integer samples.\n\nimport random\n\ndef value_noise_1d(length, seed, scale=4):\n    random.seed(seed)\n    # Sample random heights at integer control points\n    num_points = (length // scale) + 2\n    control = [random.random() for _ in range(num_points)]\n\n    heights = []\n    for i in range(length):\n        t_global = i / scale\n        idx = int(t_global)\n        t_local = t_global - idx\n        h = control[idx] * (1 - t_local) + control[idx + 1] * t_local\n        heights.append(round(h, 3))\n    return heights\n\nheights = value_noise_1d(8, seed=7, scale=4)\nprint(heights)\n",
+    "expected_output": "[0.329, 0.426, 0.524, 0.622, 0.72, 0.586, 0.452, 0.318]",
+    "explanation": "Value noise linearly interpolates between randomly assigned heights at control points. Perlin noise improves on this by using gradient vectors for smoother results. Fractal Brownian Motion (fBm) layers multiple octaves of noise at different frequencies and amplitudes to generate natural-looking terrain. Minecraft uses 3D Perlin noise to generate its cave and mountain systems.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Multiplayer — Lag Compensation",
+    "difficulty": "advanced",
+    "trail_order": 56,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) The server rewinds the game state to the time of the player's shot to check hit detection against past positions, compensating for latency",
+    "explanation": "Lag compensation (Valve's model) stores a history of player positions (the last N milliseconds of world state). When a player fires, the server rewinds to the state the player saw at the time of their click (based on their ping) and checks hit detection there. This makes high-latency players feel responsive at the cost of being 'hit around corners' from the victim's perspective.",
+    "options": [
+      "A) The client is trusted for all hit detection to minimize server load",
+      "B) The server rewinds the game state to the time of the player's shot to check hit detection against past positions, compensating for latency",
+      "C) Lag compensation increases all players' ping to match the highest-latency player for fairness",
+      "D) Lag compensation only works in peer-to-peer networks where one client acts as host"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Rendering Pipeline — Draw Calls",
+    "difficulty": "advanced",
+    "trail_order": 57,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Batching merges multiple objects with the same material into one draw call to reduce CPU-GPU communication overhead",
+    "explanation": "Each draw call has significant CPU overhead (state validation, command buffer submission). Rendering 1,000 objects as 1,000 draw calls can exhaust CPU budget. Static batching (bake transforms into one mesh), dynamic batching (merge small moving objects), and GPU instancing (render copies with a single call) all reduce draw calls. Unity's SRP Batcher minimizes state changes between calls.",
+    "options": [
+      "A) Reducing draw calls lowers GPU pixel fill rate, which is always the primary bottleneck",
+      "B) Each draw call is processed in parallel by multiple CPU cores with no serialization penalty",
+      "C) Batching merges multiple objects with the same material into one draw call to reduce CPU-GPU communication overhead",
+      "D) Draw calls are only relevant for 3D games; 2D games have no draw call limitations"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Analytics",
+    "difficulty": "advanced",
+    "trail_order": 58,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Funnel analysis tracks the percentage of players who progress through each stage to identify where most players drop off",
+    "explanation": "Funnel analysis is the most actionable game analytics technique. If 80% of players complete level 1 but only 40% complete level 2, that is a 50% drop — a clear signal to investigate level 2's difficulty or tutorial coverage. Combined with heatmaps (where players die) and session length histograms, funnel analysis guides data-driven game design decisions.",
+    "options": [
+      "A) Analytics should only be collected from players who explicitly opt in and complete the game",
+      "B) Funnel analysis tracks the percentage of players who progress through each stage to identify where most players drop off",
+      "C) DAU (Daily Active Users) is the only metric needed to evaluate a game's success",
+      "D) Analytics frameworks always require a dedicated analytics server and cannot use third-party services"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Localization and Internationalization",
+    "difficulty": "advanced",
+    "trail_order": 59,
+    "type": "coding",
+    "starter_code": "# Implement a simple localization system.\n# Strings are keyed and looked up by language code.\n# Fall back to 'en' if the key is missing in the requested language.\n\nclass Localization:\n    def __init__(self, strings):\n        self.strings = strings  # {lang: {key: value}}\n\n    def get(self, key, lang='en'):\n        # Return strings[lang][key] if available, else strings['en'][key], else key itself\n        pass\n\nstrings = {\n    'en': {'menu_start': 'Start Game', 'menu_quit': 'Quit', 'score': 'Score: {0}'},\n    'pt': {'menu_start': 'Iniciar Jogo', 'score': 'Pontuação: {0}'},\n    'ja': {'menu_start': '\\u30b2\\u30fc\\u30e0\\u30b9\\u30bf\\u30fc\\u30c8'},\n}\n\nloc = Localization(strings)\nprint(loc.get('menu_start', 'pt'))\nprint(loc.get('menu_quit', 'pt'))   # Falls back to en\nprint(loc.get('menu_start', 'ja'))\nprint(loc.get('missing_key', 'en'))  # Returns key itself\n",
+    "expected_output": "Iniciar Jogo\nQuit\nゲームスタート\nmissing_key",
+    "explanation": "Localization separates text content from code. A fallback chain (requested language → default language → key itself) ensures the game never crashes on a missing string. Real localization also handles plural forms (English has 2, Polish has 4), right-to-left text (Arabic, Hebrew), date/number formatting, and font substitution for CJK characters.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Game Dev",
+    "subtopic": "Game Design Patterns — Strategy Pattern",
+    "difficulty": "advanced",
+    "trail_order": 60,
+    "type": "coding",
+    "starter_code": "# Implement the Strategy pattern for a character's attack behavior.\n# Characters can switch attack strategies at runtime.\n\nfrom abc import ABC, abstractmethod\n\nclass AttackStrategy(ABC):\n    @abstractmethod\n    def attack(self, attacker_name):\n        pass\n\nclass MeleeAttack(AttackStrategy):\n    def attack(self, name):\n        print(f\"{name} swings a sword for 40 damage\")\n\nclass RangedAttack(AttackStrategy):\n    def attack(self, name):\n        print(f\"{name} fires an arrow for 25 damage\")\n\nclass MagicAttack(AttackStrategy):\n    def attack(self, name):\n        print(f\"{name} casts a fireball for 60 damage\")\n\nclass Character:\n    def __init__(self, name, strategy):\n        self.name = name\n        self.strategy = strategy\n\n    def set_strategy(self, strategy):\n        self.strategy = strategy\n\n    def perform_attack(self):\n        self.strategy.attack(self.name)\n\nhero = Character('Arthur', MeleeAttack())\nhero.perform_attack()\nhero.set_strategy(RangedAttack())\nhero.perform_attack()\nhero.set_strategy(MagicAttack())\nhero.perform_attack()\n",
+    "expected_output": "Arthur swings a sword for 40 damage\nArthur fires an arrow for 25 damage\nArthur casts a fireball for 60 damage",
+    "explanation": "The Strategy pattern defines a family of interchangeable algorithms (attack styles) and lets the client switch between them at runtime. This avoids a large if/elif chain and makes adding new attack types trivial — just add a new class without modifying Character. In games, this pattern is used for AI difficulty presets, movement modes, weapon behaviors, and pathfinding algorithms.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  }
+]

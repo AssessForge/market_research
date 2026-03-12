@@ -1,0 +1,942 @@
+[
+  {
+    "topic": "Vue.js",
+    "subtopic": "ref() basics",
+    "difficulty": "beginner",
+    "trail_order": 1,
+    "type": "coding",
+    "starter_code": "// Simulate Vue's ref() with a plain object\nfunction ref(initialValue) {\n  return { value: initialValue };\n}\n\nconst count = ref(0);\ncount.value++;\ncount.value++;\nconsole.log(count.value);",
+    "expected_output": "2",
+    "explanation": "In Vue 3, ref() wraps a primitive value in a reactive object. Accessing and mutating the value is done via .value. Here we simulate the same pattern with a plain object to show the concept.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "ref() with string",
+    "difficulty": "beginner",
+    "trail_order": 2,
+    "type": "coding",
+    "starter_code": "function ref(initialValue) {\n  return { value: initialValue };\n}\n\nconst username = ref('Alice');\nusername.value = 'Bob';\nconsole.log(`Hello, ${username.value}!`);",
+    "expected_output": "Hello, Bob!",
+    "explanation": "ref() works with any primitive type including strings. The .value property holds the current value and can be reassigned directly.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "reactive() basics",
+    "difficulty": "beginner",
+    "trail_order": 3,
+    "type": "coding",
+    "starter_code": "// Simulate Vue's reactive() — properties are accessed directly\nfunction reactive(obj) {\n  return Object.assign({}, obj);\n}\n\nconst state = reactive({ count: 0, name: 'Vue' });\nstate.count += 5;\nconsole.log(state.count);\nconsole.log(state.name);",
+    "expected_output": "5\nVue",
+    "explanation": "reactive() in Vue 3 makes a plain object deeply reactive. Unlike ref(), its properties are accessed directly without .value. Here we simulate the shallow version to illustrate direct property access.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "reactive() vs ref()",
+    "difficulty": "beginner",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "ref() wraps a value in an object with a .value property and can hold any type (primitives or objects). reactive() only works with objects and does not require .value for access.",
+    "options": [
+      "A) reactive() can hold primitive values like numbers directly",
+      "B) ref() can hold primitive values; reactive() only works with objects",
+      "C) Both ref() and reactive() require .value to access the stored data",
+      "D) reactive() automatically converts the object to a ref() internally"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "computed values",
+    "difficulty": "beginner",
+    "trail_order": 5,
+    "type": "coding",
+    "starter_code": "// Simulate a computed value as a pure function\nfunction computed(fn) {\n  return { get value() { return fn(); } };\n}\n\nconst price = { value: 100 };\nconst tax = { value: 0.2 };\n\nconst total = computed(() => price.value * (1 + tax.value));\nconsole.log(total.value);",
+    "expected_output": "120",
+    "explanation": "computed() in Vue 3 derives a value from reactive state. It recalculates whenever its dependencies change. Here we model it as a getter function to demonstrate the derivation logic.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "computed with string manipulation",
+    "difficulty": "beginner",
+    "trail_order": 6,
+    "type": "coding",
+    "starter_code": "function computed(fn) {\n  return { get value() { return fn(); } };\n}\n\nconst firstName = { value: 'John' };\nconst lastName = { value: 'Doe' };\n\nconst fullName = computed(() => `${firstName.value} ${lastName.value}`);\nconsole.log(fullName.value);\n\nfirstName.value = 'Jane';\nconsole.log(fullName.value);",
+    "expected_output": "John Doe\nJane Doe",
+    "explanation": "computed() derives its value from its dependencies. When firstName changes, fullName recalculates automatically. The getter-based simulation shows this lazy evaluation pattern.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "v-if vs v-show",
+    "difficulty": "beginner",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "v-if completely removes/inserts the element from the DOM based on the condition. v-show always renders the element but toggles CSS display. v-show is better for frequent toggling; v-if is better when the condition rarely changes.",
+    "options": [
+      "A) v-show removes the element from the DOM when false; v-if toggles CSS display",
+      "B) v-if removes the element from the DOM; v-show toggles CSS display:none",
+      "C) Both v-if and v-show produce identical DOM output in all cases",
+      "D) v-if is only for boolean values; v-show works with any truthy expression"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "v-for logic",
+    "difficulty": "beginner",
+    "trail_order": 8,
+    "type": "coding",
+    "starter_code": "// Simulate v-for rendering with Array.map\nconst items = ['Apple', 'Banana', 'Cherry'];\n\n// v-for=\"item in items\" would render each item\nconst rendered = items.map((item, index) => `${index}: ${item}`);\nrendered.forEach(line => console.log(line));",
+    "expected_output": "0: Apple\n1: Banana\n2: Cherry",
+    "explanation": "v-for in Vue iterates over arrays to render a list of elements. The index is available as the second argument. Using :key with a unique value helps Vue efficiently update the DOM.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "v-for with key",
+    "difficulty": "beginner",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "The :key attribute in v-for gives Vue a unique identifier for each node so it can efficiently diff and reorder the virtual DOM. Without it, Vue falls back to in-place patching which can cause bugs with stateful components.",
+    "options": [
+      "A) :key is only required when the list has more than 10 items",
+      "B) :key must always be the array index and nothing else",
+      "C) :key helps Vue track each element uniquely for efficient DOM updates",
+      "D) :key prevents the v-for loop from re-rendering entirely"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "event handling concept",
+    "difficulty": "beginner",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "@click is shorthand for v-on:click. Vue event directives attach native DOM event listeners and call the associated method. The .prevent modifier calls event.preventDefault() automatically.",
+    "options": [
+      "A) @click=\"handler\" is shorthand for v-on:click=\"handler\"",
+      "B) @click only works on button elements, not other HTML elements",
+      "C) v-on:click and @click produce different behavior at runtime",
+      "D) Event handlers in Vue must always be async functions"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "event modifiers",
+    "difficulty": "beginner",
+    "trail_order": 11,
+    "type": "coding",
+    "starter_code": "// Simulate Vue's .stop modifier logic\nfunction simulateStopPropagation(event, childHandler, parentHandler) {\n  // .stop calls event.stopPropagation()\n  childHandler();\n  // propagation stopped — parent handler is never called\n  return;\n  parentHandler(); // unreachable\n}\n\nconst log = [];\nsimulateStopPropagation(\n  {},\n  () => log.push('child clicked'),\n  () => log.push('parent clicked')\n);\nconsole.log(log.join(', '));",
+    "expected_output": "child clicked",
+    "explanation": "The .stop modifier on a Vue event listener calls event.stopPropagation(), preventing the event from bubbling up to parent elements. Only the child handler runs.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "props concept",
+    "difficulty": "beginner",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D",
+    "explanation": "Props in Vue flow from parent to child (one-way data flow). A child component should never mutate its props directly. To send data back to the parent, the child should emit an event.",
+    "options": [
+      "A) Props can be mutated directly inside a child component without issues",
+      "B) Props flow from child to parent, allowing children to update parent state",
+      "C) Props are always optional and never need type validation",
+      "D) Props flow from parent to child; children emit events to communicate back"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "props in Composition API",
+    "difficulty": "beginner",
+    "trail_order": 13,
+    "type": "coding",
+    "starter_code": "// Simulate defineProps and prop usage in Composition API\nfunction defineProps(config) {\n  return config.defaults || {};\n}\n\nconst props = defineProps({\n  defaults: { title: 'Hello', count: 3 }\n});\n\nconsole.log(props.title);\nconsole.log(props.count * 2);",
+    "expected_output": "Hello\n6",
+    "explanation": "In Vue 3 Composition API, defineProps() declares the props a component accepts. Props are accessed directly by name. They are reactive and their values are provided by the parent component.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "template syntax interpolation",
+    "difficulty": "beginner",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "Double curly braces {{ }} are Vue's text interpolation syntax. They evaluate a JavaScript expression and render the result as plain text. For raw HTML rendering, v-html is used instead.",
+    "options": [
+      "A) {{ expression }} renders the result of a JavaScript expression as text",
+      "B) {{ expression }} renders raw HTML and is equivalent to v-html",
+      "C) {{ expression }} can only reference variables, not computed expressions",
+      "D) {{ expression }} syntax is only valid inside <script> blocks"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "single-file component structure",
+    "difficulty": "beginner",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "A Vue Single-File Component (SFC) has three optional sections: <template> for HTML markup, <script setup> for Composition API logic, and <style> for CSS. The <script setup> syntax is the recommended way to write Composition API components.",
+    "options": [
+      "A) SFCs require all three sections: <template>, <script>, and <style>",
+      "B) The <script> tag in an SFC must use the Options API; Composition API is not supported",
+      "C) An SFC has <template>, <script setup>, and <style> sections, all optional",
+      "D) Styles in an SFC are always global and affect the entire application"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "scoped styles",
+    "difficulty": "beginner",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "Adding the scoped attribute to <style scoped> in a Vue SFC makes CSS rules apply only to elements within that component. Vue achieves this by adding a unique data attribute to elements and scoping selectors accordingly.",
+    "options": [
+      "A) <style scoped> applies styles globally but with higher specificity",
+      "B) <style scoped> makes CSS rules apply only to elements in the current component",
+      "C) <style scoped> is only available in Vue 2, not Vue 3",
+      "D) <style scoped> prevents any child component styles from being inherited"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "v-bind directive",
+    "difficulty": "beginner",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D",
+    "explanation": ":href is shorthand for v-bind:href. v-bind dynamically binds an HTML attribute to a JavaScript expression, making the attribute value reactive. Without v-bind, Vue treats the value as a plain string.",
+    "options": [
+      "A) v-bind is only used for binding event listeners to elements",
+      "B) :class and v-bind:class have different behavior in Vue",
+      "C) v-bind can only bind to custom attributes, not native HTML attributes",
+      "D) :href is shorthand for v-bind:href, binding the attribute to a JS expression"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "conditional rendering logic",
+    "difficulty": "beginner",
+    "trail_order": 18,
+    "type": "coding",
+    "starter_code": "// Simulate v-if / v-else-if / v-else rendering\nfunction renderStatus(status) {\n  if (status === 'loading') return 'Loading...';\n  else if (status === 'error') return 'An error occurred';\n  else return 'Data loaded';\n}\n\nconsole.log(renderStatus('loading'));\nconsole.log(renderStatus('error'));\nconsole.log(renderStatus('done'));",
+    "expected_output": "Loading...\nAn error occurred\nData loaded",
+    "explanation": "Vue's v-if, v-else-if, and v-else directives map directly to JavaScript conditional logic. Only one branch renders at a time based on the condition.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "list filtering logic",
+    "difficulty": "beginner",
+    "trail_order": 19,
+    "type": "coding",
+    "starter_code": "const products = [\n  { name: 'Laptop', inStock: true },\n  { name: 'Mouse', inStock: false },\n  { name: 'Keyboard', inStock: true },\n  { name: 'Monitor', inStock: false }\n];\n\n// Simulate computed property for filtered list (v-for + v-if pattern)\nconst availableProducts = products.filter(p => p.inStock);\navailableProducts.forEach(p => console.log(p.name));",
+    "expected_output": "Laptop\nKeyboard",
+    "explanation": "In Vue, it is recommended to use a computed property to filter or sort lists instead of combining v-for and v-if on the same element. This keeps templates clean and logic testable.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "setup() return values",
+    "difficulty": "beginner",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "With <script setup>, everything declared at the top level is automatically exposed to the template — there is no need to return an object. This is one of the main ergonomic benefits of the setup syntax sugar.",
+    "options": [
+      "A) With <script setup>, top-level declarations are automatically available in the template",
+      "B) You must explicitly return all values from <script setup> to use them in the template",
+      "C) <script setup> only exposes reactive refs, not plain variables or functions",
+      "D) setup() in the Options API and <script setup> behave identically"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "watch basic logic",
+    "difficulty": "intermediate",
+    "trail_order": 21,
+    "type": "coding",
+    "starter_code": "// Simulate watch() — run a callback when a value changes\nfunction createWatcher(getValue, callback) {\n  let previous = getValue();\n  return function tick() {\n    const current = getValue();\n    if (current !== previous) {\n      callback(current, previous);\n      previous = current;\n    }\n  };\n}\n\nconst state = { count: 0 };\nconst tick = createWatcher(\n  () => state.count,\n  (newVal, oldVal) => console.log(`count: ${oldVal} -> ${newVal}`)\n);\n\nstate.count = 1;\ntick();\nstate.count = 3;\ntick();",
+    "expected_output": "count: 0 -> 1\ncount: 1 -> 3",
+    "explanation": "watch() in Vue runs a callback when a reactive source changes, receiving the new and old values. Here we simulate the polling-based detection to illustrate the newValue/oldValue pattern.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "watchEffect logic",
+    "difficulty": "intermediate",
+    "trail_order": 22,
+    "type": "coding",
+    "starter_code": "// Simulate watchEffect — runs immediately and re-runs on dependency change\nfunction watchEffect(fn, deps) {\n  fn(); // run immediately\n  return function rerun() { fn(); };\n}\n\nconst state = { user: 'Alice', role: 'admin' };\nconst rerun = watchEffect(() => {\n  console.log(`User: ${state.user}, Role: ${state.role}`);\n});\n\nstate.user = 'Bob';\nrerun();",
+    "expected_output": "User: Alice, Role: admin\nUser: Bob, Role: admin",
+    "explanation": "watchEffect() runs its callback immediately and automatically re-runs whenever any reactive dependency it reads changes. Unlike watch(), it does not receive old/new values and does not need explicit source declaration.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "watch vs watchEffect",
+    "difficulty": "intermediate",
+    "trail_order": 23,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "watch() is lazy (does not run on initial render unless immediate:true) and gives access to old/new values. watchEffect() runs immediately and automatically tracks all reactive reads inside it without requiring explicit source declaration.",
+    "options": [
+      "A) watchEffect() is lazy by default and requires explicit source declarations",
+      "B) watch() always runs immediately regardless of the immediate option",
+      "C) watch() is lazy and provides old/new values; watchEffect() runs immediately and auto-tracks dependencies",
+      "D) Both watch() and watchEffect() behave identically in Vue 3"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "composables (custom hooks)",
+    "difficulty": "intermediate",
+    "trail_order": 24,
+    "type": "coding",
+    "starter_code": "// A composable is a function that encapsulates reusable stateful logic\nfunction useCounter(initial = 0) {\n  let count = { value: initial };\n\n  function increment() { count.value++; }\n  function decrement() { count.value--; }\n  function reset() { count.value = initial; }\n\n  return { count, increment, decrement, reset };\n}\n\nconst { count, increment, decrement, reset } = useCounter(10);\nincrement();\nincrement();\ndecrement();\nconsole.log(count.value);\nreset();\nconsole.log(count.value);",
+    "expected_output": "11\n10",
+    "explanation": "Composables are the Vue 3 equivalent of React hooks. They are plain functions that encapsulate reactive state and logic, making it reusable across multiple components.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "composable naming convention",
+    "difficulty": "intermediate",
+    "trail_order": 25,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "By convention, Vue composables are named with a 'use' prefix (e.g., useCounter, useFetch, useRouter). This distinguishes them from regular utility functions and signals that they may contain reactive state or lifecycle hooks.",
+    "options": [
+      "A) Composables should be named with a 'use' prefix by convention (e.g., useFetch)",
+      "B) Composables must be named with a 'with' prefix like React higher-order components",
+      "C) Composable function names have no naming convention in Vue 3",
+      "D) Composables must be registered globally in main.js to work correctly"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "emit events",
+    "difficulty": "intermediate",
+    "trail_order": 26,
+    "type": "coding",
+    "starter_code": "// Simulate Vue emit pattern — child notifies parent via events\nfunction createComponent(onEmit) {\n  function emit(event, payload) {\n    onEmit(event, payload);\n  }\n  return { emit };\n}\n\nconst events = [];\nconst child = createComponent((event, payload) => {\n  events.push({ event, payload });\n});\n\nchild.emit('update:modelValue', 42);\nchild.emit('submit', { name: 'Alice' });\n\nevents.forEach(e => console.log(`${e.event}: ${JSON.stringify(e.payload)}`));",
+    "expected_output": "update:modelValue: 42\nsubmit: {\"name\":\"Alice\"}",
+    "explanation": "In Vue 3, child components communicate with parents via emit(). defineEmits() declares valid events. The parent listens with @event-name. The 'update:modelValue' event is used for v-model two-way binding.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "defineEmits",
+    "difficulty": "intermediate",
+    "trail_order": 27,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "defineEmits() in <script setup> declares the events a component can emit. It provides type checking and documentation for the component's event API. The parent listens to emitted events using v-on (@) syntax.",
+    "options": [
+      "A) defineEmits() is only needed in Vue 2; Vue 3 components can emit any event freely",
+      "B) defineEmits() declares the events a component can emit, enabling type checking",
+      "C) defineEmits() replaces defineProps() when a component has no props",
+      "D) Events declared in defineEmits() are automatically bound to native DOM events"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "provide / inject",
+    "difficulty": "intermediate",
+    "trail_order": 28,
+    "type": "coding",
+    "starter_code": "// Simulate Vue's provide/inject pattern\nconst providerStore = {};\n\nfunction provide(key, value) {\n  providerStore[key] = value;\n}\n\nfunction inject(key, defaultValue) {\n  return key in providerStore ? providerStore[key] : defaultValue;\n}\n\n// Parent component provides a theme\nprovide('theme', 'dark');\nprovide('locale', 'en-US');\n\n// Deeply nested child component injects\nconst theme = inject('theme', 'light');\nconst locale = inject('locale', 'en-GB');\nconst missing = inject('apiUrl', 'http://default.api');\n\nconsole.log(theme);\nconsole.log(locale);\nconsole.log(missing);",
+    "expected_output": "dark\nen-US\nhttp://default.api",
+    "explanation": "provide/inject is Vue's dependency injection system. A parent provides a value by key; any descendant (regardless of depth) can inject it. A default value is used when the key is not provided.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "lifecycle hooks",
+    "difficulty": "intermediate",
+    "trail_order": 29,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D",
+    "explanation": "onMounted() runs after the component is mounted to the DOM. It is the correct place to access DOM elements, start subscriptions, or make initial API calls. onBeforeMount() runs just before mounting, before the DOM exists.",
+    "options": [
+      "A) onCreated() is the Composition API equivalent of the created hook",
+      "B) onMounted() runs before the component's template is compiled",
+      "C) Lifecycle hooks in Composition API must be registered inside a computed()",
+      "D) onMounted() runs after the component is added to the DOM, ideal for DOM access"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "v-model binding logic",
+    "difficulty": "intermediate",
+    "trail_order": 30,
+    "type": "coding",
+    "starter_code": "// Simulate v-model two-way binding\nfunction createVModel(initial) {\n  let value = initial;\n  return {\n    get modelValue() { return value; },\n    'onUpdate:modelValue': (newVal) => { value = newVal; },\n    getValue() { return value; }\n  };\n}\n\nconst input = createVModel('hello');\nconsole.log(input.modelValue);\n\n// Simulate user typing 'world'\ninput['onUpdate:modelValue']('world');\nconsole.log(input.getValue());",
+    "expected_output": "hello\nworld",
+    "explanation": "v-model is syntactic sugar for :modelValue binding and @update:modelValue listener. When the child emits 'update:modelValue', the parent updates the bound ref. This enables two-way data binding.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "slots concept",
+    "difficulty": "intermediate",
+    "trail_order": 31,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "Slots allow a parent component to inject HTML content into a child component's template. Named slots allow multiple injection points. Scoped slots expose data from the child to the parent's slot content via slot props.",
+    "options": [
+      "A) Slots can only accept plain text, not other Vue components",
+      "B) A component can only have one slot defined in its template",
+      "C) Slots allow parent components to inject content into child component templates",
+      "D) Scoped slots require the parent to define the slot using defineSlots()"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "named slots",
+    "difficulty": "intermediate",
+    "trail_order": 32,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "Named slots are defined with <slot name=\"header\"> in the child and filled with <template #header> in the parent. The default slot has no name attribute and receives content not assigned to any named slot.",
+    "options": [
+      "A) Named slots use <slot name=\"x\"> in child and <template #x> in parent",
+      "B) Named slots are defined with v-slot in the child component template",
+      "C) You can only have named slots OR a default slot, never both",
+      "D) Named slots require defineSlots() in <script setup> to be valid"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Pinia store logic",
+    "difficulty": "intermediate",
+    "trail_order": 33,
+    "type": "coding",
+    "starter_code": "// Simulate a Pinia store using plain JS\nfunction defineStore(id, setup) {\n  return setup();\n}\n\nconst useCartStore = () => defineStore('cart', () => {\n  const items = [];\n  \n  function addItem(item) {\n    items.push(item);\n  }\n  \n  function getTotal() {\n    return items.reduce((sum, i) => sum + i.price, 0);\n  }\n  \n  return { items, addItem, getTotal };\n});\n\nconst cart = useCartStore();\ncart.addItem({ name: 'Book', price: 29 });\ncart.addItem({ name: 'Pen', price: 5 });\nconsole.log(cart.items.length);\nconsole.log(cart.getTotal());",
+    "expected_output": "2\n34",
+    "explanation": "Pinia is the official Vue state management library. Stores are defined with defineStore(). The setup syntax mirrors Composition API: refs become state, computed become getters, and functions become actions.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Pinia vs Vuex",
+    "difficulty": "intermediate",
+    "trail_order": 34,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "Pinia is the recommended state management solution for Vue 3, replacing Vuex. It has no mutations (only state and actions), has better TypeScript support, supports multiple stores, and has a simpler API without nested modules.",
+    "options": [
+      "A) Vuex is the recommended state manager for Vue 3; Pinia is only for Vue 2",
+      "B) Pinia is the recommended Vue 3 state manager; it has no mutations, only state and actions",
+      "C) Pinia and Vuex have identical APIs and are interchangeable",
+      "D) Pinia requires a separate install only when using Vue Router together"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "toRefs utility",
+    "difficulty": "intermediate",
+    "trail_order": 35,
+    "type": "coding",
+    "starter_code": "// Simulate toRefs — destructure reactive object while keeping reactivity\nfunction toRefs(reactiveObj) {\n  const refs = {};\n  for (const key in reactiveObj) {\n    refs[key] = {\n      get value() { return reactiveObj[key]; },\n      set value(v) { reactiveObj[key] = v; }\n    };\n  }\n  return refs;\n}\n\nconst state = { x: 10, y: 20 };\nconst { x, y } = toRefs(state);\n\nconsole.log(x.value);\nconsole.log(y.value);\n\nstate.x = 99;\nconsole.log(x.value); // reflects updated state",
+    "expected_output": "10\n20\n99",
+    "explanation": "toRefs() converts each property of a reactive object into an individual ref that links back to the original object. This allows safe destructuring without losing reactivity.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "shallow vs deep reactivity",
+    "difficulty": "intermediate",
+    "trail_order": 36,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D",
+    "explanation": "shallowRef() and shallowReactive() only make the top level reactive. Nested properties are NOT reactive. Use them for performance optimization when you know you will replace the entire value rather than mutating nested properties.",
+    "options": [
+      "A) shallowRef() makes nested objects deeply reactive, same as ref()",
+      "B) shallowReactive() is the default; reactive() creates a shallow copy",
+      "C) There is no performance difference between shallow and deep reactivity",
+      "D) shallowRef() only makes the .value property reactive, not nested properties"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "computed writable",
+    "difficulty": "intermediate",
+    "trail_order": 37,
+    "type": "coding",
+    "starter_code": "// Simulate a writable computed property\nfunction computed(options) {\n  const store = { _val: null };\n  return {\n    get value() { return options.get(); },\n    set value(v) { options.set(v); }\n  };\n}\n\nconst firstName = { value: 'John' };\nconst lastName = { value: 'Doe' };\n\nconst fullName = computed({\n  get: () => `${firstName.value} ${lastName.value}`,\n  set: (val) => {\n    const parts = val.split(' ');\n    firstName.value = parts[0];\n    lastName.value = parts[1];\n  }\n});\n\nconsole.log(fullName.value);\nfullName.value = 'Jane Smith';\nconsole.log(firstName.value);\nconsole.log(lastName.value);",
+    "expected_output": "John Doe\nJane\nSmith",
+    "explanation": "A computed property with both get and set is called a writable computed. Setting its value triggers the setter, which typically updates the underlying reactive state. This is useful for v-model with computed values.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "template refs",
+    "difficulty": "intermediate",
+    "trail_order": 38,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "Template refs (ref=\"inputEl\" in template + const inputEl = ref(null) in <script setup>) give direct access to DOM elements or child component instances. The ref is populated after onMounted(), not during setup.",
+    "options": [
+      "A) Template refs are accessed via this.$el and work without declaring a ref()",
+      "B) Template refs are populated synchronously during the setup() function",
+      "C) Template refs give access to DOM elements and are populated after onMounted()",
+      "D) Template refs only work with HTML elements, not child Vue components"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "async composable with fetch",
+    "difficulty": "intermediate",
+    "trail_order": 39,
+    "type": "coding",
+    "starter_code": "// Simulate an async composable for data fetching\nfunction useFetch(url) {\n  const data = { value: null };\n  const loading = { value: true };\n  const error = { value: null };\n\n  async function fetchData() {\n    try {\n      // Simulate API response\n      data.value = { id: 1, title: 'Vue 3 Guide' };\n      loading.value = false;\n    } catch (e) {\n      error.value = e.message;\n      loading.value = false;\n    }\n  }\n\n  return { data, loading, error, fetchData };\n}\n\nconst { data, loading, fetchData } = useFetch('/api/post/1');\nconsole.log(loading.value);\nfetchData().then(() => {\n  console.log(loading.value);\n  console.log(data.value.title);\n});",
+    "expected_output": "true\nfalse\nVue 3 Guide",
+    "explanation": "A data-fetching composable typically exposes data, loading, and error refs. This pattern is common in Vue 3 and is the foundation of libraries like VueUse's useFetch.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "component registration",
+    "difficulty": "intermediate",
+    "trail_order": 40,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "With <script setup>, imported components are automatically registered locally — no explicit components option needed. Global registration (via app.component()) makes a component available everywhere but can increase bundle size.",
+    "options": [
+      "A) With <script setup>, imported components are automatically available in the template",
+      "B) All components must be registered globally with app.component() in Vue 3",
+      "C) Local component registration in <script setup> requires a components object",
+      "D) Components cannot be imported from external files in <script setup>"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "custom directives",
+    "difficulty": "advanced",
+    "trail_order": 41,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "Custom directives have lifecycle hooks: created, beforeMount, mounted, beforeUpdate, updated, beforeUnmount, unmounted. The mounted hook runs when the element is added to the DOM and is the most commonly used hook for DOM manipulation.",
+    "options": [
+      "A) Custom directives use the same lifecycle hooks as components, including onSetup()",
+      "B) Custom directives have hooks like mounted and updated that receive the DOM element",
+      "C) Custom directives in Vue 3 can only be applied to custom components, not HTML elements",
+      "D) Custom directives must be registered globally and cannot be local to a component"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "custom directive implementation",
+    "difficulty": "advanced",
+    "trail_order": 42,
+    "type": "coding",
+    "starter_code": "// Simulate a Vue custom directive\nfunction createDirective(hooks) {\n  return hooks;\n}\n\nconst vFocus = createDirective({\n  mounted(el) {\n    el.focus();\n    return `focused: ${el.tagName}`;\n  },\n  updated(el, binding) {\n    if (binding.value) el.focus();\n    return `updated focus: ${binding.value}`;\n  }\n});\n\n// Simulate DOM element\nconst mockEl = {\n  tagName: 'INPUT',\n  focus() { this._focused = true; }\n};\n\nconst result = vFocus.mounted(mockEl);\nconsole.log(result);\nconsole.log(mockEl._focused);",
+    "expected_output": "focused: INPUT\ntrue",
+    "explanation": "Custom directives in Vue 3 are defined as objects with lifecycle hooks. The mounted hook receives the DOM element and can manipulate it directly. v-focus is a classic example that auto-focuses an input on mount.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "async components",
+    "difficulty": "advanced",
+    "trail_order": 43,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "defineAsyncComponent() wraps a dynamic import in Vue's async component system. It supports loading and error components, delays, and timeouts. This enables code splitting — the component's code is only loaded when needed.",
+    "options": [
+      "A) Async components load all their dependencies eagerly at application startup",
+      "B) defineAsyncComponent() can only be used with Vuex, not Pinia",
+      "C) defineAsyncComponent() enables code splitting by loading the component lazily",
+      "D) Async components cannot display a loading state while the component loads"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Teleport component",
+    "difficulty": "advanced",
+    "trail_order": 44,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "<Teleport> moves its content to a different DOM node (specified by to prop) while keeping it logically inside the component tree. This is ideal for modals, tooltips, and overlays that need to escape CSS overflow/z-index constraints.",
+    "options": [
+      "A) <Teleport> renders its content in a different DOM location while maintaining component context",
+      "B) <Teleport> is used to animate components between routes in Vue Router",
+      "C) <Teleport> copies content to multiple DOM locations simultaneously",
+      "D) <Teleport> is only available in Vue 3 SSR mode"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Suspense component",
+    "difficulty": "advanced",
+    "trail_order": 45,
+    "type": "coding",
+    "starter_code": "// Simulate Suspense-like behavior for async components\nasync function withSuspense(asyncFn, fallback) {\n  try {\n    console.log(fallback); // show fallback while loading\n    const result = await asyncFn();\n    return result;\n  } catch (e) {\n    return `Error: ${e.message}`;\n  }\n}\n\nasync function loadUserProfile() {\n  // Simulate async data load\n  return { name: 'Alice', role: 'Engineer' };\n}\n\nwithSuspense(loadUserProfile, 'Loading profile...').then(data => {\n  console.log(`${data.name} - ${data.role}`);\n});",
+    "expected_output": "Loading profile...\nAlice - Engineer",
+    "explanation": "<Suspense> in Vue 3 displays a fallback slot while async child components or async setup() functions are resolving. It simplifies loading state management at the component level without manual loading flags.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "performance: v-once and v-memo",
+    "difficulty": "advanced",
+    "trail_order": 46,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D",
+    "explanation": "v-once renders the element only once and skips future re-renders. v-memo memoizes a sub-tree and only re-renders when the specified dependency array changes. Both are optimization hints to skip unnecessary re-renders.",
+    "options": [
+      "A) v-once is deprecated in Vue 3; use v-memo for all memoization needs",
+      "B) v-memo makes an element render exactly once, similar to React.memo()",
+      "C) v-once and v-memo always re-render on any reactive state change",
+      "D) v-once skips all future re-renders; v-memo re-renders only when its dependency array changes"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Vue Router navigation guards",
+    "difficulty": "advanced",
+    "trail_order": 47,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "beforeEach is a global navigation guard that runs before every route change. It receives to, from, and next (or can return false/a route to cancel/redirect). It is used for authentication checks, analytics, and progress bars.",
+    "options": [
+      "A) beforeEach runs after the component for the new route has been fully rendered",
+      "B) beforeEach runs before every route change and can cancel or redirect navigation",
+      "C) beforeEach is a per-route guard and cannot be registered globally",
+      "D) Calling next() in beforeEach is optional and the navigation always proceeds"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Vue Router dynamic routes",
+    "difficulty": "advanced",
+    "trail_order": 48,
+    "type": "coding",
+    "starter_code": "// Simulate Vue Router dynamic route matching\nfunction matchRoute(pattern, path) {\n  const patternParts = pattern.split('/');\n  const pathParts = path.split('/');\n  \n  if (patternParts.length !== pathParts.length) return null;\n  \n  const params = {};\n  for (let i = 0; i < patternParts.length; i++) {\n    if (patternParts[i].startsWith(':')) {\n      params[patternParts[i].slice(1)] = pathParts[i];\n    } else if (patternParts[i] !== pathParts[i]) {\n      return null;\n    }\n  }\n  return params;\n}\n\nconst params = matchRoute('/user/:id/post/:postId', '/user/42/post/7');\nconsole.log(params.id);\nconsole.log(params.postId);",
+    "expected_output": "42\n7",
+    "explanation": "Vue Router dynamic segments use the :param syntax. They match any value at that position and expose it via route.params. Multiple dynamic segments are supported in a single route.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "SSR concepts",
+    "difficulty": "advanced",
+    "trail_order": 49,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "In Vue SSR, the server renders the component tree to an HTML string. The client receives this HTML (for fast initial paint/SEO) and then 'hydrates' it — attaching event listeners and making it fully interactive without re-rendering.",
+    "options": [
+      "A) In Vue SSR, the client always re-renders the full page from scratch after loading",
+      "B) SSR in Vue only works with the Options API, not Composition API",
+      "C) Vue SSR renders HTML on the server; the client hydrates it to add interactivity",
+      "D) Hydration in Vue SSR replaces all server-rendered HTML with client-generated HTML"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Nuxt.js overview",
+    "difficulty": "advanced",
+    "trail_order": 50,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "Nuxt is the full-stack meta-framework for Vue that adds SSR, SSG, file-based routing, auto-imports, and server API routes. It is to Vue what Next.js is to React.",
+    "options": [
+      "A) Nuxt is a Vue meta-framework providing SSR, file-based routing, and server API routes",
+      "B) Nuxt is a CSS framework designed specifically for Vue component styling",
+      "C) Nuxt replaces Vue Router and is incompatible with the Composition API",
+      "D) Nuxt only supports static site generation and cannot do server-side rendering"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "TypeScript with defineProps",
+    "difficulty": "advanced",
+    "trail_order": 51,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B",
+    "explanation": "In TypeScript Vue 3 components, defineProps can use a type-only declaration via generic syntax: defineProps<{ title: string; count: number }>(). This is type-safe and does not require a runtime schema object.",
+    "options": [
+      "A) TypeScript props in Vue require a separate .d.ts file alongside the .vue file",
+      "B) defineProps<{ title: string }>() uses TypeScript generics for type-safe prop declaration",
+      "C) TypeScript support in Vue SFCs requires using the Options API, not <script setup>",
+      "D) Type-only prop declarations with defineProps() disable runtime prop validation"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "TypeScript with composables",
+    "difficulty": "advanced",
+    "trail_order": 52,
+    "type": "coding",
+    "starter_code": "// Simulate a TypeScript-typed composable in plain JS\nfunction useToggle(initial) {\n  let state = { value: Boolean(initial) };\n\n  function toggle() {\n    state.value = !state.value;\n  }\n\n  function setTrue() {\n    state.value = true;\n  }\n\n  function setFalse() {\n    state.value = false;\n  }\n\n  return { state, toggle, setTrue, setFalse };\n}\n\nconst { state, toggle, setTrue, setFalse } = useToggle(false);\nconsole.log(state.value);\ntoggle();\nconsole.log(state.value);\nsetFalse();\nconsole.log(state.value);",
+    "expected_output": "false\ntrue\nfalse",
+    "explanation": "Typed composables in Vue 3 + TypeScript use explicit return types and typed parameters for full type safety. The pattern remains identical — types are added on top of the same Composition API logic.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "testing with Vue Test Utils",
+    "difficulty": "advanced",
+    "trail_order": 53,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D",
+    "explanation": "Vue Test Utils (VTU) is the official testing library for Vue components. mount() creates a fully mounted component instance. wrapper.find() queries DOM elements. wrapper.trigger('click') simulates user interactions.",
+    "options": [
+      "A) Vue Test Utils only works with Enzyme and cannot be used with Vitest",
+      "B) mount() in Vue Test Utils renders the component to a real browser DOM",
+      "C) Triggering events in Vue Test Utils requires direct calls to component methods",
+      "D) wrapper.find() queries the rendered DOM and wrapper.trigger() simulates events"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "testing composables",
+    "difficulty": "advanced",
+    "trail_order": 54,
+    "type": "coding",
+    "starter_code": "// Test a composable directly without mounting a component\nfunction useCounter(initial = 0) {\n  const count = { value: initial };\n  const increment = () => count.value++;\n  const decrement = () => count.value--;\n  const isPositive = { get value() { return count.value > 0; } };\n  return { count, increment, decrement, isPositive };\n}\n\n// Unit test style\nconst { count, increment, decrement, isPositive } = useCounter(0);\n\nconsole.log(count.value === 0);\nincrement();\nincrement();\nconsole.log(count.value === 2);\nconsole.log(isPositive.value === true);\ndecrement();\ndecrement();\ndecrement();\nconsole.log(isPositive.value === false);",
+    "expected_output": "true\ntrue\ntrue\ntrue",
+    "explanation": "Composables can be tested directly as plain functions without mounting a Vue component. This makes unit testing straightforward — call the composable, invoke its methods, and assert on the returned reactive state.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "keep-alive caching",
+    "difficulty": "advanced",
+    "trail_order": 55,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "<KeepAlive> wraps dynamic components and caches their instance when they are switched away, preserving their state. onActivated() and onDeactivated() are lifecycle hooks specific to components inside <KeepAlive>.",
+    "options": [
+      "A) <KeepAlive> destroys and recreates the component each time it is shown",
+      "B) <KeepAlive> only works with named components registered globally",
+      "C) <KeepAlive> caches component instances, triggering onActivated/onDeactivated hooks",
+      "D) <KeepAlive> prevents components from ever being garbage collected"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "renderless components",
+    "difficulty": "advanced",
+    "trail_order": 56,
+    "type": "coding",
+    "starter_code": "// Simulate a renderless component pattern (headless logic)\nfunction useMouseTracker() {\n  const position = { x: 0, y: 0 };\n\n  function update(x, y) {\n    position.x = x;\n    position.y = y;\n  }\n\n  function render(slotFn) {\n    return slotFn(position);\n  }\n\n  return { position, update, render };\n}\n\nconst tracker = useMouseTracker();\ntracker.update(150, 300);\n\nconst output = tracker.render(pos => `Mouse at (${pos.x}, ${pos.y})`);\nconsole.log(output);",
+    "expected_output": "Mouse at (150, 300)",
+    "explanation": "Renderless (headless) components provide logic through scoped slots without rendering their own HTML. The parent controls all rendering. This pattern maximizes reusability. In Vue 3, composables are often preferred over renderless components.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Pinia getters and actions",
+    "difficulty": "advanced",
+    "trail_order": 57,
+    "type": "coding",
+    "starter_code": "// Simulate a Pinia store with getters (computed) and actions\nfunction defineStore(setup) {\n  const store = setup();\n  return () => store;\n}\n\nconst useTodoStore = defineStore(() => {\n  const todos = [];\n\n  // Getter (computed)\n  const completedCount = {\n    get value() {\n      return todos.filter(t => t.done).length;\n    }\n  };\n\n  // Actions\n  function addTodo(text) {\n    todos.push({ text, done: false });\n  }\n\n  function complete(index) {\n    todos[index].done = true;\n  }\n\n  return { todos, completedCount, addTodo, complete };\n});\n\nconst store = useTodoStore();\nstore.addTodo('Write tests');\nstore.addTodo('Deploy app');\nstore.addTodo('Write docs');\nstore.complete(0);\nstore.complete(2);\nconsole.log(store.todos.length);\nconsole.log(store.completedCount.value);",
+    "expected_output": "3\n2",
+    "explanation": "In Pinia, getters are computed values derived from state. Actions are functions that mutate state. The setup store syntax maps directly to Composition API concepts: refs=state, computed=getters, functions=actions.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "Vue 3 vs Vue 2 key differences",
+    "difficulty": "advanced",
+    "trail_order": 58,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A",
+    "explanation": "Vue 3 introduces the Composition API as the primary way to organize logic, uses Proxy-based reactivity (replacing Object.defineProperty), supports multiple root elements in templates, and ships with Pinia as the state manager.",
+    "options": [
+      "A) Vue 3 uses Proxy-based reactivity and introduces the Composition API alongside Options API",
+      "B) Vue 3 removes the Options API entirely and requires all code to use Composition API",
+      "C) Vue 3 and Vue 2 use identical reactivity systems internally",
+      "D) Vue 3 requires all components to have exactly one root element in the template"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "error handling with onErrorCaptured",
+    "difficulty": "advanced",
+    "trail_order": 59,
+    "type": "coding",
+    "starter_code": "// Simulate onErrorCaptured — captures errors from child components\nfunction createErrorBoundary(handlers) {\n  return {\n    errors: [],\n    runChild(fn) {\n      try {\n        fn();\n      } catch (e) {\n        this.errors.push(e.message);\n        if (handlers.onErrorCaptured) {\n          handlers.onErrorCaptured(e);\n        }\n      }\n    }\n  };\n}\n\nconst boundary = createErrorBoundary({\n  onErrorCaptured(err) {\n    console.log(`Caught: ${err.message}`);\n  }\n});\n\nboundary.runChild(() => { throw new Error('Child render failed'); });\nboundary.runChild(() => { throw new Error('Async setup failed'); });\nconsole.log(`Total errors: ${boundary.errors.length}`);",
+    "expected_output": "Caught: Child render failed\nCaught: Async setup failed\nTotal errors: 2",
+    "explanation": "onErrorCaptured() is a lifecycle hook that catches errors from descendant components. It can display a fallback UI and optionally prevent the error from propagating further. It is Vue's equivalent of React's Error Boundaries.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Vue.js",
+    "subtopic": "performance: lazy loading routes",
+    "difficulty": "advanced",
+    "trail_order": 60,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C",
+    "explanation": "Route-level code splitting is achieved with dynamic imports: component: () => import('./views/Dashboard.vue'). This creates a separate chunk for each route that is only downloaded when the user navigates to it, reducing initial bundle size.",
+    "options": [
+      "A) All Vue Router routes must be imported statically at the top of the router file",
+      "B) Lazy loading routes in Vue requires a special lazyLoad() wrapper function",
+      "C) Using () => import('./View.vue') as the component lazily loads the route chunk on demand",
+      "D) Dynamic route imports are only supported in production builds, not during development"
+    ],
+    "verified": false,
+    "notes": null
+  }
+]

@@ -1,0 +1,1047 @@
+[
+  {
+    "topic": "Web Performance",
+    "subtopic": "Core Web Vitals — LCP",
+    "difficulty": "beginner",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Largest Contentful Paint",
+    "explanation": "LCP stands for Largest Contentful Paint. It measures how long it takes for the largest visible content element (image, video, or block-level text) to render within the viewport. A good LCP score is 2.5 seconds or less.",
+    "options": [
+      "A) Lowest Contentful Performance",
+      "B) Largest Contentful Paint",
+      "C) Latency Content Paint",
+      "D) Last Contentful Page"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Core Web Vitals — FID",
+    "difficulty": "beginner",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) The delay between a user's first interaction and the browser's response",
+    "explanation": "FID (First Input Delay) measures the time from when a user first interacts with a page (e.g., clicking a button) to the time the browser is able to begin processing that interaction. A good FID score is less than 100 milliseconds.",
+    "options": [
+      "A) The time it takes to load the first image",
+      "B) The number of frames dropped during scrolling",
+      "C) The delay between a user's first interaction and the browser's response",
+      "D) The size of the first downloaded resource"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Core Web Vitals — CLS",
+    "difficulty": "beginner",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Cumulative Layout Shift",
+    "explanation": "CLS (Cumulative Layout Shift) measures the sum of all unexpected layout shift scores that occur during the lifespan of a page. It quantifies visual stability. A good CLS score is less than 0.1.",
+    "options": [
+      "A) Cumulative Layout Shift",
+      "B) Content Loading Score",
+      "C) Core Latency Statistic",
+      "D) Cached Load Speed"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Page Load Process",
+    "difficulty": "beginner",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) DNS lookup → TCP connection → TLS handshake → HTTP request → Response",
+    "explanation": "A full page load involves: DNS lookup (resolve domain to IP), TCP connection (3-way handshake), TLS handshake (for HTTPS), HTTP request sent, and HTTP response received. Understanding this sequence is fundamental to diagnosing network-level performance issues.",
+    "options": [
+      "A) HTTP request → DNS lookup → TCP connection → Response",
+      "B) DNS lookup → TCP connection → TLS handshake → HTTP request → Response",
+      "C) TLS handshake → DNS lookup → HTTP request → TCP connection → Response",
+      "D) TCP connection → HTTP request → DNS lookup → Response"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "HTTP Requests",
+    "difficulty": "beginner",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) Reducing the number of HTTP requests decreases page load time",
+    "explanation": "Each HTTP request adds latency due to network round-trips. Bundling files, using CSS sprites, or inlining small resources reduces the total number of requests, which directly improves load time — especially on high-latency connections.",
+    "options": [
+      "A) More HTTP requests always improve performance",
+      "B) HTTP requests only affect server-side performance",
+      "C) The number of requests has no impact on load time",
+      "D) Reducing the number of HTTP requests decreases page load time"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Image Optimization",
+    "difficulty": "beginner",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Use modern formats like WebP or AVIF and serve appropriately sized images",
+    "explanation": "Modern formats like WebP and AVIF offer significantly better compression than JPEG/PNG with similar or better quality. Serving images at the correct display size (not larger) also reduces unnecessary byte transfers, directly improving load time and LCP.",
+    "options": [
+      "A) Always use PNG for best quality",
+      "B) Convert all images to GIF for smaller file sizes",
+      "C) Use modern formats like WebP or AVIF and serve appropriately sized images",
+      "D) Increase image resolution to improve perceived quality"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Minification",
+    "difficulty": "beginner",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Removing whitespace, comments, and unnecessary characters from code files",
+    "explanation": "Minification removes whitespace, comments, and shortens variable names in JavaScript, CSS, and HTML. This reduces file sizes without changing functionality, leading to faster downloads and parse times.",
+    "options": [
+      "A) Compressing images to reduce their file size",
+      "B) Removing whitespace, comments, and unnecessary characters from code files",
+      "C) Encrypting source code to protect intellectual property",
+      "D) Splitting code into smaller modules"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Caching Basics",
+    "difficulty": "beginner",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Cache-Control",
+    "explanation": "The Cache-Control HTTP header is used to specify caching directives. For example, `Cache-Control: max-age=31536000` tells browsers to cache the resource for one year. Proper caching avoids redundant network requests for unchanged resources.",
+    "options": [
+      "A) Cache-Control",
+      "B) Content-Type",
+      "C) X-Forwarded-For",
+      "D) Accept-Encoding"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Render-Blocking Resources",
+    "difficulty": "beginner",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) CSS and synchronous JavaScript in the <head>",
+    "explanation": "CSS is render-blocking by default because the browser needs the CSSOM to paint. Synchronous `<script>` tags in `<head>` also block HTML parsing. Using `defer` or `async` on scripts and inlining critical CSS can eliminate render-blocking.",
+    "options": [
+      "A) Only images placed above the fold",
+      "B) HTML and JSON files",
+      "C) CSS and synchronous JavaScript in the <head>",
+      "D) Web fonts loaded via system font stack"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Lazy Loading",
+    "difficulty": "beginner",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Deferring the loading of non-critical resources until they are needed",
+    "explanation": "Lazy loading defers the loading of off-screen images, videos, or code until the user scrolls near them. This reduces initial page weight, speeds up Time to Interactive, and saves bandwidth for resources the user may never need.",
+    "options": [
+      "A) Preloading all resources as fast as possible",
+      "B) Deferring the loading of non-critical resources until they are needed",
+      "C) Caching all assets indefinitely in the browser",
+      "D) Reducing the number of DOM nodes on a page"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Compression — gzip/Brotli",
+    "difficulty": "beginner",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) Brotli generally achieves better compression ratios than gzip for text-based assets",
+    "explanation": "Brotli (developed by Google) typically compresses text-based assets 15–25% better than gzip at comparable or faster decompression speeds. Both are HTTP response compression algorithms indicated by the `Content-Encoding` header.",
+    "options": [
+      "A) gzip cannot be used with HTTPS",
+      "B) Brotli only works for images",
+      "C) gzip compresses better than Brotli for all file types",
+      "D) Brotli generally achieves better compression ratios than gzip for text-based assets"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Lighthouse Basics",
+    "difficulty": "beginner",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) An automated auditing tool that scores pages on Performance, Accessibility, Best Practices, SEO, and PWA",
+    "explanation": "Lighthouse is an open-source, automated tool by Google available in Chrome DevTools, the CLI, and PageSpeed Insights. It runs a series of audits and produces a score from 0–100 per category, along with actionable improvement suggestions.",
+    "options": [
+      "A) An automated auditing tool that scores pages on Performance, Accessibility, Best Practices, SEO, and PWA",
+      "B) A CDN service that distributes assets globally",
+      "C) A JavaScript runtime for server-side rendering",
+      "D) A browser extension that blocks ads"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Time to First Byte (TTFB)",
+    "difficulty": "beginner",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) The time from the request being sent until the first byte of the response is received",
+    "explanation": "TTFB measures server responsiveness. It is influenced by server processing time, network latency, and back-end query performance. A good TTFB is under 800ms. High TTFB delays all subsequent rendering steps.",
+    "options": [
+      "A) The size of the first resource downloaded",
+      "B) The time to fully render the first visible frame",
+      "C) The time from the request being sent until the first byte of the response is received",
+      "D) The number of bytes transferred in the first HTTP response"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Above-the-Fold Content",
+    "difficulty": "beginner",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Content visible to the user without scrolling, which should load first",
+    "explanation": "Above-the-fold content is immediately visible on page load. Prioritising its delivery (inline critical CSS, preloading key images) ensures a fast First Contentful Paint and good LCP, even before the rest of the page finishes loading.",
+    "options": [
+      "A) The footer section of a web page",
+      "B) Content visible to the user without scrolling, which should load first",
+      "C) All content placed inside an iframe",
+      "D) Static assets stored on a CDN"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Content Delivery Network (CDN)",
+    "difficulty": "beginner",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) A network of geographically distributed servers that serve assets from a location close to the user",
+    "explanation": "A CDN caches and serves static assets (images, JS, CSS) from edge servers closest to the user, reducing latency and bandwidth costs on the origin server. This is one of the highest-impact performance improvements available.",
+    "options": [
+      "A) A network of geographically distributed servers that serve assets from a location close to the user",
+      "B) A cloud database for storing user data",
+      "C) A JavaScript bundler that splits code into chunks",
+      "D) A protocol for encrypting HTTP traffic"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "async vs defer",
+    "difficulty": "beginner",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) defer executes scripts in order after HTML parsing; async executes as soon as downloaded",
+    "explanation": "`defer` preserves execution order and runs scripts after the HTML document is fully parsed. `async` downloads the script in parallel and executes it as soon as it is ready, potentially out of order. Both prevent render-blocking.",
+    "options": [
+      "A) async and defer are identical",
+      "B) async executes after HTML parsing in order; defer executes immediately",
+      "C) defer executes scripts in order after HTML parsing; async executes as soon as downloaded",
+      "D) defer only works with external scripts; async only works with inline scripts"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "First Contentful Paint (FCP)",
+    "difficulty": "beginner",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) The time at which the browser renders the first DOM element (text, image, or canvas)",
+    "explanation": "FCP marks when the browser first renders any content from the DOM — text, images, SVGs, or canvas. It signals to the user that the page is loading. A good FCP is under 1.8 seconds.",
+    "options": [
+      "A) The time when the full page is interactive",
+      "B) The time at which the browser renders the first DOM element (text, image, or canvas)",
+      "C) The number of images that load above the fold",
+      "D) The time the browser takes to parse the HTML document"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Browser Caching — ETag",
+    "difficulty": "beginner",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) A unique identifier for a resource version used to validate cached responses",
+    "explanation": "An ETag is an HTTP response header that acts as a fingerprint for a resource. On re-request, the browser sends `If-None-Match` with the ETag value. If unchanged, the server returns 304 Not Modified, saving the full download.",
+    "options": [
+      "A) A compression algorithm for JavaScript files",
+      "B) A header that specifies the content type of a response",
+      "C) A cookie used to store session identifiers",
+      "D) A unique identifier for a resource version used to validate cached responses"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "DOM Size Impact",
+    "difficulty": "beginner",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Large DOM trees slow style calculations, layout, and repaints",
+    "explanation": "Google recommends keeping the DOM under 1500 nodes. Large DOMs require the browser to traverse more nodes for style recalculations and layout, and increase memory usage. This can cause jank and slow interactivity.",
+    "options": [
+      "A) Large DOM trees slow style calculations, layout, and repaints",
+      "B) Larger DOMs always improve rendering speed",
+      "C) The DOM size only affects server response time",
+      "D) DOM size has no measurable impact on performance"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Time to Interactive (TTI)",
+    "difficulty": "beginner",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) The time until the page is fully interactive and can reliably respond to user input",
+    "explanation": "TTI marks when the page is visually rendered AND the main thread is free of long tasks for at least 5 seconds, meaning the page can respond to user interactions reliably. Heavy JavaScript execution is the main cause of poor TTI.",
+    "options": [
+      "A) The time it takes to download all JavaScript files",
+      "B) The time for the browser to finish painting all pixels",
+      "C) The time until the page is fully interactive and can reliably respond to user input",
+      "D) The time for the server to generate and send an HTML response"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Critical Rendering Path",
+    "difficulty": "intermediate",
+    "trail_order": 21,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) HTML → DOM → CSSOM → Render Tree → Layout → Paint",
+    "explanation": "The critical rendering path is the sequence of steps the browser takes to convert HTML, CSS, and JavaScript into pixels. Optimising it — by minimising render-blocking resources and reducing critical path length — directly improves First Paint metrics.",
+    "options": [
+      "A) HTML → Layout → DOM → Paint → CSSOM",
+      "B) HTML → DOM → CSSOM → Render Tree → Layout → Paint",
+      "C) CSS → CSSOM → DOM → Layout → Render Tree → Paint",
+      "D) DOM → JavaScript → HTML → Layout → Paint"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Code Splitting",
+    "difficulty": "intermediate",
+    "trail_order": 22,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Splitting a large JavaScript bundle into smaller chunks loaded on demand",
+    "explanation": "Code splitting (supported by Webpack, Rollup, Vite) divides the application bundle into chunks. Route-based splitting loads only the code needed for the current page, reducing the initial download size and improving TTI.",
+    "options": [
+      "A) Dividing a CSS file into separate files per component",
+      "B) Running JavaScript on multiple CPU cores simultaneously",
+      "C) Splitting a large JavaScript bundle into smaller chunks loaded on demand",
+      "D) Separating HTML, CSS, and JavaScript into different CDN servers"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Tree Shaking",
+    "difficulty": "intermediate",
+    "trail_order": 23,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Removing unused exports from a JavaScript bundle at build time",
+    "explanation": "Tree shaking is a dead-code elimination technique performed by bundlers (Webpack, Rollup) using ES module static analysis. Unused exports are excluded from the final bundle, reducing its size. It requires ES module syntax (`import`/`export`) to work.",
+    "options": [
+      "A) Removing unused exports from a JavaScript bundle at build time",
+      "B) Shaking the DOM tree to remove orphaned nodes at runtime",
+      "C) A CSS technique to remove unused selectors",
+      "D) Preloading JavaScript modules before they are imported"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Service Workers",
+    "difficulty": "intermediate",
+    "trail_order": 24,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) A background script that intercepts network requests and enables offline caching",
+    "explanation": "Service workers run in a separate thread from the page. They act as a programmable network proxy, intercepting `fetch` events to serve cached responses, enable offline functionality, and implement advanced caching strategies like stale-while-revalidate.",
+    "options": [
+      "A) A server-side process that compresses assets before delivery",
+      "B) A Web Worker used for CPU-intensive computations",
+      "C) A browser API to schedule tasks during idle time",
+      "D) A background script that intercepts network requests and enables offline caching"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Resource Hints — preload",
+    "difficulty": "intermediate",
+    "trail_order": 25,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Instructs the browser to fetch a critical resource as early as possible for the current page",
+    "explanation": "`<link rel=\"preload\">` tells the browser to fetch a resource (font, script, image) with high priority for use in the current navigation. Unlike prefetch, it is mandatory for the current page and should be used for resources in the critical path.",
+    "options": [
+      "A) Hints the browser to prefetch resources for future navigations",
+      "B) Instructs the browser to fetch a critical resource as early as possible for the current page",
+      "C) Establishes an early connection to an external origin",
+      "D) Preloads the entire next page into the browser cache"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Resource Hints — prefetch vs preconnect",
+    "difficulty": "intermediate",
+    "trail_order": 26,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) prefetch fetches resources for future navigations; preconnect establishes early connections to origins",
+    "explanation": "`prefetch` downloads a resource likely needed for the next page at low priority. `preconnect` performs DNS + TCP + TLS setup to a third-party origin early, reducing connection overhead when that origin is eventually requested.",
+    "options": [
+      "A) prefetch and preconnect are aliases for the same directive",
+      "B) preconnect downloads resources; prefetch only resolves DNS",
+      "C) prefetch fetches resources for future navigations; preconnect establishes early connections to origins",
+      "D) Both are only used for web fonts"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Font Loading Strategies",
+    "difficulty": "intermediate",
+    "trail_order": 27,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) font-display: swap shows a fallback font immediately and swaps to the web font when ready",
+    "explanation": "`font-display: swap` instructs the browser to show a system fallback font immediately, then swap to the web font when it finishes loading. This prevents invisible text (FOIT) while waiting for web fonts, improving perceived performance.",
+    "options": [
+      "A) font-display: swap shows a fallback font immediately and swaps to the web font when ready",
+      "B) font-display: swap hides text until the font is fully downloaded",
+      "C) Preloading fonts always causes layout shifts",
+      "D) Web fonts should always be loaded synchronously to prevent FOUT"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Debounce Implementation",
+    "difficulty": "intermediate",
+    "trail_order": 28,
+    "type": "coding",
+    "starter_code": "function debounce(fn, delay) {\n  // implement here\n}\n\nconst log = debounce((msg) => console.log(msg), 300);\nlog('first');\nlog('second');\nlog('third');\n// Wait 300ms - only last call executes",
+    "expected_output": "third",
+    "explanation": "Debouncing delays invoking a function until after a specified wait time has elapsed since the last call. It is essential for performance in search inputs, resize handlers, and scroll listeners, preventing excessive function calls.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Memoization",
+    "difficulty": "intermediate",
+    "trail_order": 29,
+    "type": "coding",
+    "starter_code": "function memoize(fn) {\n  const cache = {};\n  return function(...args) {\n    const key = JSON.stringify(args);\n    if (key in cache) {\n      return cache[key];\n    }\n    cache[key] = fn(...args);\n    return cache[key];\n  };\n}\n\nfunction slowSquare(n) {\n  // Simulates expensive computation\n  return n * n;\n}\n\nconst fastSquare = memoize(slowSquare);\nconsole.log(fastSquare(5));\nconsole.log(fastSquare(5));\nconsole.log(fastSquare(10));",
+    "expected_output": "25\n25\n100",
+    "explanation": "Memoization caches the results of expensive function calls. When the same inputs are provided again, the cached result is returned instantly, avoiding repeated computation. This is a key pattern for optimising pure functions called with repeated arguments.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Virtual Scrolling",
+    "difficulty": "intermediate",
+    "trail_order": 30,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Rendering only the visible items in a list, replacing off-screen items with empty space",
+    "explanation": "Virtual scrolling (windowing) renders only the DOM nodes currently visible in the viewport. Libraries like react-window maintain a fixed number of DOM nodes regardless of list size, enabling smooth scrolling of thousands of items without performance degradation.",
+    "options": [
+      "A) Deferring scroll event handlers using requestAnimationFrame",
+      "B) Rendering only the visible items in a list, replacing off-screen items with empty space",
+      "C) Using CSS overflow:hidden to hide list items below the fold",
+      "D) Paginating a list by fetching more items from the server on scroll"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "HTTP/2 vs HTTP/3",
+    "difficulty": "intermediate",
+    "trail_order": 31,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) HTTP/3 uses QUIC (UDP-based) eliminating head-of-line blocking present in HTTP/2",
+    "explanation": "HTTP/2 introduced multiplexing over TCP, but suffers from TCP-level head-of-line blocking. HTTP/3 uses QUIC (built on UDP) which handles packet loss per-stream, eliminating this blocking and providing faster connection establishment, especially on lossy networks.",
+    "options": [
+      "A) HTTP/2 uses UDP while HTTP/3 uses TCP",
+      "B) HTTP/3 requires more HTTP requests than HTTP/2",
+      "C) HTTP/3 uses QUIC (UDP-based) eliminating head-of-line blocking present in HTTP/2",
+      "D) HTTP/2 and HTTP/3 are functionally identical from a performance perspective"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Long Tasks",
+    "difficulty": "intermediate",
+    "trail_order": 32,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) JavaScript tasks taking longer than 50ms that block the main thread",
+    "explanation": "The browser's main thread handles JavaScript execution, layout, and paint. Any task exceeding 50ms is considered a 'long task' and blocks user interaction (input delay). Breaking long tasks using `setTimeout` or `scheduler.yield()` keeps the main thread responsive.",
+    "options": [
+      "A) Network requests that take longer than 1 second",
+      "B) CSS animations running for more than 100 frames",
+      "C) Server-side operations with latency over 200ms",
+      "D) JavaScript tasks taking longer than 50ms that block the main thread"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Throttle vs Debounce",
+    "difficulty": "intermediate",
+    "trail_order": 33,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Throttle limits calls to once per interval; debounce waits until calls stop before executing",
+    "explanation": "Throttle ensures a function fires at most once per time window regardless of how many times it is triggered — ideal for scroll events. Debounce waits for a quiet period before executing — ideal for search inputs. Both prevent excessive execution.",
+    "options": [
+      "A) Throttle limits calls to once per interval; debounce waits until calls stop before executing",
+      "B) Debounce limits calls to once per interval; throttle waits until calls stop before executing",
+      "C) Throttle and debounce are the same pattern with different names",
+      "D) Throttle is used for CSS animations; debounce is used for network requests"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "requestIdleCallback",
+    "difficulty": "intermediate",
+    "trail_order": 34,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Schedules non-critical work to run when the browser is idle between frames",
+    "explanation": "`requestIdleCallback` allows scheduling low-priority background tasks during idle periods between frames. This prevents heavy non-critical work (analytics, prefetching) from competing with user interactions and animations for main-thread time.",
+    "options": [
+      "A) Forces the browser to run a task on the next animation frame",
+      "B) Schedules non-critical work to run when the browser is idle between frames",
+      "C) Cancels ongoing network requests when the user is idle",
+      "D) Pauses JavaScript execution during CSS animations"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Stale-While-Revalidate Caching",
+    "difficulty": "intermediate",
+    "trail_order": 35,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Serve a cached response immediately while fetching an updated version in the background",
+    "explanation": "The stale-while-revalidate Cache-Control directive (and service worker strategy) serves the cached version instantly for speed, then fetches a fresh version asynchronously. The next request gets the updated cached copy, balancing freshness and speed.",
+    "options": [
+      "A) Serve only fresh data; never use a stale cache",
+      "B) Wait for the network response before serving any cached data",
+      "C) Serve a cached response immediately while fetching an updated version in the background",
+      "D) Delete the cache after every user session"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Paint vs Composite",
+    "difficulty": "intermediate",
+    "trail_order": 36,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) Animating transform and opacity skips Layout and Paint, triggering only Composite",
+    "explanation": "CSS properties that trigger layout (width, height, margin) are most expensive. Properties that trigger paint (color, background) are cheaper. `transform` and `opacity` only trigger the compositor thread, enabling GPU-accelerated animations without touching the main thread.",
+    "options": [
+      "A) Animating width is always cheaper than animating transform",
+      "B) All CSS animations trigger layout, paint, and composite",
+      "C) Only JavaScript animations can use the compositor thread",
+      "D) Animating transform and opacity skips Layout and Paint, triggering only Composite"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "will-change CSS Property",
+    "difficulty": "intermediate",
+    "trail_order": 37,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Hints the browser to promote an element to its own compositor layer before an animation starts",
+    "explanation": "`will-change: transform` hints the browser to promote an element to its own GPU layer in advance, making upcoming animations smoother. However, overuse creates excessive memory consumption — it should only be applied to elements that will actually animate.",
+    "options": [
+      "A) Forces an element to be painted in a Web Worker",
+      "B) Hints the browser to promote an element to its own compositor layer before an animation starts",
+      "C) Prevents an element from triggering layout recalculations",
+      "D) Disables hardware acceleration for a specific element"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Preload Scanner",
+    "difficulty": "intermediate",
+    "trail_order": 38,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) A secondary browser parser that scans HTML ahead of the main parser to discover resources early",
+    "explanation": "The browser's preload scanner (speculative parser) looks ahead in the HTML stream while the main parser is blocked (e.g., on a script), discovering images, CSS, and scripts to download in parallel. Dynamically injected resources are invisible to it.",
+    "options": [
+      "A) A secondary browser parser that scans HTML ahead of the main parser to discover resources early",
+      "B) The Lighthouse tool's resource discovery pass",
+      "C) A CDN feature that pre-caches HTML pages",
+      "D) A service worker that prefetches linked pages"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Connection Keep-Alive",
+    "difficulty": "intermediate",
+    "trail_order": 39,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Reuses an existing TCP connection for multiple HTTP requests, avoiding repeated handshakes",
+    "explanation": "HTTP Keep-Alive (persistent connections) reuses a single TCP connection for multiple request-response cycles, avoiding the overhead of a new TCP + TLS handshake per request. In HTTP/1.1 it is the default; in HTTP/2 it is extended with multiplexing.",
+    "options": [
+      "A) Keeps the browser tab alive when the user switches tabs",
+      "B) Maintains a WebSocket connection open indefinitely",
+      "C) Reuses an existing TCP connection for multiple HTTP requests, avoiding repeated handshakes",
+      "D) Sends a heartbeat ping to the server every 30 seconds"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Responsive Images — srcset",
+    "difficulty": "intermediate",
+    "trail_order": 40,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Allows the browser to choose the most appropriate image size based on device resolution and viewport",
+    "explanation": "The `srcset` attribute on `<img>` provides multiple image sources at different resolutions. Combined with `sizes`, the browser selects the optimal image for the user's device pixel ratio and viewport width, avoiding downloading unnecessarily large images on mobile.",
+    "options": [
+      "A) Forces all devices to download the highest-resolution image",
+      "B) Allows the browser to choose the most appropriate image size based on device resolution and viewport",
+      "C) Lazy-loads images that are outside the viewport",
+      "D) Encodes images inline as base64 strings"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Performance Budget",
+    "difficulty": "advanced",
+    "trail_order": 41,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) A set of limits on metrics like bundle size or TTI that the team agrees not to exceed",
+    "explanation": "A performance budget is a defined threshold (e.g., JS bundle < 200KB, TTI < 3s, LCP < 2.5s) enforced in CI. Tools like Lighthouse CI, bundlesize, and webpack-bundle-analyzer can fail builds that violate the budget, making performance a first-class concern.",
+    "options": [
+      "A) A set of limits on metrics like bundle size or TTI that the team agrees not to exceed",
+      "B) The maximum AWS billing allowed per month for CDN usage",
+      "C) The number of API calls a client can make per second",
+      "D) The RAM allocated to a Node.js server process"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "PRPL Pattern",
+    "difficulty": "advanced",
+    "trail_order": 42,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) Push critical resources, Render initial route, Pre-cache remaining, Lazy-load other routes",
+    "explanation": "PRPL (Push/Preload, Render, Pre-cache, Lazy-load) is an architecture pattern for PWAs. It uses HTTP/2 server push or preload for critical resources, renders the initial route ASAP, pre-caches remaining routes via service worker, and lazy-loads non-critical routes.",
+    "options": [
+      "A) Preload, Reduce, Parse, Load — a Lighthouse scoring framework",
+      "B) Protocol, Rendering, Performance, Latency — an HTTP/3 design principle",
+      "C) Push critical resources, Render initial route, Pre-cache remaining, Lazy-load other routes",
+      "D) Progressive, Responsive, Performant, Lightweight — a PWA checklist"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "requestAnimationFrame Loop",
+    "difficulty": "advanced",
+    "trail_order": 43,
+    "type": "coding",
+    "starter_code": "let count = 0;\nconst MAX_FRAMES = 3;\n\nfunction animate() {\n  count++;\n  console.log(`Frame: ${count}`);\n  if (count < MAX_FRAMES) {\n    requestAnimationFrame(animate);\n  }\n}\n\nrequestAnimationFrame(animate);",
+    "expected_output": "Frame: 1\nFrame: 2\nFrame: 3",
+    "explanation": "`requestAnimationFrame` schedules a callback before the next browser repaint, enabling smooth 60fps animations. Placing the next `rAF` call inside the callback creates a loop. Stopping the loop when MAX_FRAMES is reached avoids infinite animation.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Web Workers — Offload Computation",
+    "difficulty": "advanced",
+    "trail_order": 44,
+    "type": "coding",
+    "starter_code": "// main.js (Node.js simulation using worker_threads)\nconst { Worker, isMainThread, parentPort, workerData } = require('worker_threads');\n\nif (isMainThread) {\n  const worker = new Worker(__filename, { workerData: { numbers: [1, 2, 3, 4, 5] } });\n  worker.on('message', (result) => console.log(`Sum: ${result}`));\n} else {\n  const sum = workerData.numbers.reduce((acc, n) => acc + n, 0);\n  parentPort.postMessage(sum);\n}",
+    "expected_output": "Sum: 15",
+    "explanation": "Web Workers (and Node.js worker_threads) run scripts in a separate thread, offloading CPU-intensive tasks from the main thread. Communication happens via `postMessage`. This prevents heavy computation from blocking the UI or event loop.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "WebAssembly (WASM) Concepts",
+    "difficulty": "advanced",
+    "trail_order": 45,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) A binary instruction format that runs at near-native speed in browsers alongside JavaScript",
+    "explanation": "WebAssembly (WASM) is a low-level binary format that browsers can execute at near-native speeds. It is compiled from languages like C, C++, Rust, or Go. It is not a replacement for JS but complements it for CPU-intensive tasks like image processing, codecs, and game engines.",
+    "options": [
+      "A) A new JavaScript engine designed to replace V8",
+      "B) A binary instruction format that runs at near-native speed in browsers alongside JavaScript",
+      "C) A server-side runtime for running Go code in the browser",
+      "D) A web standard for running Python scripts in the browser"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Edge Computing and CDN",
+    "difficulty": "advanced",
+    "trail_order": 46,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) Running server logic at CDN edge nodes geographically close to users to reduce latency",
+    "explanation": "Edge computing executes application logic (A/B testing, auth, personalisation, SSR) at CDN PoPs near users rather than at a central origin. This reduces TTFB dramatically. Platforms like Cloudflare Workers, Vercel Edge Functions, and Deno Deploy implement this model.",
+    "options": [
+      "A) Storing static assets on multiple hard drives for redundancy",
+      "B) A browser API for running code in a sandbox environment",
+      "C) A technique for compressing assets at the network router level",
+      "D) Running server logic at CDN edge nodes geographically close to users to reduce latency"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "INP Metric",
+    "difficulty": "advanced",
+    "trail_order": 47,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) Interaction to Next Paint — measures the latency of all interactions throughout the page lifecycle",
+    "explanation": "INP (Interaction to Next Paint) replaced FID as a Core Web Vital in March 2024. It measures the latency from any user interaction (click, tap, keypress) to the next frame paint throughout the entire page session, reporting the worst-case interaction. A good INP is under 200ms.",
+    "options": [
+      "A) Interaction to Next Paint — measures the latency of all interactions throughout the page lifecycle",
+      "B) Initial Network Performance — a server response time metric",
+      "C) Input Naturalness Protocol — a standard for touch event handling",
+      "D) Interactive Navigation Payload — the size of the first JS bundle"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Speculation Rules API",
+    "difficulty": "advanced",
+    "trail_order": 48,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) A declarative JSON-based API to instruct the browser to prefetch or prerender future navigations",
+    "explanation": "The Speculation Rules API allows declaring prefetch and prerender rules via a JSON `<script type=\"speculationrules\">` block. Prerender fully renders a page in a hidden tab, enabling instant navigation when the user clicks a link. It supersedes `<link rel=prefetch>` for navigations.",
+    "options": [
+      "A) A CSS API for specifying paint order of overlapping elements",
+      "B) A JavaScript API to run speculative computations in a Web Worker",
+      "C) A declarative JSON-based API to instruct the browser to prefetch or prerender future navigations",
+      "D) A server-sent events protocol for streaming HTML to the browser"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "React — Pure Function Memoization",
+    "difficulty": "advanced",
+    "trail_order": 49,
+    "type": "coding",
+    "starter_code": "// Simulating React.memo behaviour with a plain memoize wrapper\nfunction memoizeComponent(renderFn) {\n  let lastProps = null;\n  let lastResult = null;\n  return function(props) {\n    const propsChanged = !lastProps ||\n      Object.keys(props).some(k => props[k] !== lastProps[k]);\n    if (!propsChanged) {\n      console.log('cache hit — skipping re-render');\n      return lastResult;\n    }\n    lastResult = renderFn(props);\n    lastProps = props;\n    return lastResult;\n  };\n}\n\nconst Button = memoizeComponent(({ label }) => `<button>${label}</button>`);\n\nconsole.log(Button({ label: 'Click me' }));\nconsole.log(Button({ label: 'Click me' }));\nconsole.log(Button({ label: 'Submit' }));",
+    "expected_output": "<button>Click me</button>\ncache hit — skipping re-render\n<button>Submit</button>",
+    "explanation": "React.memo wraps a component and shallowly compares props. If props are unchanged, React skips re-rendering and reuses the last rendered output. This pattern is critical for optimising lists and frequently-updated parent components.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "PerformanceObserver",
+    "difficulty": "advanced",
+    "trail_order": 50,
+    "type": "coding",
+    "starter_code": "// Node.js simulation of PerformanceObserver pattern\nconst { PerformanceObserver, performance } = require('perf_hooks');\n\nconst obs = new PerformanceObserver((list) => {\n  list.getEntries().forEach(entry => {\n    console.log(`${entry.name}: ${entry.duration.toFixed(2)}ms`);\n  });\n});\n\nobs.observe({ entryTypes: ['measure'] });\n\nperformance.mark('start');\n// Simulate work\nlet sum = 0;\nfor (let i = 0; i < 1e6; i++) sum += i;\nperformance.mark('end');\nperformance.measure('loop-work', 'start', 'end');\n\nobs.disconnect();",
+    "expected_output": "loop-work: <measured_duration>ms",
+    "explanation": "PerformanceObserver listens for performance entries (measures, marks, resource timings, LCP, FID, CLS). This is the standard programmatic way to collect real user metrics (RUM) and send them to an analytics endpoint for field-data monitoring.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Critical CSS Inlining",
+    "difficulty": "advanced",
+    "trail_order": 51,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Inlining styles required for above-the-fold content in <style> tags to eliminate a render-blocking CSS request",
+    "explanation": "Critical CSS inlining embeds the minimal CSS needed to render the visible viewport directly in `<style>` tags in the `<head>`. The rest of the CSS is loaded asynchronously. This eliminates the render-blocking external CSS request and dramatically improves FCP and LCP.",
+    "options": [
+      "A) Compressing all CSS into a single minified file",
+      "B) Inlining styles required for above-the-fold content in <style> tags to eliminate a render-blocking CSS request",
+      "C) Removing all CSS from a page and using inline style attributes",
+      "D) Loading all CSS via JavaScript after the DOM is ready"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Bundle Analysis",
+    "difficulty": "advanced",
+    "trail_order": 52,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) A treemap visualisation of all modules in a bundle and their relative sizes",
+    "explanation": "Tools like webpack-bundle-analyzer and Vite's rollup-plugin-visualizer produce treemap visualisations showing which modules contribute most to bundle size. This enables informed decisions about code splitting, tree shaking, and replacing heavy dependencies.",
+    "options": [
+      "A) A bar chart showing HTTP request timing for each resource",
+      "B) A tool that automatically removes unused dependencies from package.json",
+      "C) A treemap visualisation of all modules in a bundle and their relative sizes",
+      "D) A profiler for measuring React component render times"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Network Information API",
+    "difficulty": "advanced",
+    "trail_order": 53,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) A browser API to detect connection type (4G, Wi-Fi, slow-2g) and adapt resource delivery accordingly",
+    "explanation": "The Network Information API (`navigator.connection`) exposes `effectiveType` (slow-2g, 2g, 3g, 4g), `downlink`, and `rtt`. Applications can use this to serve lower-quality images, disable autoplay, or skip prefetching on slow connections for adaptive loading.",
+    "options": [
+      "A) A browser API to detect connection type (4G, Wi-Fi, slow-2g) and adapt resource delivery accordingly",
+      "B) A Node.js module for managing HTTP connection pools",
+      "C) A CDN API for routing requests to the nearest edge node",
+      "D) A WebSocket protocol for real-time network diagnostics"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Layout Thrashing",
+    "difficulty": "advanced",
+    "trail_order": 54,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) Forcing synchronous layouts by interleaving DOM reads and writes in a loop",
+    "explanation": "Layout thrashing (forced synchronous layout) occurs when JavaScript repeatedly reads layout properties (offsetWidth, getBoundingClientRect) and then writes to the DOM, forcing the browser to recalculate layout each iteration. Batching reads before writes using rAF or a library like FastDOM eliminates this.",
+    "options": [
+      "A) Rendering too many CSS animations simultaneously",
+      "B) Loading more than 100 external stylesheets on a page",
+      "C) Using flexbox and grid on the same element",
+      "D) Forcing synchronous layouts by interleaving DOM reads and writes in a loop"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Compression Streams API",
+    "difficulty": "advanced",
+    "trail_order": 55,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) A browser-native API for streaming gzip/deflate/Brotli compression and decompression in JavaScript",
+    "explanation": "The Compression Streams API provides native `CompressionStream` and `DecompressionStream` objects in browsers without external libraries. They integrate with the Streams API for efficient, chunked compression of large data (e.g., compressing before uploading).",
+    "options": [
+      "A) A Node.js module for compressing static files at build time",
+      "B) A browser-native API for streaming gzip/deflate/Brotli compression and decompression in JavaScript",
+      "C) A CDN feature for on-the-fly Brotli compression",
+      "D) A WebAssembly module bundled with all modern browsers"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Priority Hints — fetchpriority",
+    "difficulty": "advanced",
+    "trail_order": 56,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "C) An attribute that signals the browser to fetch a resource with high, low, or auto priority",
+    "explanation": "`fetchpriority=\"high\"` on the LCP image tells the browser to fetch it before other images, improving LCP. `fetchpriority=\"low\"` deprioritises non-critical resources. This is more granular than `preload` and works on `<img>`, `<link>`, and `fetch()` calls.",
+    "options": [
+      "A) A CSS property that controls the rendering order of DOM elements",
+      "B) A server-side header for prioritising TCP packet delivery",
+      "C) An attribute that signals the browser to fetch a resource with high, low, or auto priority",
+      "D) A JavaScript method to change the priority of a Promise"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Back/Forward Cache (bfcache)",
+    "difficulty": "advanced",
+    "trail_order": 57,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "A) A browser optimisation that stores a full snapshot of a page in memory for instant back/forward navigation",
+    "explanation": "bfcache freezes a complete page snapshot (including JS heap) when navigating away. When the user hits Back/Forward, the browser restores the snapshot instantly — no network request needed. Pages must not use unload events or open IndexedDB connections to be eligible.",
+    "options": [
+      "A) A browser optimisation that stores a full snapshot of a page in memory for instant back/forward navigation",
+      "B) A CDN strategy for caching API responses in both directions",
+      "C) A service worker cache that stores both GET and POST responses",
+      "D) A React hook for persisting component state across page navigations"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "JavaScript — Avoiding Memory Leaks",
+    "difficulty": "advanced",
+    "trail_order": 58,
+    "type": "coding",
+    "starter_code": "function createCounter() {\n  let count = 0;\n  const listeners = [];\n\n  function increment() { count++; }\n\n  function addListener(fn) {\n    listeners.push(fn);\n  }\n\n  function removeListener(fn) {\n    const index = listeners.indexOf(fn);\n    if (index !== -1) listeners.splice(index, 1);\n  }\n\n  function getListenerCount() { return listeners.length; }\n\n  return { increment, addListener, removeListener, getListenerCount };\n}\n\nconst counter = createCounter();\nconst handler = () => {};\ncounter.addListener(handler);\nconsole.log(counter.getListenerCount());\ncounter.removeListener(handler);\nconsole.log(counter.getListenerCount());",
+    "expected_output": "1\n0",
+    "explanation": "Event listener leaks are a common cause of memory leaks in JavaScript. Always remove listeners when they are no longer needed (e.g., on component unmount). The `removeListener` pattern mirrors `removeEventListener`, ensuring the garbage collector can reclaim the associated closures.",
+    "options": null,
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Real User Monitoring (RUM)",
+    "difficulty": "advanced",
+    "trail_order": 59,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "D) Collecting performance metrics from actual users in production, as opposed to synthetic lab tests",
+    "explanation": "RUM captures field data (real user metrics) using the Performance API, PerformanceObserver, and Web Vitals library from actual user sessions. Unlike synthetic Lighthouse audits, RUM reflects real network conditions, devices, and geographic distributions — essential for validating performance improvements.",
+    "options": [
+      "A) A type of automated load testing using virtual users",
+      "B) A Lighthouse feature for simulating slow network conditions",
+      "C) A browser DevTools panel for recording JavaScript profiles",
+      "D) Collecting performance metrics from actual users in production, as opposed to synthetic lab tests"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "Web Performance",
+    "subtopic": "Scheduler API — scheduler.yield()",
+    "difficulty": "advanced",
+    "trail_order": 60,
+    "type": "multiple_choice",
+    "starter_code": null,
+    "expected_output": "B) Yields control back to the browser event loop, allowing input events to be processed before resuming",
+    "explanation": "`await scheduler.yield()` (part of the Scheduling API) breaks up long tasks by yielding to the browser. Unlike `setTimeout(0)`, it preserves task priority and resumes immediately after pending input events are handled — the recommended way to break long tasks in modern browsers.",
+    "options": [
+      "A) Permanently stops a JavaScript task and schedules it for the next page load",
+      "B) Yields control back to the browser event loop, allowing input events to be processed before resuming",
+      "C) Transfers a computation to a Web Worker thread",
+      "D) Pauses execution for a specified number of milliseconds"
+    ],
+    "verified": false,
+    "notes": null
+  }
+]

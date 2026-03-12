@@ -1,0 +1,1202 @@
+[
+  {
+    "topic": "html_css",
+    "subtopic": "html_structure",
+    "difficulty": "beginner",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "title": "Estrutura Básica do HTML",
+    "statement": "Qual das alternativas representa a estrutura mínima e correta de um documento HTML5?",
+    "starter_code": null,
+    "expected_output": "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><title>Página</title></head><body></body></html>",
+    "explanation": "Um documento HTML5 válido começa com <!DOCTYPE html>, seguido de <html>, <head> (com charset e title) e <body>. O atributo lang define o idioma da página.",
+    "options": [
+      "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"UTF-8\"><title>Página</title></head><body></body></html>",
+      "<html><head><title>Página</title></head><body></body></html>",
+      "<!DOCTYPE html><body><head><title>Página</title></head></body></html>",
+      "<DOCTYPE html><html><head></head><body></body></html>"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "headings",
+    "difficulty": "beginner",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "title": "Títulos HTML (Headings)",
+    "statement": "Qual afirmação sobre as tags de título do HTML (<h1> a <h6>) está CORRETA?",
+    "starter_code": null,
+    "expected_output": "O <h1> é o título de maior importância semântica e deve ser usado apenas uma vez por página.",
+    "explanation": "O <h1> representa o título principal e tem o maior peso semântico para SEO e acessibilidade. As demais tags (<h2>–<h6>) representam subníveis hierárquicos.",
+    "options": [
+      "O <h1> é o título de maior importância semântica e deve ser usado apenas uma vez por página.",
+      "O <h6> é o título mais importante porque tem o maior número.",
+      "Podemos usar quantos <h1> quisermos sem impacto semântico.",
+      "Os headings são apenas para estilização visual e não têm valor semântico."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "paragraphs_links",
+    "difficulty": "beginner",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "title": "Parágrafos e Links",
+    "statement": "Para criar um link que abre em uma nova aba ao ser clicado, qual atributo deve ser adicionado à tag <a>?",
+    "starter_code": null,
+    "expected_output": "target=\"_blank\"",
+    "explanation": "O atributo target=\"_blank\" faz o link abrir em uma nova aba ou janela. Por segurança, é recomendado adicionar também rel=\"noopener noreferrer\" para evitar vulnerabilidades.",
+    "options": [
+      "target=\"_blank\"",
+      "href=\"_blank\"",
+      "open=\"new\"",
+      "target=\"_new\""
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "images_alt",
+    "difficulty": "beginner",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "title": "Imagens e Texto Alternativo",
+    "statement": "Por que o atributo alt é obrigatório (por boas práticas) em imagens HTML?",
+    "starter_code": null,
+    "expected_output": "Ele fornece descrição textual para leitores de tela e é exibido quando a imagem não carrega.",
+    "explanation": "O atributo alt melhora acessibilidade para usuários com deficiência visual que usam leitores de tela, e também é exibido como fallback quando a imagem não pode ser carregada. Além disso, contribui para SEO.",
+    "options": [
+      "Ele fornece descrição textual para leitores de tela e é exibido quando a imagem não carrega.",
+      "Ele define o tamanho da imagem em pixels.",
+      "Ele é usado apenas para melhorar o SEO da página.",
+      "Ele define o nome do arquivo da imagem."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "lists_ul_ol",
+    "difficulty": "beginner",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "title": "Listas Ordenadas e Não Ordenadas",
+    "statement": "Qual a diferença semântica entre as tags <ul> e <ol>?",
+    "starter_code": null,
+    "expected_output": "<ul> é para listas sem ordem definida (marcadores), e <ol> é para listas com ordem numérica ou alfabética.",
+    "explanation": "<ul> (unordered list) representa itens sem relação de ordem entre si, como uma lista de ingredientes. <ol> (ordered list) representa uma sequência onde a ordem importa, como etapas de um processo.",
+    "options": [
+      "<ul> é para listas sem ordem definida (marcadores), e <ol> é para listas com ordem numérica ou alfabética.",
+      "<ul> é para listas numeradas e <ol> é para listas com marcadores.",
+      "Ambas são idênticas; a diferença é apenas visual.",
+      "<ul> só pode conter texto e <ol> pode conter qualquer elemento HTML."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "tables",
+    "difficulty": "beginner",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "title": "Tabelas HTML",
+    "statement": "Qual sequência de tags representa corretamente uma linha de cabeçalho em uma tabela HTML semântica?",
+    "starter_code": null,
+    "expected_output": "<table><thead><tr><th>Nome</th><th>Idade</th></tr></thead></table>",
+    "explanation": "<thead> agrupa as linhas de cabeçalho, <tr> define uma linha, e <th> define uma célula de cabeçalho (negrito e centralizada por padrão). O uso de <thead>/<tbody>/<tfoot> adiciona semântica e facilita estilização.",
+    "options": [
+      "<table><thead><tr><th>Nome</th><th>Idade</th></tr></thead></table>",
+      "<table><tr><td><b>Nome</b></td><td><b>Idade</b></td></tr></table>",
+      "<table><header><row><col>Nome</col><col>Idade</col></row></header></table>",
+      "<table><tr><head>Nome</head><head>Idade</head></tr></table>"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "forms_input",
+    "difficulty": "beginner",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "title": "Formulários e Campos de Entrada",
+    "statement": "Qual atributo do elemento <input> define qual tipo de dado o campo aceita (texto, email, número, senha, etc.)?",
+    "starter_code": null,
+    "expected_output": "type",
+    "explanation": "O atributo type define o comportamento do input: type=\"text\" aceita texto livre, type=\"email\" valida formato de e-mail, type=\"password\" oculta o texto digitado, type=\"number\" aceita apenas números.",
+    "options": [
+      "type",
+      "kind",
+      "format",
+      "mode"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "div_span",
+    "difficulty": "beginner",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "title": "Div e Span",
+    "statement": "Qual a principal diferença de comportamento entre as tags <div> e <span>?",
+    "starter_code": null,
+    "expected_output": "<div> é um elemento de bloco que ocupa toda a largura disponível, enquanto <span> é inline e ocupa apenas o espaço do seu conteúdo.",
+    "explanation": "<div> é um contêiner de bloco (block-level), criando uma quebra de linha antes e depois. <span> é inline e não cria quebras, sendo usado para estilizar partes de texto dentro de um parágrafo.",
+    "options": [
+      "<div> é um elemento de bloco que ocupa toda a largura disponível, enquanto <span> é inline e ocupa apenas o espaço do seu conteúdo.",
+      "<div> é para texto e <span> é para contêineres de layout.",
+      "Ambos são idênticos, apenas com nomes diferentes.",
+      "<span> é um elemento de bloco e <div> é inline."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "selectors_element_class_id",
+    "difficulty": "beginner",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "title": "Seletores CSS: Elemento, Classe e ID",
+    "statement": "Dado o HTML: <p class=\"destaque\" id=\"intro\">Texto</p>. Qual seletor CSS tem a maior especificidade?",
+    "starter_code": null,
+    "expected_output": "#intro { color: red; }",
+    "explanation": "A especificidade em CSS segue a ordem: ID (0,1,0) > classe (0,0,1) > elemento (0,0,1 menos). O seletor de ID (#intro) tem a maior especificidade entre os três tipos básicos.",
+    "options": [
+      "#intro { color: red; }",
+      ".destaque { color: red; }",
+      "p { color: red; }",
+      "Todos têm a mesma especificidade."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "colors_background",
+    "difficulty": "beginner",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "title": "Cores e Background",
+    "statement": "Qual das formas abaixo NÃO é uma maneira válida de definir a cor vermelha em CSS?",
+    "starter_code": null,
+    "expected_output": "color: red(255, 0, 0);",
+    "explanation": "Em CSS, vermelho pode ser escrito como: color: red (nome), color: #ff0000 (hex), color: rgb(255, 0, 0) (RGB) ou color: hsl(0, 100%, 50%) (HSL). A forma red(255,0,0) não existe.",
+    "options": [
+      "color: red(255, 0, 0);",
+      "color: #ff0000;",
+      "color: rgb(255, 0, 0);",
+      "color: hsl(0, 100%, 50%);"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "typography_font",
+    "difficulty": "beginner",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "title": "Tipografia e Fontes",
+    "statement": "Qual propriedade CSS define o tamanho do texto?",
+    "starter_code": null,
+    "expected_output": "font-size",
+    "explanation": "font-size define o tamanho do texto. Pode ser especificado em pixels (px), em (relativo ao elemento pai), rem (relativo ao elemento raiz), porcentagem (%) ou palavras-chave como small, medium, large.",
+    "options": [
+      "font-size",
+      "text-size",
+      "font-weight",
+      "letter-size"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "box_model",
+    "difficulty": "beginner",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "title": "Box Model",
+    "statement": "No modelo de caixa (box model) do CSS, qual é a ordem correta das camadas de fora para dentro?",
+    "starter_code": null,
+    "expected_output": "margin → border → padding → content",
+    "explanation": "O box model do CSS é composto por: margin (espaço externo ao elemento), border (borda), padding (espaço interno entre borda e conteúdo) e content (o conteúdo em si). A propriedade box-sizing controla como width/height são calculados.",
+    "options": [
+      "margin → border → padding → content",
+      "padding → margin → border → content",
+      "content → padding → margin → border",
+      "border → margin → content → padding"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "width_height",
+    "difficulty": "beginner",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "title": "Largura e Altura",
+    "statement": "Com box-sizing: border-box, se um elemento tem width: 200px, padding: 20px e border: 5px, qual é a largura total ocupada na página?",
+    "starter_code": null,
+    "expected_output": "200px — padding e border estão incluídos na largura declarada.",
+    "explanation": "Com box-sizing: border-box, a largura declarada (200px) já inclui padding e border. Diferente do padrão content-box, onde a largura total seria 200 + 20*2 + 5*2 = 250px.",
+    "options": [
+      "200px — padding e border estão incluídos na largura declarada.",
+      "250px — padding e border são somados à largura.",
+      "160px — padding e border são subtraídos da largura.",
+      "200px — padding e border são ignorados no cálculo."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "display_property",
+    "difficulty": "beginner",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "title": "Propriedade Display",
+    "statement": "Qual valor de display faz um elemento se comportar como bloco porém permanecendo na mesma linha que outros elementos?",
+    "starter_code": null,
+    "expected_output": "inline-block",
+    "explanation": "inline-block combina características de ambos: o elemento fica na mesma linha (inline) mas aceita width, height, margin e padding verticais como um bloco. É útil para criar botões e badges side-by-side.",
+    "options": [
+      "inline-block",
+      "block-inline",
+      "flex",
+      "table-cell"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "position_static_relative",
+    "difficulty": "beginner",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "title": "Posicionamento: static e relative",
+    "statement": "Qual a diferença entre position: static e position: relative?",
+    "starter_code": null,
+    "expected_output": "static é o padrão e ignora top/left/right/bottom. relative posiciona o elemento em relação à sua posição original usando essas propriedades.",
+    "explanation": "position: static é o valor padrão; o elemento segue o fluxo normal e top/left/right/bottom não têm efeito. position: relative permite deslocar o elemento usando top/left/right/bottom, mas mantém o espaço original reservado no fluxo.",
+    "options": [
+      "static é o padrão e ignora top/left/right/bottom. relative posiciona o elemento em relação à sua posição original usando essas propriedades.",
+      "static permite posicionamento absoluto e relative é fixo na tela.",
+      "Ambos são idênticos; a diferença é apenas o nome.",
+      "relative remove o elemento do fluxo normal do documento."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "flexbox_basics",
+    "difficulty": "beginner",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "title": "Flexbox Básico",
+    "statement": "Para centralizar elementos horizontal e verticalmente dentro de um contêiner usando Flexbox, quais propriedades são necessárias no contêiner?",
+    "starter_code": null,
+    "expected_output": "display: flex; justify-content: center; align-items: center;",
+    "explanation": "display: flex ativa o Flexbox. justify-content: center centraliza ao longo do eixo principal (horizontal por padrão). align-items: center centraliza ao longo do eixo transversal (vertical por padrão).",
+    "options": [
+      "display: flex; justify-content: center; align-items: center;",
+      "display: flex; text-align: center; vertical-align: center;",
+      "display: flex; margin: auto; padding: auto;",
+      "display: flex; flex-align: center; flex-justify: center;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "pseudo_classes_hover",
+    "difficulty": "beginner",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "title": "Pseudo-classes: :hover",
+    "statement": "O que a pseudo-classe :hover faz em CSS?",
+    "starter_code": null,
+    "expected_output": "Aplica estilos ao elemento quando o cursor do mouse está sobre ele.",
+    "explanation": ":hover é uma pseudo-classe que aplica estilos quando o usuário posiciona o ponteiro do mouse sobre o elemento. É muito usada para efeitos visuais em botões, links e cards.",
+    "options": [
+      "Aplica estilos ao elemento quando o cursor do mouse está sobre ele.",
+      "Aplica estilos ao elemento quando ele está focado via teclado.",
+      "Aplica estilos ao primeiro filho do elemento.",
+      "Aplica estilos ao elemento quando ele é clicado."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_variables",
+    "difficulty": "beginner",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "title": "Variáveis CSS (Custom Properties)",
+    "statement": "Como declarar e usar corretamente uma variável CSS chamada cor-principal com valor #3498db?",
+    "starter_code": null,
+    "expected_output": ":root { --cor-principal: #3498db; } .botao { background: var(--cor-principal); }",
+    "explanation": "Variáveis CSS são declaradas com -- antes do nome (ex: --cor-principal) e são usadas com var(). Quando declaradas em :root, ficam disponíveis globalmente em todo o documento.",
+    "options": [
+      ":root { --cor-principal: #3498db; } .botao { background: var(--cor-principal); }",
+      ":root { $cor-principal: #3498db; } .botao { background: $cor-principal; }",
+      ":root { cor-principal: #3498db; } .botao { background: cor-principal; }",
+      "@var cor-principal: #3498db; .botao { background: use(cor-principal); }"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "transitions",
+    "difficulty": "beginner",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "title": "Transições CSS",
+    "statement": "Qual propriedade CSS cria uma transição suave de 0.3 segundos na cor de fundo de um botão ao passar o mouse?",
+    "starter_code": null,
+    "expected_output": "transition: background-color 0.3s ease;",
+    "explanation": "A propriedade transition aceita: a propriedade a animar, a duração e a função de temporização (ease, linear, ease-in, ease-out). Deve ser aplicada no estado padrão do elemento, não no :hover.",
+    "options": [
+      "transition: background-color 0.3s ease;",
+      "animation: background-color 0.3s ease;",
+      "transform: background-color 0.3s ease;",
+      "hover-transition: 0.3s background;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "border_radius",
+    "difficulty": "beginner",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "title": "Border Radius",
+    "statement": "Para criar um elemento perfeitamente circular usando CSS (assumindo width e height iguais), qual valor de border-radius deve ser usado?",
+    "starter_code": null,
+    "expected_output": "border-radius: 50%;",
+    "explanation": "border-radius: 50% faz com que os cantos sejam arredondados à metade de cada dimensão, criando um círculo perfeito quando width e height são iguais. Valores como 9999px também funcionam mas 50% é a abordagem idiomática.",
+    "options": [
+      "border-radius: 50%;",
+      "border-radius: 100%;",
+      "border-radius: round;",
+      "border-radius: circle;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "flexbox_advanced",
+    "difficulty": "intermediate",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "title": "Flexbox Avançado: flex-grow e flex-shrink",
+    "statement": "Num contêiner flex com 3 itens, o item A tem flex-grow: 2 e os itens B e C têm flex-grow: 1. Se houver 120px de espaço extra disponível, quantos pixels extras o item A receberá?",
+    "starter_code": null,
+    "expected_output": "60px — pois o item A recebe 2/4 do espaço extra (proporção 2:1:1).",
+    "explanation": "flex-grow distribui o espaço extra proporcionalmente. Total de partes: 2+1+1=4. O item A recebe 2/4 = 120px × 0.5 = 60px. flex-shrink funciona de forma inversa para reduzir elementos quando o espaço é insuficiente.",
+    "options": [
+      "60px — pois o item A recebe 2/4 do espaço extra (proporção 2:1:1).",
+      "80px — pois o item A recebe 2/3 do espaço extra.",
+      "120px — pois o item A recebe todo o espaço extra.",
+      "40px — pois o espaço é dividido igualmente em 3 partes."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "grid_basics",
+    "difficulty": "intermediate",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "title": "CSS Grid: Fundamentos",
+    "statement": "O que a declaração grid-template-columns: repeat(3, 1fr) cria?",
+    "starter_code": null,
+    "expected_output": "Três colunas de tamanho igual que dividem o espaço disponível proporcionalmente.",
+    "explanation": "repeat(3, 1fr) cria 3 colunas onde cada uma ocupa 1 fração do espaço disponível. Como todas têm o mesmo valor, o espaço é dividido em três partes iguais. fr (fraction) distribui o espaço restante após considerar itens de tamanho fixo.",
+    "options": [
+      "Três colunas de tamanho igual que dividem o espaço disponível proporcionalmente.",
+      "Três colunas com largura de 1 pixel cada.",
+      "Uma coluna que se repete 3 vezes conforme o conteúdo.",
+      "Três linhas de tamanho igual."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "grid_template_areas",
+    "difficulty": "intermediate",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "title": "Grid Template Areas",
+    "statement": "No CSS Grid, o que o ponto (.) representa dentro de grid-template-areas?",
+    "starter_code": null,
+    "expected_output": "Uma célula de grid que não pertence a nenhuma área nomeada (célula vazia).",
+    "explanation": "Na propriedade grid-template-areas, um ponto (.) representa uma célula vazia que não tem nome. Por exemplo: grid-template-areas: 'header header' '. main' cria um layout onde a segunda linha tem a primeira célula vazia.",
+    "options": [
+      "Uma célula de grid que não pertence a nenhuma área nomeada (célula vazia).",
+      "O nome da área chamada 'ponto'.",
+      "Um separador obrigatório entre colunas.",
+      "O centro de um elemento posicionado absolutamente."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "keyframes_animation",
+    "difficulty": "intermediate",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "title": "Animações com @keyframes",
+    "statement": "Qual propriedade CSS controla quantas vezes uma animação @keyframes se repete?",
+    "starter_code": null,
+    "expected_output": "animation-iteration-count",
+    "explanation": "animation-iteration-count define quantas vezes a animação se repete. O valor infinite faz ela repetir indefinidamente. Pode ser um número inteiro (ex: 3) ou decimal. Faz parte da shorthand animation.",
+    "options": [
+      "animation-iteration-count",
+      "animation-repeat",
+      "animation-loop",
+      "animation-cycle"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "transforms_2d",
+    "difficulty": "intermediate",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "title": "Transformações 2D",
+    "statement": "Qual a diferença entre transform: translate(50px, 0) e margin-left: 50px?",
+    "starter_code": null,
+    "expected_output": "translate não afeta o fluxo do documento (outros elementos ignoram o deslocamento); margin-left empurra os elementos adjacentes.",
+    "explanation": "transform: translate() move o elemento visualmente mas não ocupa novo espaço no layout — outros elementos se comportam como se ele estivesse na posição original. margin-left afeta o fluxo, deslocando o elemento e seus vizinhos. Transforms também são otimizados pela GPU.",
+    "options": [
+      "translate não afeta o fluxo do documento (outros elementos ignoram o deslocamento); margin-left empurra os elementos adjacentes.",
+      "Ambos têm exatamente o mesmo efeito no layout.",
+      "margin-left é mais performático pois usa GPU acceleration.",
+      "translate só funciona com position: absolute."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "media_queries",
+    "difficulty": "intermediate",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "title": "Media Queries",
+    "statement": "O que a media query @media (max-width: 768px) { ... } significa?",
+    "starter_code": null,
+    "expected_output": "Os estilos dentro serão aplicados quando a largura da viewport for 768px ou menor (dispositivos móveis).",
+    "explanation": "max-width: 768px é uma condição que é verdadeira quando a viewport tem até 768px de largura. É a abordagem desktop-first. A abordagem mobile-first usa min-width. 768px é um breakpoint comum para tablets.",
+    "options": [
+      "Os estilos dentro serão aplicados quando a largura da viewport for 768px ou menor (dispositivos móveis).",
+      "Os estilos serão aplicados apenas em telas com exatamente 768px de largura.",
+      "Os estilos serão aplicados quando a largura for maior que 768px.",
+      "A media query define o tamanho máximo de todos os elementos na página."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "calc_function",
+    "difficulty": "intermediate",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "title": "Função calc()",
+    "statement": "Para que serve a função calc() no CSS e qual das opções abaixo é um uso válido?",
+    "starter_code": null,
+    "expected_output": "Permite cálculos matemáticos misturando unidades diferentes. Ex: width: calc(100% - 2rem);",
+    "explanation": "calc() realiza operações aritméticas (+, -, *, /) e permite misturar unidades incompatíveis (%, px, rem, vh, etc.). Os operadores + e - exigem espaços ao redor. É extremamente útil para layouts responsivos.",
+    "options": [
+      "Permite cálculos matemáticos misturando unidades diferentes. Ex: width: calc(100% - 2rem);",
+      "Calcula automaticamente o tamanho da fonte com base no viewport.",
+      "Só funciona com valores numéricos sem unidade. Ex: calc(100 - 20);",
+      "É uma função JavaScript que manipula CSS dinamicamente."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "pseudo_elements_before_after",
+    "difficulty": "intermediate",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "title": "Pseudo-elementos ::before e ::after",
+    "statement": "Qual propriedade CSS é OBRIGATÓRIA para que ::before e ::after sejam exibidos na página?",
+    "starter_code": null,
+    "expected_output": "content",
+    "explanation": "Os pseudo-elementos ::before e ::after criam elementos virtuais antes e depois do conteúdo do elemento pai. A propriedade content é obrigatória — mesmo que seja content: '' (vazia) para elementos puramente decorativos. Sem ela, o pseudo-elemento não é renderizado.",
+    "options": [
+      "content",
+      "display",
+      "position",
+      "visibility"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_filters",
+    "difficulty": "intermediate",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "title": "Filtros CSS",
+    "statement": "Qual função CSS filter converte uma imagem colorida para tons de cinza?",
+    "starter_code": null,
+    "expected_output": "filter: grayscale(100%);",
+    "explanation": "filter: grayscale(100%) remove toda a saturação da imagem. Outros filtros incluem blur() para desfoque, brightness() para brilho, contrast() para contraste, sepia() para efeito sépia e saturate() para saturação.",
+    "options": [
+      "filter: grayscale(100%);",
+      "filter: desaturate(100%);",
+      "filter: black-white(true);",
+      "filter: monochrome(100%);"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "clip_path",
+    "difficulty": "intermediate",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "title": "Clip Path",
+    "statement": "O que a propriedade clip-path faz em CSS?",
+    "starter_code": null,
+    "expected_output": "Define uma região de recorte para o elemento, exibindo apenas a parte dentro da forma definida.",
+    "explanation": "clip-path recorta o elemento por uma forma geométrica (circle, ellipse, polygon, inset) ou por um SVG. A parte fora da forma fica invisível, mas o espaço original do elemento é mantido. É usado para criar formas criativas em imagens e divs.",
+    "options": [
+      "Define uma região de recorte para o elemento, exibindo apenas a parte dentro da forma definida.",
+      "Define o caminho de animação de um elemento.",
+      "Cria uma sombra recortada ao redor do elemento.",
+      "Recorta o texto para caber dentro de uma caixa específica."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "object_fit",
+    "difficulty": "intermediate",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "title": "Object Fit",
+    "statement": "Para exibir uma imagem que preencha completamente um contêiner sem distorção, cortando as partes excedentes, qual valor de object-fit usar?",
+    "starter_code": null,
+    "expected_output": "object-fit: cover;",
+    "explanation": "object-fit: cover redimensiona a imagem para cobrir todo o contêiner mantendo a proporção original, cortando o excesso. contain mantém a imagem inteira mas pode deixar espaços. fill preenche sem manter proporção (distorce). none mantém o tamanho original.",
+    "options": [
+      "object-fit: cover;",
+      "object-fit: contain;",
+      "object-fit: fill;",
+      "object-fit: stretch;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "z_index_stacking",
+    "difficulty": "intermediate",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "title": "Z-index e Contexto de Empilhamento",
+    "statement": "Por que um elemento com z-index: 9999 pode ficar atrás de outro com z-index: 1?",
+    "starter_code": null,
+    "expected_output": "Porque z-index só funciona dentro do mesmo contexto de empilhamento; propriedades como opacity ou transform criam novos contextos.",
+    "explanation": "Um novo contexto de empilhamento (stacking context) é criado por opacity < 1, transform, filter, will-change, position com z-index diferente de auto, entre outros. Z-index é comparado apenas entre irmãos no mesmo contexto.",
+    "options": [
+      "Porque z-index só funciona dentro do mesmo contexto de empilhamento; propriedades como opacity ou transform criam novos contextos.",
+      "Porque z-index: 9999 é considerado negativo pelo navegador.",
+      "Porque z-index apenas funciona com position: absolute.",
+      "Porque o elemento com z-index: 1 tem display: block e prioridade maior."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "overflow",
+    "difficulty": "intermediate",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "title": "Overflow",
+    "statement": "Qual a diferença entre overflow: hidden e overflow: clip?",
+    "starter_code": null,
+    "expected_output": "overflow: hidden cria um novo contexto de formatação de bloco e contexto de empilhamento; overflow: clip apenas recorta sem criar esses contextos.",
+    "explanation": "overflow: hidden recorta o conteúdo e cria um Block Formatting Context (BFC), o que pode afetar floats e margens colapsadas. overflow: clip (mais recente) só recorta sem criar BFC, sendo mais previsível para alguns layouts.",
+    "options": [
+      "overflow: hidden cria um novo contexto de formatação de bloco e contexto de empilhamento; overflow: clip apenas recorta sem criar esses contextos.",
+      "Ambos são idênticos; clip é apenas um alias moderno de hidden.",
+      "overflow: clip mostra uma barra de rolagem e hidden não.",
+      "overflow: hidden funciona em eixo X e clip funciona no eixo Y."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "visibility_vs_display",
+    "difficulty": "intermediate",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "title": "visibility vs display",
+    "statement": "Qual a diferença entre visibility: hidden e display: none?",
+    "starter_code": null,
+    "expected_output": "visibility: hidden torna o elemento invisível mas mantém o espaço ocupado; display: none remove o elemento do fluxo completamente.",
+    "explanation": "visibility: hidden oculta visualmente o elemento mas ele continua ocupando espaço no layout. display: none remove completamente do fluxo — outros elementos ocupam o espaço. opacity: 0 também oculta mas mantém o espaço e ainda recebe eventos de mouse.",
+    "options": [
+      "visibility: hidden torna o elemento invisível mas mantém o espaço ocupado; display: none remove o elemento do fluxo completamente.",
+      "Ambos removem o elemento do DOM e do layout.",
+      "display: none mantém o espaço e visibility: hidden remove do fluxo.",
+      "visibility: hidden só funciona com position: absolute."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "specificity_cascade",
+    "difficulty": "intermediate",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "title": "Especificidade e Cascata",
+    "statement": "Dado: p { color: blue; } e .texto { color: red; } e #titulo { color: green; }. Um elemento <p class=\"texto\" id=\"titulo\"> terá qual cor?",
+    "starter_code": null,
+    "expected_output": "verde — o seletor de ID (#titulo) tem maior especificidade.",
+    "explanation": "A especificidade é calculada como (inline, IDs, classes/pseudo-classes/atributos, elementos). #titulo: (0,1,0,0); .texto: (0,0,1,0); p: (0,0,0,1). ID vence. Se houvesse estilo inline, ele venceria sobre tudo (exceto !important).",
+    "options": [
+      "verde — o seletor de ID (#titulo) tem maior especificidade.",
+      "vermelho — a classe .texto tem prioridade por vir depois no CSS.",
+      "azul — o seletor de elemento é o mais simples e portanto prioritário.",
+      "nenhuma cor — os três seletores se cancelam."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "clamp_min_max",
+    "difficulty": "intermediate",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "title": "Funções clamp(), min() e max()",
+    "statement": "O que font-size: clamp(1rem, 2.5vw, 2rem) faz?",
+    "starter_code": null,
+    "expected_output": "Define um tamanho de fonte fluido: mínimo 1rem, ideal 2.5vw, máximo 2rem.",
+    "explanation": "clamp(mínimo, ideal, máximo) garante que o valor nunca fique abaixo do mínimo nem acima do máximo, crescendo fluidamente com o valor ideal. É perfeito para tipografia responsiva sem media queries. min() e max() retornam o menor e maior valor entre os fornecidos.",
+    "options": [
+      "Define um tamanho de fonte fluido: mínimo 1rem, ideal 2.5vw, máximo 2rem.",
+      "Define exatamente 2.5vw se estiver entre 1rem e 2rem.",
+      "Define 1rem em mobile, 2rem em desktop e ignora o valor do meio.",
+      "Cria uma variável CSS com três valores possíveis."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "scroll_snap",
+    "difficulty": "intermediate",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "title": "CSS Scroll Snap",
+    "statement": "Quais propriedades são necessárias no contêiner E nos filhos para implementar scroll snap?",
+    "starter_code": null,
+    "expected_output": "Contêiner: scroll-snap-type: x mandatory; overflow-x: scroll; — Filhos: scroll-snap-align: start;",
+    "explanation": "scroll-snap-type define o eixo (x, y ou both) e o comportamento (mandatory ou proximity). Os filhos precisam de scroll-snap-align (start, center ou end) para definir onde o snap ocorre. overflow com scroll é necessário no contêiner.",
+    "options": [
+      "Contêiner: scroll-snap-type: x mandatory; overflow-x: scroll; — Filhos: scroll-snap-align: start;",
+      "Contêiner: snap: true; — Filhos: snap-to: start;",
+      "Somente scroll-snap: x no contêiner, sem necessidade de estilo nos filhos.",
+      "Contêiner: scroll-behavior: snap; — Filhos: position: snap-start;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_counters",
+    "difficulty": "intermediate",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "title": "Contadores CSS",
+    "statement": "Qual conjunto de propriedades CSS é necessário para criar uma lista numerada customizada sem usar a tag <ol>?",
+    "starter_code": null,
+    "expected_output": "counter-reset no pai, counter-increment nos itens, e counter() dentro de content no ::before.",
+    "explanation": "counter-reset inicializa o contador com um nome. counter-increment incrementa a cada item. No ::before do item, content: counter(nome) exibe o valor atual. Isso permite numeração totalmente customizada (com prefixos, sufixos e estilos).",
+    "options": [
+      "counter-reset no pai, counter-increment nos itens, e counter() dentro de content no ::before.",
+      "count-start no pai e count-add nos filhos.",
+      "Apenas list-style-type: counter no contêiner pai.",
+      "counter() sozinho no content sem necessidade de reset ou increment."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "custom_properties_advanced",
+    "difficulty": "intermediate",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "title": "Custom Properties Avançadas",
+    "statement": "Qual a grande vantagem de usar variáveis CSS (--var) em vez de variáveis Sass ($var)?",
+    "starter_code": null,
+    "expected_output": "Variáveis CSS são vivas no runtime e podem ser alteradas via JavaScript ou por media queries; variáveis Sass existem apenas em tempo de compilação.",
+    "explanation": "Variáveis CSS são resolvidas no navegador em tempo de execução, permitindo alteração via JS (element.style.setProperty), herança pelo DOM e redefinição em media queries ou pseudo-classes. Variáveis Sass são substituídas na compilação e não existem no CSS final.",
+    "options": [
+      "Variáveis CSS são vivas no runtime e podem ser alteradas via JavaScript ou por media queries; variáveis Sass existem apenas em tempo de compilação.",
+      "Variáveis CSS têm melhor performance pois são processadas antes do Sass.",
+      "Variáveis Sass têm suporte a mais operações matemáticas que variáveis CSS.",
+      "Não há diferença prática; ambas produzem o mesmo resultado final."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "grid_auto_placement",
+    "difficulty": "intermediate",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "title": "Grid Auto Placement",
+    "statement": "O que grid-auto-flow: dense faz no CSS Grid?",
+    "starter_code": null,
+    "expected_output": "Preenche lacunas no grid com itens menores que vêm depois, reordenando visualmente os elementos.",
+    "explanation": "Por padrão, grid-auto-flow: row coloca itens em ordem, deixando lacunas quando um item grande não cabe. dense tenta preencher essas lacunas com itens menores subsequentes, criando um layout mais compacto. Isso altera a ordem visual sem alterar o DOM.",
+    "options": [
+      "Preenche lacunas no grid com itens menores que vêm depois, reordenando visualmente os elementos.",
+      "Define que novos itens criados automaticamente tenham densidade maior.",
+      "Faz todos os itens do grid terem o mesmo tamanho.",
+      "Cria colunas automaticamente quando os itens não cabem na linha atual."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "container_queries",
+    "difficulty": "advanced",
+    "trail_order": 1,
+    "type": "multiple_choice",
+    "title": "Container Queries",
+    "statement": "Qual a principal vantagem das Container Queries (@container) em relação às Media Queries (@media)?",
+    "starter_code": null,
+    "expected_output": "Container Queries permitem que um componente adapte seu estilo com base no tamanho do seu contêiner pai, não do viewport.",
+    "explanation": "Media queries respondem ao tamanho do viewport (janela do navegador), o que torna componentes reutilizáveis difíceis de estilizar independentemente do contexto. Container queries respondem ao tamanho do próprio contêiner, permitindo componentes verdadeiramente auto-contidos e reutilizáveis.",
+    "options": [
+      "Container Queries permitem que um componente adapte seu estilo com base no tamanho do seu contêiner pai, não do viewport.",
+      "Container Queries são mais rápidas que Media Queries por usar a GPU.",
+      "Container Queries substituem completamente o Flexbox e o Grid.",
+      "Container Queries só funcionam com elementos com position: absolute."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "has_selector",
+    "difficulty": "advanced",
+    "trail_order": 2,
+    "type": "multiple_choice",
+    "title": "Seletor :has()",
+    "statement": "O que torna o seletor :has() revolucionário no CSS?",
+    "starter_code": null,
+    "expected_output": "É o primeiro seletor CSS relacional que permite selecionar um elemento PAI com base nos seus filhos ou irmãos subsequentes.",
+    "explanation": ":has() é chamado de 'seletor pai' pois permite estilizar um elemento com base em seu conteúdo. Ex: article:has(img) estiliza artigos que contêm imagem. Antes, isso só era possível com JavaScript. Também pode funcionar como seletor condicional: form:has(input:invalid).",
+    "options": [
+      "É o primeiro seletor CSS relacional que permite selecionar um elemento PAI com base nos seus filhos ou irmãos subsequentes.",
+      "É um alias mais curto para querySelector() do JavaScript.",
+      "Permite selecionar elementos pelo atributo data- de forma mais eficiente.",
+      "É idêntico ao seletor :not() mas com sintaxe mais moderna."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_nesting",
+    "difficulty": "advanced",
+    "trail_order": 3,
+    "type": "multiple_choice",
+    "title": "CSS Nesting Nativo",
+    "statement": "No CSS Nesting nativo (sem pré-processador), qual símbolo é necessário quando o seletor aninhado começa com um elemento HTML (não com &, . ou #)?",
+    "starter_code": null,
+    "expected_output": "& — o & representa o elemento pai e deve ser usado quando o seletor aninhado começa com nome de elemento.",
+    "explanation": "Em CSS nesting nativo, seletores que começam com classes (.foo), pseudo-classes (:hover) ou pseudo-elementos (::before) podem ser aninhados diretamente. Porém, seletores de elemento (p, span) precisam usar & para evitar ambiguidade: .card { & p { ... } }.",
+    "options": [
+      "& — o & representa o elemento pai e deve ser usado quando o seletor aninhado começa com nome de elemento.",
+      "@ — o @ é o prefixo obrigatório para todas as regras aninhadas.",
+      "> — o combinador filho é sempre necessário no CSS nesting nativo.",
+      "Nenhum símbolo é necessário; qualquer seletor pode ser aninhado diretamente."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "cascade_layers",
+    "difficulty": "advanced",
+    "trail_order": 4,
+    "type": "multiple_choice",
+    "title": "Cascade Layers (@layer)",
+    "statement": "Ao usar @layer base, components, utilities;, qual camada tem a maior prioridade em conflitos?",
+    "starter_code": null,
+    "expected_output": "utilities — camadas declaradas por último têm maior prioridade.",
+    "explanation": "Em @layer, a ordem de declaração define a prioridade: camadas posteriores vencem camadas anteriores, independentemente da especificidade dos seletores dentro de cada camada. Estilos fora de qualquer @layer têm prioridade sobre todos os @layer.",
+    "options": [
+      "utilities — camadas declaradas por último têm maior prioridade.",
+      "base — a primeira camada sempre tem precedência.",
+      "Todas as camadas têm a mesma prioridade; especificidade decide.",
+      "components — camadas do meio sempre ganham dos extremos."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "logical_properties",
+    "difficulty": "advanced",
+    "trail_order": 5,
+    "type": "multiple_choice",
+    "title": "Propriedades Lógicas CSS",
+    "statement": "Por que propriedades lógicas como margin-inline-start são preferíveis a margin-left em layouts internacionais?",
+    "starter_code": null,
+    "expected_output": "Porque margin-inline-start se adapta automaticamente ao sentido de escrita (LTR/RTL), tornando o layout correto em árabe, hebraico e outros idiomas RTL.",
+    "explanation": "Propriedades lógicas usam eixos lógicos (inline/block, start/end) em vez de direções físicas (left/right/top/bottom). Em idiomas RTL (direita para esquerda), margin-inline-start equivale a margin-right, eliminando a necessidade de sobrescrever estilos para cada idioma.",
+    "options": [
+      "Porque margin-inline-start se adapta automaticamente ao sentido de escrita (LTR/RTL), tornando o layout correto em árabe, hebraico e outros idiomas RTL.",
+      "Porque propriedades lógicas têm melhor suporte nos navegadores modernos.",
+      "Porque margin-left foi depreciado no CSS4 e não deve mais ser usado.",
+      "Porque propriedades lógicas permitem animações mais suaves."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "subgrid",
+    "difficulty": "advanced",
+    "trail_order": 6,
+    "type": "multiple_choice",
+    "title": "Subgrid",
+    "statement": "O que grid-template-columns: subgrid permite que um elemento filho de um grid faça?",
+    "starter_code": null,
+    "expected_output": "Participar das trilhas de coluna do grid pai, alinhando seus próprios filhos às colunas do avô.",
+    "explanation": "Subgrid permite que um item de grid herde as trilhas do grid pai para seus próprios filhos, criando alinhamento entre netos e o grid original. Antes, cada nível de grid era independente. É fundamental para layouts de cards com múltiplas linhas alinhadas.",
+    "options": [
+      "Participar das trilhas de coluna do grid pai, alinhando seus próprios filhos às colunas do avô.",
+      "Criar um grid independente dentro de outro grid.",
+      "Subdividir uma célula do grid em múltiplas células menores.",
+      "Criar um grid que se adapta ao número de filhos automaticamente."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "scroll_driven_animations",
+    "difficulty": "advanced",
+    "trail_order": 7,
+    "type": "multiple_choice",
+    "title": "Scroll-Driven Animations",
+    "statement": "Qual propriedade CSS vincula uma animação @keyframes ao progresso do scroll em vez do tempo?",
+    "starter_code": null,
+    "expected_output": "animation-timeline: scroll();",
+    "explanation": "animation-timeline: scroll() vincula o progresso da animação ao scroll de um contêiner (por padrão, o mais próximo com overflow scroll). A animação avança conforme o usuário rola a página. view() rastreia quando o elemento entra/sai do viewport.",
+    "options": [
+      "animation-timeline: scroll();",
+      "animation-trigger: scroll;",
+      "scroll-animation: linked;",
+      "animation-play-state: scroll-dependent;"
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "view_transitions",
+    "difficulty": "advanced",
+    "trail_order": 8,
+    "type": "multiple_choice",
+    "title": "View Transitions API",
+    "statement": "Como ativar transições visuais suaves entre páginas em um site multi-página usando apenas CSS?",
+    "starter_code": null,
+    "expected_output": "@view-transition { navigation: auto; } no CSS ativa transições de página automaticamente.",
+    "explanation": "A View Transitions API permite animações suaves entre estados ou navegações. Para MPAs (multi-page apps), @view-transition { navigation: auto; } no CSS ativa transições automáticas. Para SPAs, document.startViewTransition() é usado no JavaScript.",
+    "options": [
+      "@view-transition { navigation: auto; } no CSS ativa transições de página automaticamente.",
+      "transition: page 0.3s ease; no body ativa transições entre páginas.",
+      "view-transition: enabled; no :root ativa o recurso globalmente.",
+      "Não é possível; View Transitions requerem obrigatoriamente JavaScript."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "oklch_color",
+    "difficulty": "advanced",
+    "trail_order": 9,
+    "type": "multiple_choice",
+    "title": "Espaço de Cor OKLCH",
+    "statement": "Por que o espaço de cor oklch() é preferível a hsl() para criar paletas de cores consistentes?",
+    "starter_code": null,
+    "expected_output": "OKLCH é perceptualmente uniforme: cores com o mesmo valor de luminosidade (L) parecem visualmente igualmente brilhantes para humanos, o que não ocorre com HSL.",
+    "explanation": "HSL usa luminosidade matemática que não corresponde à percepção humana — um amarelo com L:50% parece muito mais brilhante que um roxo com L:50%. OKLCH usa um espaço perceptualmente uniforme baseado em pesquisa de visão humana, facilitando a criação de paletas harmoniosas e acessíveis.",
+    "options": [
+      "OKLCH é perceptualmente uniforme: cores com o mesmo valor de luminosidade (L) parecem visualmente igualmente brilhantes para humanos, o que não ocorre com HSL.",
+      "OKLCH tem suporte a mais cores que HSL e RGB juntos.",
+      "OKLCH é processado mais rapidamente pelo GPU do navegador.",
+      "OKLCH é apenas um alias moderno de HSL com sintaxe diferente."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "color_mix",
+    "difficulty": "advanced",
+    "trail_order": 10,
+    "type": "multiple_choice",
+    "title": "Função color-mix()",
+    "statement": "O que color-mix(in oklch, blue 30%, white) produz?",
+    "starter_code": null,
+    "expected_output": "Uma cor resultante da mistura de 30% de azul e 70% de branco no espaço de cor OKLCH.",
+    "explanation": "color-mix() mistura duas cores em um espaço de cor especificado. O segundo argumento com porcentagem indica a proporção da primeira cor; o restante (implícito ou explícito) é a segunda cor. O espaço de cor (oklch, srgb, hsl, etc.) afeta como a mistura é interpolada.",
+    "options": [
+      "Uma cor resultante da mistura de 30% de azul e 70% de branco no espaço de cor OKLCH.",
+      "Uma cor resultante de 30% de branco e 70% de azul no espaço sRGB padrão.",
+      "A função retorna a cor mais próxima ao azul disponível no sistema.",
+      "Apenas a cor azul, pois porcentagens abaixo de 50% são ignoradas."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "backdrop_filter",
+    "difficulty": "advanced",
+    "trail_order": 11,
+    "type": "multiple_choice",
+    "title": "Backdrop Filter",
+    "statement": "Qual a diferença entre filter e backdrop-filter?",
+    "starter_code": null,
+    "expected_output": "filter aplica efeitos visuais sobre o próprio elemento e seus filhos; backdrop-filter aplica sobre o que está atrás do elemento (através de fundos semitransparentes).",
+    "explanation": "backdrop-filter cria o efeito 'frosted glass' (vidro fosco) ao aplicar filtros como blur() no conteúdo atrás do elemento. Para funcionar, o elemento precisa ter algum grau de transparência (background com alpha ou background: transparent). É amplamente usado em barras de navegação com efeito de vidro.",
+    "options": [
+      "filter aplica efeitos visuais sobre o próprio elemento e seus filhos; backdrop-filter aplica sobre o que está atrás do elemento (através de fundos semitransparentes).",
+      "backdrop-filter é mais performático que filter pois usa somente GPU.",
+      "filter funciona em todos os navegadores; backdrop-filter é experimental.",
+      "Ambos produzem o mesmo resultado; a diferença é apenas semântica."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "aspect_ratio",
+    "difficulty": "advanced",
+    "trail_order": 12,
+    "type": "multiple_choice",
+    "title": "Aspect Ratio",
+    "statement": "Como usar CSS para garantir que um elemento sempre mantenha a proporção 16:9, independente da sua largura?",
+    "starter_code": null,
+    "expected_output": "aspect-ratio: 16 / 9; com width definido (height omitido).",
+    "explanation": "A propriedade aspect-ratio calcula automaticamente a dimensão ausente. Definindo width e aspect-ratio: 16/9, o height é calculado proporcionalmente. Antes, o hack do padding-top: 56.25% era necessário. aspect-ratio funciona também com outros contextos como grid e flex.",
+    "options": [
+      "aspect-ratio: 16 / 9; com width definido (height omitido).",
+      "ratio: 16:9; aplicado ao elemento.",
+      "width: 16; height: 9; usando unidades de razão.",
+      "padding-bottom: 56.25%; é o único método confiável."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "content_visibility",
+    "difficulty": "advanced",
+    "trail_order": 13,
+    "type": "multiple_choice",
+    "title": "Content Visibility",
+    "statement": "Como content-visibility: auto melhora a performance de páginas longas?",
+    "starter_code": null,
+    "expected_output": "O navegador pula a renderização de elementos fora do viewport (layout, paint, compositing), reduzindo o trabalho inicial de renderização.",
+    "explanation": "content-visibility: auto instrui o navegador a não calcular layout nem pintar elementos que estão fora do viewport visível. Isso pode acelerar o First Contentful Paint em 5-10x em páginas longas. contain-intrinsic-size deve ser usado junto para reservar espaço e evitar saltos de scroll.",
+    "options": [
+      "O navegador pula a renderização de elementos fora do viewport (layout, paint, compositing), reduzindo o trabalho inicial de renderização.",
+      "O conteúdo é carregado de forma lazy automaticamente com lazy loading de imagens.",
+      "O elemento é removido do DOM quando sai do viewport para economizar memória.",
+      "O conteúdo é comprimido pelo navegador para reduzir o tamanho de transferência."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "anchor_positioning",
+    "difficulty": "advanced",
+    "trail_order": 14,
+    "type": "multiple_choice",
+    "title": "Anchor Positioning",
+    "statement": "O que o CSS Anchor Positioning resolve que era difícil de fazer apenas com CSS antes?",
+    "starter_code": null,
+    "expected_output": "Posicionar um elemento (como um tooltip ou popover) de forma relativa a outro elemento arbitrário no DOM, sem necessidade de JavaScript.",
+    "explanation": "Anteriormente, posicionar um tooltip em relação ao seu elemento gatilho requeria JavaScript para calcular coordenadas. Com anchor-name no elemento âncora e position-anchor + inset-area no elemento posicionado, isso é feito puramente em CSS, com auto-flip para evitar estouro do viewport.",
+    "options": [
+      "Posicionar um elemento (como um tooltip ou popover) de forma relativa a outro elemento arbitrário no DOM, sem necessidade de JavaScript.",
+      "Criar links âncora internos com animação suave de scroll.",
+      "Fixar elementos ao topo da página durante o scroll (como position: sticky).",
+      "Alinhar múltiplos elementos em relação ao centro da página."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_scope",
+    "difficulty": "advanced",
+    "trail_order": 15,
+    "type": "multiple_choice",
+    "title": "CSS @scope",
+    "statement": "O que a regra @scope (introduced in CSS Scoping) permite fazer?",
+    "starter_code": null,
+    "expected_output": "Limitar a aplicação de regras CSS a uma sub-árvore específica do DOM, evitando vazamentos de estilos para fora do componente.",
+    "explanation": "@scope { from (.card) to (.card__footer) { p { ... } } } aplica estilos apenas dentro de .card mas não dentro de .card__footer. Resolve o problema de isolamento de estilos em componentes sem Shadow DOM, sendo uma alternativa nativa ao CSS Modules e BEM.",
+    "options": [
+      "Limitar a aplicação de regras CSS a uma sub-árvore específica do DOM, evitando vazamentos de estilos para fora do componente.",
+      "Criar variáveis CSS com escopo de função, similar ao JavaScript.",
+      "Definir o escopo de uma media query para um elemento específico.",
+      "Habilitar CSS Modules nativamente sem necessidade de bundler."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "relative_color_syntax",
+    "difficulty": "advanced",
+    "trail_order": 16,
+    "type": "multiple_choice",
+    "title": "Sintaxe de Cor Relativa",
+    "statement": "O que oklch(from var(--cor-base) l c calc(h + 180)) faz com a sintaxe de cor relativa?",
+    "starter_code": null,
+    "expected_output": "Cria a cor complementar da variável --cor-base, rotacionando o matiz 180 graus no espaço OKLCH.",
+    "explanation": "A sintaxe de cor relativa (from <cor>) decompõe uma cor existente em seus canais, permitindo modificá-los matematicamente. Aqui, l e c são mantidos (luminosidade e croma), mas h (matiz) é rotacionado 180°, gerando a cor diametralmente oposta na roda de cores.",
+    "options": [
+      "Cria a cor complementar da variável --cor-base, rotacionando o matiz 180 graus no espaço OKLCH.",
+      "Inverte a luminosidade da cor para criar um modo escuro automático.",
+      "Cria uma versão 18% mais clara da cor base.",
+      "Converte a cor para o espaço RGB somando 180 ao canal red."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "houdini_paint_basics",
+    "difficulty": "advanced",
+    "trail_order": 17,
+    "type": "multiple_choice",
+    "title": "Houdini Paint API",
+    "statement": "O que a CSS Houdini Paint API (CSS.paintWorklet) permite que desenvolvedores façam?",
+    "starter_code": null,
+    "expected_output": "Criar backgrounds e imagens CSS programáticos com JavaScript que são renderizados nativamente pelo motor de layout do navegador.",
+    "explanation": "A Paint API permite registrar um worklet que funciona como uma função de imagem CSS customizada. Com CSS.paintWorklet.addModule(), é possível criar gradientes complexos, padrões, efeitos de noise, etc. que seriam impossíveis com CSS puro, tudo sem bloquear a thread principal.",
+    "options": [
+      "Criar backgrounds e imagens CSS programáticos com JavaScript que são renderizados nativamente pelo motor de layout do navegador.",
+      "Modificar o DOM usando CSS sem necessidade de JavaScript.",
+      "Criar animações CSS que rodam em Web Workers para melhor performance.",
+      "Compilar TypeScript para propriedades CSS customizadas automaticamente."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "is_where_not_selectors",
+    "difficulty": "advanced",
+    "trail_order": 18,
+    "type": "multiple_choice",
+    "title": "Seletores :is(), :where() e :not()",
+    "statement": "Qual a diferença de especificidade entre :is(header, main, footer) p e :where(header, main, footer) p?",
+    "starter_code": null,
+    "expected_output": ":is() usa a especificidade do seletor mais específico da lista; :where() tem sempre especificidade zero.",
+    "explanation": ":is(header, .container, #main) p teria especificidade de ID por causa de #main. :where() foi criado exatamente para agrupar seletores sem afetar a especificidade — é ideal para reset de estilos e utilitários que não devem ser difíceis de sobrescrever.",
+    "options": [
+      ":is() usa a especificidade do seletor mais específico da lista; :where() tem sempre especificidade zero.",
+      "Ambos têm a mesma especificidade; :where() é apenas um alias mais legível.",
+      ":where() usa a especificidade mais alta e :is() usa a mais baixa.",
+      ":is() tem especificidade zero e :where() usa a soma de todos os seletores."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "css_grid_masonry",
+    "difficulty": "advanced",
+    "trail_order": 19,
+    "type": "multiple_choice",
+    "title": "CSS Grid Masonry",
+    "statement": "Como ativar o layout masonry (estilo Pinterest) nativo do CSS Grid?",
+    "starter_code": null,
+    "expected_output": "grid-template-rows: masonry; (com grid-template-columns definido e suporte experimental ativado).",
+    "explanation": "O layout masonry é uma proposta para CSS Grid onde os itens preenchem espaços vazios verticalmente. A sintaxe é grid-template-rows: masonry com as colunas definidas normalmente. Ainda é experimental (disponível em Firefox com flag e Chrome Canary), mas é a abordagem CSS nativa mais aguardada.",
+    "options": [
+      "grid-template-rows: masonry; (com grid-template-columns definido e suporte experimental ativado).",
+      "display: masonry; ativa um algoritmo de layout masonry nativo.",
+      "grid-auto-flow: masonry; configura o posicionamento automático em cascata.",
+      "Não existe masonry nativo; é necessário JavaScript ou bibliotecas externas."
+    ],
+    "verified": false,
+    "notes": null
+  },
+  {
+    "topic": "html_css",
+    "subtopic": "performance_will_change",
+    "difficulty": "advanced",
+    "trail_order": 20,
+    "type": "multiple_choice",
+    "title": "Performance: will-change",
+    "statement": "Qual o risco de usar will-change: transform em todos os elementos de uma página como otimização preventiva?",
+    "starter_code": null,
+    "expected_output": "Cada elemento com will-change cria uma nova camada compositor na GPU, consumindo memória de vídeo excessiva e podendo degradar a performance.",
+    "explanation": "will-change diz ao navegador para promover um elemento a uma camada compositor separada na GPU antes da animação. Isso elimina re-layouts durante a animação. Porém, cada camada consome memória de vídeo (VRAM). Aplicar em todos os elementos causa 'layer explosion', degradando a performance ao invés de melhorá-la. Deve ser usado pontualmente e removido após a animação quando possível.",
+    "options": [
+      "Cada elemento com will-change cria uma nova camada compositor na GPU, consumindo memória de vídeo excessiva e podendo degradar a performance.",
+      "will-change não tem efeito negativo; quanto mais elementos tiverem, melhor a performance geral.",
+      "O risco é que will-change sobrescreve outras propriedades de transformação.",
+      "will-change faz os elementos piscarem durante animações em dispositivos móveis."
+    ],
+    "verified": false,
+    "notes": null
+  }
+]
